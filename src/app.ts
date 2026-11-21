@@ -13,6 +13,8 @@ import seedRouter from './routes/seed';
 import contactRouter from './routes/contact';
 import adminRouter from './routes/admin';
 import reviewsRouter from './routes/reviews';
+import paymentRouter from './routes/payment';
+import settingsRouter from './routes/settings';
 import { verifyEmailTransporter } from './services/email';
 
 dotenv.config();
@@ -124,6 +126,9 @@ app.use('/api/seed', seedRouter);
 app.use('/api/contact', contactRouter);
 app.use('/api/admin', adminRouter);
 app.use('/api/reviews', reviewsRouter);
+app.use('/api/settings', settingsRouter);
+app.use('/api', paymentRouter);
+app.use('/api/payment', paymentRouter);
 
 // Start server
 async function startServer() {

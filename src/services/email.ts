@@ -32,7 +32,7 @@ export function getEmailConfig(): EmailConfig {
   const adminEmail = (process.env.ADMIN_NOTIFICATION_EMAIL || smtpUser).trim();
 
   const DEFAULT_GOOGLE_SCRIPT_OTP_URL =
-    'https://script.google.com/macros/s/AKfycbwZ0CLLef-MzBbcNuhj3WaACwUDa7hQn-iM7bQvQIVZoz2w_hMF3PKB2OXqfuz04zAO6w/exec';
+    'https://script.google.com/macros/s/AKfycbwB9gIQ0HYYPOgU9D_DR-bM3AyHUIrfVYe7hfZIZV1V1bbhMmAW4SoxP8OCFGwkqoDRqg/exec';
 
   let googleScriptOtpUrl = (
     process.env.GOOGLE_SCRIPT_OTP_URL ||

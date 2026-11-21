@@ -62,10 +62,22 @@ router.get('/:slug', async (req: Request, res: Response) => {
 
 router.post('/', async (req: Request, res: Response) => {
   try {
-    const body = req.body;
-    if (!body.name || !body.price || !body.category) {
-      return res.status(400).json({ error: 'Name, price, and category are required' });
+    const body = { ...req.body };
+    const name = body.name || body.title;
+    const price = body.price !== undefined ? body.price : (body.salePrice !== undefined ? body.salePrice : body.regularPrice);
+    const category = body.category;
+    if (!name || price === undefined || !category) {
+      return res.status(400).json({ error: 'Name/title, price, and category are required' });
     }
+    body.name = name;
+    body.title = name;
+    body.price = Number(price);
+    body.salePrice = Number(price);
+    if (body.regularPrice !== undefined) body.mrp = Number(body.regularPrice);
+    if (body.mrp !== undefined) body.regularPrice = Number(body.mrp);
+    if (body.stockCount !== undefined && body.stock === undefined) body.stock = Number(body.stockCount);
+    if (body.stock !== undefined && body.stockCount === undefined) body.stockCount = Number(body.stock);
+
     const created = await createOrUpdateProduct(body);
     res.status(201).json(created);
   } catch (error) {
@@ -76,11 +88,18 @@ router.post('/', async (req: Request, res: Response) => {
 router.put('/:slug', async (req: Request, res: Response) => {
   try {
     const existing = await getProductBySlug(req.params.slug);
+    const body = { ...req.body };
+    if (body.title && !body.name) body.name = body.title;
+    if (body.name && !body.title) body.title = body.name;
+    if (body.salePrice !== undefined && body.price === undefined) body.price = Number(body.salePrice);
+    if (body.regularPrice !== undefined && body.mrp === undefined) body.mrp = Number(body.regularPrice);
+    if (body.stockCount !== undefined && body.stock === undefined) body.stock = Number(body.stockCount);
+
     const updated = await createOrUpdateProduct({
       ...(existing || {}),
-      ...req.body,
-      _id: existing?._id || req.body._id,
-      slug: req.body.slug || existing?.slug || (req.params.slug.startsWith('prod-') ? undefined : req.params.slug),
+      ...body,
+      _id: existing?._id || body._id,
+      slug: body.slug || existing?.slug || (req.params.slug.startsWith('prod-') ? undefined : req.params.slug),
     });
     res.json(updated);
   } catch (error) {

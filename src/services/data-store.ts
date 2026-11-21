@@ -1,4 +1,4 @@
-import { Product, Category, Brand, Order, Coupon, User, UserAddress, Role, ProductReview } from '../types';
+import { Product, Category, Brand, Order, Coupon, User, UserAddress, Role, ProductReview, StoreSettings } from '../types';
 import { SAMPLE_PRODUCTS, SAMPLE_CATEGORIES, SAMPLE_BRANDS, SAMPLE_COUPONS } from '../data/sample-data';
 import { connectToDatabase } from '../config/db';
 import { ProductModel } from '../models/Product';
@@ -8,6 +8,7 @@ import { BrandModel } from '../models/Brand';
 import { UserModel } from '../models/User';
 import { CouponModel } from '../models/Coupon';
 import { ReviewModel } from '../models/Review';
+import { SettingsModel } from '../models/Settings';
 import bcrypt from 'bcryptjs';
 
 // In-memory fallback cache to allow 100% functionality with or without MongoDB running
@@ -19,6 +20,7 @@ interface MemoryStore {
   coupons: Coupon[];
   users: (User & { passwordHash?: string })[];
   reviews: ProductReview[];
+  settings: StoreSettings;
   isSeeded: boolean;
 }
 
@@ -137,6 +139,18 @@ if (!global.memoryStore) {
         createdAt: new Date(Date.now() - 86400000 * 54).toISOString(),
       },
     ],
+    settings: {
+      deliveryCharge: 0,
+      freeDeliveryThreshold: 0,
+      handlingCharge: 0,
+      expressDeliveryCharge: 0,
+      taxRate: 0,
+      minOrderValue: 0,
+      enableCod: true,
+      codExtraCharge: 0,
+      deliveryNotice: 'Careful doorstep delivery & unboxing across Kerala (Pangode & Kallara Showrooms)',
+      updatedAt: new Date().toISOString(),
+    },
     isSeeded: true,
   };
 }
@@ -573,8 +587,25 @@ export async function createOrder(orderData: Partial<Order>): Promise<Order> {
 
   const subtotal = calculatedSubtotal;
   const discount = orderData.discount || 0;
-  const deliveryCharge = subtotal > 2000 || subtotal === 0 ? 0 : 250;
-  const totalAmount = Math.max(0, subtotal - discount + deliveryCharge);
+
+  // Accurately determine delivery charge from store settings or client override
+  let deliveryCharge = 0;
+  if (orderData.deliveryCharge !== undefined) {
+    deliveryCharge = Math.max(0, Number(orderData.deliveryCharge));
+  } else {
+    const currentSettings = mem.settings;
+    if (currentSettings.freeDeliveryThreshold > 0 && subtotal >= currentSettings.freeDeliveryThreshold) {
+      deliveryCharge = 0;
+    } else {
+      deliveryCharge = currentSettings.deliveryCharge || 0;
+    }
+  }
+
+  const handlingCharge = (orderData as any).handlingCharge !== undefined 
+    ? Math.max(0, Number((orderData as any).handlingCharge)) 
+    : (mem.settings.handlingCharge || 0);
+
+  const totalAmount = Math.max(0, subtotal - discount + deliveryCharge + handlingCharge);
 
   const fullOrder: Order = {
     _id: `ord-${Date.now()}`,
@@ -744,6 +775,149 @@ export async function getBrands(): Promise<Brand[]> {
     console.warn('DB error fetching brands:', (err as Error).message);
   }
   return [...mem.brands];
+}
+
+export async function createOrUpdateCategory(categoryData: Partial<Category>): Promise<Category> {
+  const slug =
+    categoryData.slug ||
+    categoryData.name?.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '') ||
+    `cat-${Date.now()}`;
+  const targetId = categoryData._id || `cat-${Date.now()}`;
+
+  const fullData: Category = {
+    _id: targetId,
+    name: categoryData.name || 'New Category',
+    slug,
+    type: categoryData.type || 'appliances',
+    image: categoryData.image || 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80',
+    description: categoryData.description || '',
+    subcategories: categoryData.subcategories || [],
+    isFeatured: categoryData.isFeatured !== undefined ? !!categoryData.isFeatured : true,
+    displayOrder: categoryData.displayOrder !== undefined ? Number(categoryData.displayOrder) : 0,
+  };
+
+  try {
+    const conn = await connectToDatabase();
+    if (conn) {
+      const { _id, ...rest } = fullData;
+      const updated = await CategoryModel.findOneAndUpdate(
+        { $or: [{ _id }, { slug: fullData.slug }] },
+        { $set: rest, $setOnInsert: { _id } },
+        { upsert: true, new: true }
+      ).lean();
+      if (updated) return JSON.parse(JSON.stringify(updated));
+    }
+  } catch (err) {
+    console.warn('DB error creating/updating category:', (err as Error).message);
+  }
+
+  const idx = mem.categories.findIndex((c) => c._id === fullData._id || c.slug === fullData.slug);
+  if (idx >= 0) {
+    mem.categories[idx] = fullData;
+  } else {
+    mem.categories.push(fullData);
+  }
+  return fullData;
+}
+
+export async function deleteCategory(idOrSlug: string): Promise<boolean> {
+  try {
+    const conn = await connectToDatabase();
+    if (conn) {
+      await CategoryModel.deleteOne({ $or: [{ _id: idOrSlug }, { slug: idOrSlug }] });
+    }
+  } catch (err) {
+    console.warn('DB error deleting category:', (err as Error).message);
+  }
+  const idx = mem.categories.findIndex((c) => c._id === idOrSlug || c.slug === idOrSlug);
+  if (idx >= 0) {
+    mem.categories.splice(idx, 1);
+  }
+  return true;
+}
+
+export async function createOrUpdateBrand(brandData: Partial<Brand>): Promise<Brand> {
+  const slug =
+    brandData.slug ||
+    brandData.name?.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '') ||
+    `brand-${Date.now()}`;
+  const targetId = brandData._id || `brand-${Date.now()}`;
+
+  const fullData: Brand = {
+    _id: targetId,
+    name: brandData.name || 'New Brand',
+    slug,
+    logo: brandData.logo || '',
+    categoryTypes: brandData.categoryTypes || ['appliances'],
+    isFeatured: brandData.isFeatured !== undefined ? !!brandData.isFeatured : true,
+  };
+
+  try {
+    const conn = await connectToDatabase();
+    if (conn) {
+      const { _id, ...rest } = fullData;
+      const updated = await BrandModel.findOneAndUpdate(
+        { $or: [{ _id }, { slug: fullData.slug }] },
+        { $set: rest, $setOnInsert: { _id } },
+        { upsert: true, new: true }
+      ).lean();
+      if (updated) return JSON.parse(JSON.stringify(updated));
+    }
+  } catch (err) {
+    console.warn('DB error creating/updating brand:', (err as Error).message);
+  }
+
+  const idx = mem.brands.findIndex((b) => b._id === fullData._id || b.slug === fullData.slug);
+  if (idx >= 0) {
+    mem.brands[idx] = fullData;
+  } else {
+    mem.brands.push(fullData);
+  }
+  return fullData;
+}
+
+export async function deleteBrand(idOrSlug: string): Promise<boolean> {
+  try {
+    const conn = await connectToDatabase();
+    if (conn) {
+      await BrandModel.deleteOne({ $or: [{ _id: idOrSlug }, { slug: idOrSlug }] });
+    }
+  } catch (err) {
+    console.warn('DB error deleting brand:', (err as Error).message);
+  }
+  const idx = mem.brands.findIndex((b) => b._id === idOrSlug || b.slug === idOrSlug);
+  if (idx >= 0) {
+    mem.brands.splice(idx, 1);
+  }
+  return true;
+}
+
+export async function deleteOrder(orderNumberOrId: string): Promise<boolean> {
+  try {
+    const conn = await connectToDatabase();
+    if (conn) {
+      await OrderModel.deleteOne({ $or: [{ _id: orderNumberOrId }, { orderNumber: orderNumberOrId }] });
+    }
+  } catch (err) {
+    console.warn('DB error deleting order:', (err as Error).message);
+  }
+  const idx = mem.orders.findIndex((o) => o._id === orderNumberOrId || o.orderNumber === orderNumberOrId);
+  if (idx >= 0) {
+    mem.orders.splice(idx, 1);
+  }
+  return true;
+}
+
+export async function updateProductStock(idOrSlug: string, inStock: boolean, stock?: number): Promise<Product | null> {
+  const existing = await getProductBySlug(idOrSlug);
+  if (!existing) return null;
+
+  const targetStock = stock !== undefined ? Number(stock) : inStock ? (existing.stock > 0 ? existing.stock : 10) : 0;
+  return createOrUpdateProduct({
+    ...existing,
+    inStock: Boolean(inStock),
+    stock: targetStock,
+  });
 }
 
 export async function getCoupons(): Promise<Coupon[]> {
@@ -1588,3 +1762,85 @@ export async function seedDatabase(): Promise<{
     },
   };
 }
+
+// ═══════════════════════════════════════════════════════════════════════════
+// STORE SETTINGS & CHARGES REPOSITORY (DELIVERY, HANDLING, TAXES)
+// ═══════════════════════════════════════════════════════════════════════════
+export async function getStoreSettings(): Promise<StoreSettings> {
+  try {
+    const conn = await connectToDatabase();
+    if (conn) {
+      let doc = await SettingsModel.findOne().lean();
+      if (!doc) {
+        doc = await SettingsModel.create({
+          deliveryCharge: 0,
+          freeDeliveryThreshold: 0,
+          handlingCharge: 0,
+          expressDeliveryCharge: 0,
+          taxRate: 0,
+          minOrderValue: 0,
+          enableCod: true,
+          codExtraCharge: 0,
+          deliveryNotice: 'Careful doorstep delivery & unboxing across Kerala (Pangode & Kallara Showrooms)',
+        });
+      }
+      if (doc) {
+        const parsed: any = JSON.parse(JSON.stringify(doc));
+        mem.settings = { ...mem.settings, ...parsed };
+        return mem.settings;
+      }
+    }
+  } catch (err) {
+    console.warn('DB error fetching settings, using memory fallback:', (err as Error).message);
+  }
+  return { ...mem.settings };
+}
+
+export async function updateStoreSettings(updates: Partial<StoreSettings>): Promise<StoreSettings> {
+  const merged: StoreSettings = {
+    ...mem.settings,
+    ...updates,
+    deliveryCharge:
+      updates.deliveryCharge !== undefined ? Math.max(0, Number(updates.deliveryCharge)) : mem.settings.deliveryCharge,
+    freeDeliveryThreshold:
+      updates.freeDeliveryThreshold !== undefined
+        ? Math.max(0, Number(updates.freeDeliveryThreshold))
+        : mem.settings.freeDeliveryThreshold,
+    handlingCharge:
+      updates.handlingCharge !== undefined ? Math.max(0, Number(updates.handlingCharge)) : mem.settings.handlingCharge,
+    expressDeliveryCharge:
+      updates.expressDeliveryCharge !== undefined
+        ? Math.max(0, Number(updates.expressDeliveryCharge))
+        : mem.settings.expressDeliveryCharge,
+    taxRate: updates.taxRate !== undefined ? Math.max(0, Number(updates.taxRate)) : mem.settings.taxRate,
+    minOrderValue:
+      updates.minOrderValue !== undefined ? Math.max(0, Number(updates.minOrderValue)) : mem.settings.minOrderValue,
+    enableCod: updates.enableCod !== undefined ? Boolean(updates.enableCod) : mem.settings.enableCod,
+    codExtraCharge:
+      updates.codExtraCharge !== undefined ? Math.max(0, Number(updates.codExtraCharge)) : mem.settings.codExtraCharge,
+    deliveryNotice:
+      updates.deliveryNotice !== undefined ? String(updates.deliveryNotice) : mem.settings.deliveryNotice,
+    updatedAt: new Date().toISOString(),
+  };
+
+  try {
+    const conn = await connectToDatabase();
+    if (conn) {
+      const updated = await SettingsModel.findOneAndUpdate(
+        {},
+        { $set: merged },
+        { upsert: true, new: true }
+      ).lean();
+      if (updated) {
+        mem.settings = JSON.parse(JSON.stringify(updated));
+        return mem.settings;
+      }
+    }
+  } catch (err) {
+    console.warn('DB error updating settings:', (err as Error).message);
+  }
+
+  mem.settings = merged;
+  return mem.settings;
+}
+

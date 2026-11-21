@@ -168,6 +168,8 @@ export interface Coupon {
   discountPercentage: number;
   discountAmount?: number;
   discountType?: 'percentage' | 'flat';
+  type?: 'percentage' | 'flat';
+  value?: number;
   maxDiscountAmount: number;
   minOrderAmount: number;
   validUntil: string;
@@ -189,4 +191,19 @@ export interface ProductReview {
   createdAt: string;
   updatedAt?: string;
 }
+
+export interface StoreSettings {
+  _id?: string;
+  deliveryCharge: number;
+  freeDeliveryThreshold: number;
+  handlingCharge: number;
+  expressDeliveryCharge: number;
+  taxRate: number;
+  minOrderValue: number;
+  enableCod: boolean;
+  codExtraCharge: number;
+  deliveryNotice: string;
+  updatedAt?: string;
+}
+
 

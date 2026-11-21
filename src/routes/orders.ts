@@ -4,6 +4,7 @@ import {
   getOrderById,
   createOrder,
   updateOrderStatus,
+  deleteOrder,
 } from '../services/data-store';
 import {
   sendOrderConfirmationEmail,
@@ -80,6 +81,15 @@ router.patch('/:id', async (req: Request, res: Response) => {
     res.json(updated);
   } catch (error) {
     res.status(500).json({ error: 'Failed to update order status or tracking details', message: (error as Error).message });
+  }
+});
+
+router.delete('/:id', async (req: Request, res: Response) => {
+  try {
+    const success = await deleteOrder(req.params.id);
+    res.json({ success, message: 'Order deleted successfully' });
+  } catch (error) {
+    res.status(500).json({ error: 'Failed to delete order', message: (error as Error).message });
   }
 });
 
