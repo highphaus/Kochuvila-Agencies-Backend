@@ -56,7 +56,7 @@ if (!global.memoryStore) {
           {
             productId: 'prod-app-01',
             name: 'LG 655L Frost-Free Inverter Side-by-Side Refrigerator',
-            image: 'https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=1000&q=80',
+            image: '/products/LG/Refrigerator/lg-side-by-side-black.avif',
             brand: 'LG',
             price: 79990,
             mrp: 104990,
@@ -188,12 +188,17 @@ export async function getProducts(filters?: {
         if (filters.maxPrice) query.price.$lte = filters.maxPrice;
       }
       if (filters?.search) {
-        query.$or = [
+        const searchPattern = new RegExp(filters.search, 'i');
+        const searchOr: any[] = [
           { name: { $regex: filters.search, $options: 'i' } },
           { brand: { $regex: filters.search, $options: 'i' } },
           { category: { $regex: filters.search, $options: 'i' } },
-          { tags: { $in: [new RegExp(filters.search, 'i')] } },
+          { tags: { $in: [searchPattern] } },
         ];
+        if (filters.search.toLowerCase().trim() === 'ibf') {
+          searchOr.push({ brand: { $regex: 'ifb', $options: 'i' } });
+        }
+        query.$or = searchOr;
       }
 
       let sortObj: Record<string, 1 | -1> = { createdAt: -1 };
@@ -206,12 +211,13 @@ export async function getProducts(filters?: {
       const page = filters?.page || 1;
       const skip = (page - 1) * limit;
 
-      const [items, total] = await Promise.all([
+      const [items, total, totalInDb] = await Promise.all([
         ProductModel.find(query).sort(sortObj).skip(skip).limit(limit).lean(),
         ProductModel.countDocuments(query),
+        ProductModel.estimatedDocumentCount(),
       ]);
 
-      if (items && items.length > 0) {
+      if (totalInDb > 0) {
         return {
           products: items as unknown as Product[],
           total,
@@ -258,7 +264,8 @@ export async function getProducts(filters?: {
         p.brand.toLowerCase().includes(q) ||
         p.category.toLowerCase().includes(q) ||
         p.subcategory.toLowerCase().includes(q) ||
-        (p.tags && p.tags.some((t) => t.toLowerCase().includes(q)))
+        (p.tags && p.tags.some((t) => t.toLowerCase().includes(q))) ||
+        (q === 'ibf' && p.brand.toLowerCase() === 'ifb')
     );
   }
 
@@ -353,7 +360,7 @@ export async function createOrUpdateProduct(productData: Partial<Product>): Prom
         ? productData.images
         : (existing?.images && existing.images.length > 0
             ? existing.images
-            : ['https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=1000&q=80']),
+            : ['/products/LG/Refrigerator/lg-side-by-side-black.avif']),
     mrp: productData.mrp !== undefined ? productData.mrp : (existing?.mrp || 0),
     price: productData.price !== undefined ? productData.price : (existing?.price || 0),
     discountPercentage,
@@ -392,7 +399,16 @@ export async function createOrUpdateProduct(productData: Partial<Product>): Prom
         { $set: rest, $setOnInsert: { _id } },
         { upsert: true, new: true }
       ).lean();
-      if (updated) return JSON.parse(JSON.stringify(updated));
+      if (updated) {
+        const parsed: Product = JSON.parse(JSON.stringify(updated));
+        const idx = mem.products.findIndex((p) => p._id === parsed._id || p.slug === parsed.slug || p._id === fullData._id);
+        if (idx >= 0) {
+          mem.products[idx] = parsed;
+        } else {
+          mem.products.unshift(parsed);
+        }
+        return parsed;
+      }
     }
   } catch (err) {
     console.warn('DB error creating/updating product:', (err as Error).message);
@@ -789,7 +805,7 @@ export async function createOrUpdateCategory(categoryData: Partial<Category>): P
     name: categoryData.name || 'New Category',
     slug,
     type: categoryData.type || 'appliances',
-    image: categoryData.image || 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80',
+    image: categoryData.image || '/products/LG/Refrigerator/lg-side-by-side-black.avif',
     description: categoryData.description || '',
     subcategories: categoryData.subcategories || [],
     isFeatured: categoryData.isFeatured !== undefined ? !!categoryData.isFeatured : true,
@@ -1575,7 +1591,7 @@ export async function seedDatabase(): Promise<{
         {
           productId: 'prod-app-01',
           name: 'LG 655L Frost-Free Inverter Side-by-Side Refrigerator',
-          image: 'https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=1000&q=80',
+          image: '/products/LG/Refrigerator/lg-side-by-side-black.avif',
           brand: 'LG',
           price: 79990,
           mrp: 104990,
@@ -1633,7 +1649,7 @@ export async function seedDatabase(): Promise<{
         {
           productId: 'prod-fur-01',
           name: 'Royal Kerala Solid Teakwood Living Room 3-Seater Sofa',
-          image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=80',
+          image: '/products/Whirlpool/Refrigerator/imgi_136_NEO-SP278-PRM-Wine-Velvet-2s_Front.jpg',
           brand: 'Royal Teak',
           price: 48900,
           mrp: 65000,
@@ -1643,7 +1659,7 @@ export async function seedDatabase(): Promise<{
         {
           productId: 'prod-app-04',
           name: 'Sony Bravia 55 inch 4K Ultra HD Smart OLED Google TV',
-          image: 'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1000&q=80',
+          image: '/products/Samsung/Television/imgi_45_in-oled-s95h-qa55s95hxulxl-thumb-551462223.png',
           brand: 'Sony',
           price: 114990,
           mrp: 149900,
@@ -1687,8 +1703,8 @@ export async function seedDatabase(): Promise<{
       for (const prod of SAMPLE_PRODUCTS) {
         const { _id, ...prodRest } = prod;
         await ProductModel.findOneAndUpdate(
-          { slug: prod.slug },
-          { $set: prodRest, $setOnInsert: { _id } },
+          { $or: [{ _id: prod._id }, { slug: prod.slug }] },
+          { $set: { ...prodRest, slug: prod.slug }, $setOnInsert: { _id } },
           { upsert: true, new: true }
         );
       }

@@ -6,13 +6,13 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Refrigerators',
     slug: 'refrigerators',
     type: 'appliances',
-    image: 'https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=800&q=80',
+    image: '/products/LG/lg-side-by-side-black.avif',
     description: 'Double door, side-by-side, single door and frost-free refrigerators with energy efficient inverter compressors.',
     subcategories: [
       { name: 'Side by Side', slug: 'side-by-side' },
       { name: 'Double Door', slug: 'double-door' },
       { name: 'Single Door', slug: 'single-door' },
-      { name: 'Frost Free', slug: 'frost-free' },
+      { name: 'Frost Free', slug: 'frost-free' }
     ],
     isFeatured: true,
     displayOrder: 1,
@@ -22,12 +22,12 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Washing Machines',
     slug: 'washing-machines',
     type: 'appliances',
-    image: 'https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=800&q=80',
+    image: '/products/Samsung/Washing Machine/imgi_41_in-ww8400d-ww12db8b54gstl-thumb-543876715.png',
     description: 'Front load, top load and semi-automatic washing machines with heater and smart wash features.',
     subcategories: [
       { name: 'Front Load', slug: 'front-load' },
       { name: 'Top Load', slug: 'top-load' },
-      { name: 'Semi Automatic', slug: 'semi-automatic' },
+      { name: 'Semi Automatic', slug: 'semi-automatic' }
     ],
     isFeatured: true,
     displayOrder: 2,
@@ -37,12 +37,12 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Televisions',
     slug: 'televisions',
     type: 'appliances',
-    image: 'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=80',
+    image: '/products/Samsung/Television/imgi_45_in-oled-s95h-qa55s95hxulxl-thumb-551462223.png',
     description: '4K Ultra HD, OLED, QLED and Smart Google TVs from 32-inch to 75-inch screen sizes.',
     subcategories: [
       { name: '4K Ultra HD Smart TV', slug: '4k-smart-tv' },
       { name: 'OLED & QLED', slug: 'oled-qled' },
-      { name: 'Full HD & LED', slug: 'full-hd-led' },
+      { name: 'Full HD & LED', slug: 'full-hd-led' }
     ],
     isFeatured: true,
     displayOrder: 3,
@@ -52,12 +52,12 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Air Conditioners',
     slug: 'air-conditioners',
     type: 'appliances',
-    image: 'https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=800&q=80',
+    image: '/products/Samsung/Television/imgi_113_in-uhd-u8000h-583562-583562-ua50u8500hulxl-thumb-551951902.png',
     description: 'Split inverter and window ACs engineered for rapid cooling with copper condensers and anti-bacterial filters.',
     subcategories: [
       { name: 'Inverter Split AC', slug: 'split-ac' },
       { name: '5 Star Rated AC', slug: '5-star-ac' },
-      { name: '3 Star Rated AC', slug: '3-star-ac' },
+      { name: '3 Star Rated AC', slug: '3-star-ac' }
     ],
     isFeatured: true,
     displayOrder: 4,
@@ -67,13 +67,13 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Kitchen Appliances',
     slug: 'kitchen-appliances',
     type: 'appliances',
-    image: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80',
+    image: '/products/Whirlpool/Refrigerator/imgi_142_IF-INV-CNV-455-Alpha-Steel_Front.jpg',
     description: 'Heavy duty mixer grinders, convection microwaves, chimney hoods and toughened glass gas stoves.',
     subcategories: [
       { name: 'Mixer Grinders', slug: 'mixer-grinders' },
       { name: 'Microwave Ovens', slug: 'microwave-ovens' },
       { name: 'Water Heaters & Geysers', slug: 'water-heaters' },
-      { name: 'Chimneys & Stoves', slug: 'chimneys-stoves' },
+      { name: 'Chimneys & Stoves', slug: 'chimneys-stoves' }
     ],
     isFeatured: true,
     displayOrder: 5,
@@ -83,13 +83,13 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Living & Sofas',
     slug: 'sofas',
     type: 'furniture',
-    image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80',
+    image: '/products/Samsung/Television/imgi_151_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363963.png',
     description: 'Premium wooden sofa sets, sectional L-shape lounges, recliners, and modern fabric sets.',
     subcategories: [
       { name: 'Wooden Sofa Sets', slug: 'wooden-sofas' },
       { name: 'Sectional & L-Shape', slug: 'l-shape-sofas' },
       { name: 'Fabric 3-Seater', slug: 'fabric-sofas' },
-      { name: 'Recliners', slug: 'recliners' },
+      { name: 'Recliners', slug: 'recliners' }
     ],
     isFeatured: true,
     displayOrder: 6,
@@ -99,13 +99,13 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Beds & Mattresses',
     slug: 'beds',
     type: 'furniture',
-    image: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80',
+    image: '/products/Whirlpool/Refrigerator/imgi_136_NEO-SP278-PRM-Wine-Velvet-2s_Front.jpg',
     description: 'Solid wood and engineered beds with hydraulic storage, paired with orthopaedic foam and coir mattresses.',
     subcategories: [
       { name: 'King Size Beds', slug: 'king-beds' },
       { name: 'Queen Size Beds', slug: 'queen-beds' },
       { name: 'Storage Beds', slug: 'storage-beds' },
-      { name: 'Orthopaedic Mattresses', slug: 'mattresses' },
+      { name: 'Orthopaedic Mattresses', slug: 'mattresses' }
     ],
     isFeatured: true,
     displayOrder: 7,
@@ -115,12 +115,12 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Dining Sets',
     slug: 'dining',
     type: 'furniture',
-    image: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=80',
+    image: '/products/Whirlpool/Refrigerator/imgi_172_IFPRO-INV-CNV-375GD-CRYSTAL-MIRROR-2S--Y_OPS.jpg',
     description: 'Solid teak, sheesham and modern tempered glass dining tables with comfortable cushioned chairs.',
     subcategories: [
       { name: '6-Seater Dining Sets', slug: '6-seater-dining' },
       { name: '4-Seater Dining Sets', slug: '4-seater-dining' },
-      { name: 'Dining Chairs', slug: 'dining-chairs' },
+      { name: 'Dining Chairs', slug: 'dining-chairs' }
     ],
     isFeatured: true,
     displayOrder: 8,
@@ -130,12 +130,12 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Wardrobes & Storage',
     slug: 'wardrobes',
     type: 'furniture',
-    image: 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80',
+    image: '/products/Samsung/Washing Machine/imgi_122_in-df7000cm-df24cg5100hrtl-thumb-549458363.png',
     description: 'Spacious 2-door, 3-door and 4-door wardrobes with full mirrors, drawers, and security locker.',
     subcategories: [
       { name: '3-Door Wardrobes', slug: '3-door-wardrobes' },
       { name: '4-Door Wardrobes', slug: '4-door-wardrobes' },
-      { name: 'Chest of Drawers', slug: 'chest-of-drawers' },
+      { name: 'Chest of Drawers', slug: 'chest-of-drawers' }
     ],
     isFeatured: true,
     displayOrder: 9,
@@ -145,20 +145,21 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Work & Living Accents',
     slug: 'office-accents',
     type: 'furniture',
-    image: 'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80',
+    image: '/products/Samsung/Television/imgi_100_in-uhd-u8000h-585318-ua43u8400hulxl-thumb-551742221.png',
     description: 'Ergonomic executive chairs, study desks, coffee tables, and contemporary TV entertainment units.',
     subcategories: [
       { name: 'TV Entertainment Units', slug: 'tv-units' },
       { name: 'Study Desks', slug: 'study-desks' },
       { name: 'Office Chairs', slug: 'office-chairs' },
-      { name: 'Coffee Tables', slug: 'coffee-tables' },
+      { name: 'Coffee Tables', slug: 'coffee-tables' }
     ],
     isFeatured: true,
     displayOrder: 10,
-  },
+  }
 ];
 
 export const SAMPLE_BRANDS: Brand[] = [
+  { _id: 'b-haier', name: 'Haier', slug: 'haier', categoryTypes: ['appliances'], isFeatured: true },
   { _id: 'b-lg', name: 'LG', slug: 'lg', categoryTypes: ['appliances'], isFeatured: true },
   { _id: 'b-samsung', name: 'Samsung', slug: 'samsung', categoryTypes: ['appliances'], isFeatured: true },
   { _id: 'b-whirlpool', name: 'Whirlpool', slug: 'whirlpool', categoryTypes: ['appliances'], isFeatured: true },
@@ -174,10 +175,1526 @@ export const SAMPLE_BRANDS: Brand[] = [
   { _id: 'b-sleepwell', name: 'Sleepwell', slug: 'sleepwell', categoryTypes: ['furniture'], isFeatured: true },
   { _id: 'b-kurlon', name: 'Kurl-on', slug: 'kurlon', categoryTypes: ['furniture'], isFeatured: true },
   { _id: 'b-urbanliving', name: 'Urban Living', slug: 'urban-living', categoryTypes: ['furniture'], isFeatured: true },
-  { _id: 'b-royaloak', name: 'Royal Oak', slug: 'royal-oak', categoryTypes: ['furniture'], isFeatured: true },
+  { _id: 'b-royaloak', name: 'Royal Oak', slug: 'royal-oak', categoryTypes: ['furniture'], isFeatured: true }
 ];
 
 export const SAMPLE_PRODUCTS: Product[] = [
+  {
+  "_id": "prod-app-lg-687-sbs",
+  "name": "LG 687L Side-by-Side Inverter Refrigerator (Shiny Steel, GC-B247SLUV)",
+  "slug": "lg-687l-side-by-side-inverter-refrigerator-shiny-steel",
+  "brand": "LG",
+  "category": "appliances",
+  "subcategory": "refrigerators",
+  "sku": "LG-REF-687-SBS",
+  "description": "The ultimate luxury refrigeration centerpiece. LG 687 Litres Side-by-Side features the patented Inverter Linear Compressor that delivers 51% less energy consumption, whisper-quiet performance, and precise temperature regulation. Multi Air Flow and Express Freeze included.",
+  "images": [
+    "/products/LG/lg-687l-side-by-side.webp",
+    "/products/LG/lg-side-by-side-black.avif",
+    "/products/LG/refrigerator double door black.webp"
+  ],
+  "mrp": 114990,
+  "price": 84990,
+  "discountPercentage": 26,
+  "stock": 6,
+  "rating": 4.9,
+  "reviewCount": 47,
+  "energyRating": "Inverter Linear Grade A",
+  "capacity": "687 Litres",
+  "warranty": "1 Year Comprehensive + 10 Years on Linear Compressor",
+  "features": [
+    "Inverter Linear Compressor with 51% Energy Savings",
+    "Massive 687L Storage with Separate Freezer & Fridge Columns",
+    "Multi Digital Sensors Monitor Interior & Exterior Temperatures",
+    "Express Freeze Function for Instant Ice and Quick Freezing",
+    "Smart Diagnosis for Instant Phone Troubleshooting"
+  ],
+  "specifications": [
+    {
+      "groupName": "Dimensions & Capacity",
+      "items": [
+        {
+          "key": "Gross Capacity",
+          "value": "687 Litres"
+        },
+        {
+          "key": "Door Style",
+          "value": "Side by Side Dual Column"
+        },
+        {
+          "key": "Finish",
+          "value": "Shiny Steel"
+        }
+      ]
+    }
+  ],
+  "dimensions": "912 x 1790 x 738 mm",
+  "weight": "124 kg",
+  "deliveryInfo": "White-glove 2-person delivery and unboxing across Kerala.",
+  "tags": [
+    "lg",
+    "side-by-side",
+    "refrigerator",
+    "687l",
+    "linear-inverter"
+  ],
+  "isFeatured": true,
+  "isDeal": true,
+  "dealTag": "Flagship Side-by-Side",
+  "isPublished": true,
+  "createdAt": "2026-09-25T10:00:00Z"
+},
+  {
+  "_id": "prod-app-lg-260-ff",
+  "name": "LG 260L 2-Star Frost Free Inverter Double Door Refrigerator",
+  "slug": "lg-260l-2-star-frost-free-inverter-double-door-refrigerator",
+  "brand": "LG",
+  "category": "appliances",
+  "subcategory": "refrigerators",
+  "sku": "LG-REF-260-FF",
+  "description": "The reliable family double door refrigerator. LG 260L features Multi Air Flow technology where air vents located all over the interior circulate cool air everywhere, keeping food consistently fresh without temperature variations.",
+  "images": [
+    "/products/LG/lg-260l-frost-free.png",
+    "/products/LG/lg-double-door-grey.webp",
+    "/products/LG/refrigerator double door black.webp"
+  ],
+  "mrp": 34990,
+  "price": 26990,
+  "discountPercentage": 23,
+  "stock": 11,
+  "rating": 4.8,
+  "reviewCount": 58,
+  "energyRating": "2 Star BEE Rating",
+  "capacity": "260 Litres",
+  "warranty": "1 Year Comprehensive + 10 Years on Smart Inverter Compressor",
+  "features": [
+    "Multi Air Flow Uniform Cooling",
+    "Smart Inverter Compressor for 36dB Silent Operation",
+    "Double Twist Ice Tray & Moveable Ice Maker",
+    "Toughened Glass Shelves with 175kg Load Capacity",
+    "Stabilizer Free 100V - 310V Protection"
+  ],
+  "specifications": [
+    {
+      "groupName": "General",
+      "items": [
+        {
+          "key": "Capacity",
+          "value": "260 Litres"
+        },
+        {
+          "key": "Door Type",
+          "value": "Double Door Top Mount"
+        },
+        {
+          "key": "Color",
+          "value": "Shiny Steel Grey"
+        }
+      ]
+    }
+  ],
+  "dimensions": "585 x 1475 x 669 mm",
+  "weight": "50 kg",
+  "deliveryInfo": "Safe transit guaranteed with doorstep positioning.",
+  "tags": [
+    "lg",
+    "refrigerator",
+    "double-door",
+    "frost-free",
+    "260l"
+  ],
+  "isFeatured": true,
+  "isDeal": true,
+  "dealTag": "Family Favorite",
+  "isPublished": true,
+  "createdAt": "2026-09-24T10:00:00Z"
+},
+  {
+  "_id": "prod-app-lg-251-win",
+  "name": "LG 251L Frost Free Double Door Refrigerator with Smart Mode (Wine Glory)",
+  "slug": "lg-251l-frost-free-double-door-refrigerator-wine-glory",
+  "brand": "LG",
+  "category": "appliances",
+  "subcategory": "refrigerators",
+  "sku": "LG-REF-251-WIN",
+  "description": "Rich Wine Glory finish with dual door configuration. Smart Mode intelligently monitors door opening frequencies to calibrate cooling power, saving power while keeping meats, dairy, and fruits in separate frost-free chambers.",
+  "images": [
+    "/products/LG/lg-251l-wine-glory.avif",
+    "/products/LG/refrigerator double door black.webp"
+  ],
+  "mrp": 32990,
+  "price": 24990,
+  "discountPercentage": 24,
+  "stock": 9,
+  "rating": 4.7,
+  "reviewCount": 37,
+  "capacity": "251 Litres",
+  "warranty": "1 Year on Product + 10 Years on Smart Inverter Compressor",
+  "features": [
+    "Frost Free Double Door Convenience",
+    "Smart Mode Energy Calibration System",
+    "Wine Glory High Gloss Floral Exterior",
+    "Multi Air Flow Vents on Every Shelf",
+    "Double Twist Ice Tray in Freezer"
+  ],
+  "specifications": [
+    {
+      "groupName": "Cooling",
+      "items": [
+        {
+          "key": "Defrosting",
+          "value": "Frost Free"
+        },
+        {
+          "key": "Capacity",
+          "value": "251 L"
+        }
+      ]
+    }
+  ],
+  "dimensions": "555 x 1570 x 620 mm",
+  "weight": "47 kg",
+  "deliveryInfo": "Includes free unboxing and demonstration.",
+  "tags": [
+    "lg",
+    "refrigerator",
+    "double-door",
+    "wine-glory",
+    "frost-free"
+  ],
+  "isFeatured": false,
+  "isDeal": false,
+  "isPublished": true,
+  "createdAt": "2026-09-23T10:00:00Z"
+},
+  {
+  "_id": "prod-app-lg-201-stl",
+  "name": "LG 201L 3-Star Smart Inverter Single Door Refrigerator (Shiny Steel)",
+  "slug": "lg-201l-3-star-smart-inverter-refrigerator-shiny-steel",
+  "brand": "LG",
+  "category": "appliances",
+  "subcategory": "refrigerators",
+  "sku": "LG-REF-201-STL",
+  "description": "Modern metallic Shiny Steel finish built for contemporary kitchens. Offers a spacious 201L volume, Smart Inverter compressor with quiet 36dB operation, large vegetable basket, and heavy-duty bottle racks for 2-litre bottles.",
+  "images": [
+    "/products/LG/lg-201l-shiny-steel.avif",
+    "/products/LG/lg-double-door-grey.webp"
+  ],
+  "mrp": 22990,
+  "price": 17490,
+  "discountPercentage": 24,
+  "stock": 15,
+  "rating": 4.8,
+  "reviewCount": 61,
+  "energyRating": "3 Star BEE Rating",
+  "capacity": "201 Litres",
+  "warranty": "1 Year Comprehensive + 10 Years on Smart Inverter Compressor",
+  "features": [
+    "Shiny Steel Metallic Minimalist Design",
+    "Smart Inverter Compressor for Silent Operation",
+    "Spacious 201L Net Capacity for Medium Families",
+    "Toughened Glass Shelves with Metal Trim",
+    "Anti-Bacterial Removable Gasket"
+  ],
+  "specifications": [
+    {
+      "groupName": "General Specs",
+      "items": [
+        {
+          "key": "Capacity",
+          "value": "201 Litres"
+        },
+        {
+          "key": "Door Finish",
+          "value": "Shiny Steel"
+        }
+      ]
+    }
+  ],
+  "dimensions": "537 x 1242 x 634 mm",
+  "weight": "36 kg",
+  "deliveryInfo": "Express delivery in 24-48 hours.",
+  "tags": [
+    "lg",
+    "refrigerator",
+    "shiny-steel",
+    "201l",
+    "inverter"
+  ],
+  "isFeatured": true,
+  "isDeal": true,
+  "dealTag": "Top Seller",
+  "isPublished": true,
+  "createdAt": "2026-09-22T10:00:00Z"
+},
+  {
+  "_id": "prod-app-lg-185-blu",
+  "name": "LG 185L 5-Star Smart Inverter Refrigerator (Blue Waterlilly)",
+  "slug": "lg-185l-5-star-inverter-refrigerator-blue-waterlilly",
+  "brand": "LG",
+  "category": "appliances",
+  "subcategory": "refrigerators",
+  "sku": "LG-REF-185-BWL",
+  "description": "Gorgeous Blue Waterlilly edition with certified 5-Star efficiency and ultra-quiet Smart Inverter Compressor. Automatically adjusts cooling power based on refrigerator load, consuming less than 1 unit of power per day.",
+  "images": [
+    "/products/LG/lg-185l-blue-waterlilly.avif",
+    "/products/LG/lg-185l-emerald-lotus.avif"
+  ],
+  "mrp": 23990,
+  "price": 18490,
+  "discountPercentage": 23,
+  "stock": 8,
+  "rating": 4.9,
+  "reviewCount": 52,
+  "energyRating": "5 Star BEE Certified",
+  "capacity": "185 Litres",
+  "warranty": "1 Year Comprehensive + 10 Years on Smart Inverter Compressor",
+  "features": [
+    "Smart Inverter Technology with Unmatched Longevity",
+    "5-Star Highest BEE Energy Certification",
+    "Base Stand Drawer Included for Onion/Potato Storage",
+    "Stabilizer Free 90V - 310V Wide Voltage Endurance",
+    "Antibacterial Anti-Mould Door Gasket"
+  ],
+  "specifications": [
+    {
+      "groupName": "Specs",
+      "items": [
+        {
+          "key": "Capacity",
+          "value": "185 L"
+        },
+        {
+          "key": "Finish",
+          "value": "Blue Waterlilly"
+        }
+      ]
+    }
+  ],
+  "dimensions": "534 x 1272 x 637 mm",
+  "weight": "35 kg",
+  "deliveryInfo": "Direct showroom dispatch.",
+  "tags": [
+    "lg",
+    "refrigerator",
+    "5-star",
+    "blue-waterlilly"
+  ],
+  "isFeatured": true,
+  "isDeal": false,
+  "isPublished": true,
+  "createdAt": "2026-09-21T10:00:00Z"
+},
+  {
+  "_id": "prod-app-lg-185-red",
+  "name": "LG 185L 4-Star Single Door Refrigerator with Base Stand Drawer (Red Waterlilly)",
+  "slug": "lg-185l-4-star-refrigerator-base-stand-red-waterlilly",
+  "brand": "LG",
+  "category": "appliances",
+  "subcategory": "refrigerators",
+  "sku": "LG-REF-185-RWL",
+  "description": "Stunning Red Waterlilly floral finish brings elegance to your home. Features a 4-Star energy efficiency rating, direct cool performance, toughened glass shelves, and base stand drawer for extra non-refrigerated kitchen storage.",
+  "images": [
+    "/products/LG/lg-185l-red-waterlilly.avif",
+    "/products/LG/lg-180l-linen-crimson.avif"
+  ],
+  "mrp": 21990,
+  "price": 16990,
+  "discountPercentage": 23,
+  "stock": 12,
+  "rating": 4.7,
+  "reviewCount": 44,
+  "energyRating": "4 Star BEE Rating",
+  "capacity": "185 Litres",
+  "warranty": "1 Year Comprehensive + 10 Years on Compressor",
+  "features": [
+    "4-Star BEE Certified Low Power Consumption",
+    "Base Stand Drawer for Potato & Onion Storage",
+    "Floral Red Waterlilly High-Gloss Door Panel",
+    "Toughened Glass Shelves",
+    "Fast Ice Making System"
+  ],
+  "specifications": [
+    {
+      "groupName": "Details",
+      "items": [
+        {
+          "key": "Capacity",
+          "value": "185 L"
+        },
+        {
+          "key": "Rating",
+          "value": "4 Star"
+        }
+      ]
+    }
+  ],
+  "dimensions": "534 x 1272 x 637 mm",
+  "weight": "34 kg",
+  "deliveryInfo": "Doorstep delivery with free unboxing.",
+  "tags": [
+    "lg",
+    "refrigerator",
+    "4-star",
+    "red-waterlilly"
+  ],
+  "isFeatured": false,
+  "isDeal": true,
+  "dealTag": "Festival Offer",
+  "isPublished": true,
+  "createdAt": "2026-09-20T10:00:00Z"
+},
+  {
+  "_id": "prod-app-lg-185-eme",
+  "name": "LG 185L 5-Star Smart Inverter Refrigerator with Base Stand Drawer (Emerald Lotus)",
+  "slug": "lg-185l-5-star-inverter-refrigerator-emerald-lotus",
+  "brand": "LG",
+  "category": "appliances",
+  "subcategory": "refrigerators",
+  "sku": "LG-REF-185-EME",
+  "description": "Experience maximum power savings with the LG 185L 5-Star Smart Inverter Refrigerator in elegant Emerald Lotus finish. Comes with an extra Base Stand Drawer to store dry vegetables like potatoes and onions without consuming room space.",
+  "images": [
+    "/products/LG/lg-185l-emerald-lotus.avif",
+    "/products/LG/lg-185l-blue-waterlilly.avif"
+  ],
+  "mrp": 23490,
+  "price": 17990,
+  "discountPercentage": 23,
+  "stock": 10,
+  "rating": 4.9,
+  "reviewCount": 68,
+  "energyRating": "5 Star BEE Certified",
+  "capacity": "185 Litres",
+  "warranty": "1 Year Comprehensive + 10 Years on Smart Inverter Compressor",
+  "features": [
+    "Highest 5-Star Energy Rating for Maximum Power Savings",
+    "Smart Inverter Compressor with 10-Year Warranty",
+    "Base Stand Drawer for Convenient Root Vegetable Storage",
+    "Smart Connect - Runs on Home Inverter During Power Outages",
+    "Moist ‘N’ Fresh Box with Lattice-Type Cover"
+  ],
+  "specifications": [
+    {
+      "groupName": "Technical Data",
+      "items": [
+        {
+          "key": "Capacity",
+          "value": "185 Litres"
+        },
+        {
+          "key": "BEE Rating",
+          "value": "5 Star"
+        },
+        {
+          "key": "Finish",
+          "value": "Emerald Lotus"
+        }
+      ]
+    }
+  ],
+  "dimensions": "534 x 1272 x 637 mm",
+  "weight": "35 kg",
+  "deliveryInfo": "Free doorstep delivery in South Kerala.",
+  "tags": [
+    "lg",
+    "refrigerator",
+    "5-star",
+    "base-stand",
+    "inverter"
+  ],
+  "isFeatured": true,
+  "isDeal": false,
+  "isPublished": true,
+  "createdAt": "2026-09-19T10:00:00Z"
+},
+  {
+  "_id": "prod-app-lg-180",
+  "name": "LG 180L 1-Star Direct Cool Single Door Refrigerator (Linen Crimson)",
+  "slug": "lg-180l-single-door-refrigerator-linen-crimson",
+  "brand": "LG",
+  "category": "appliances",
+  "subcategory": "refrigerators",
+  "sku": "LG-REF-180-LCR",
+  "description": "LG 180 Litres Single Door Refrigerator in vibrant Linen Crimson. Features an Anti-Bacterial Gasket that keeps dust and bacterial particles out, heavy-duty Toughened Glass Shelves capable of holding up to 175kg, and fastest ice-making technology in 108 minutes.",
+  "images": [
+    "/products/LG/lg-180l-linen-crimson.avif",
+    "/products/LG/lg-showcase-thumb.jpg"
+  ],
+  "mrp": 18990,
+  "price": 14990,
+  "discountPercentage": 21,
+  "stock": 14,
+  "rating": 4.6,
+  "reviewCount": 39,
+  "energyRating": "1 Star BEE Rating",
+  "capacity": "180 Litres",
+  "warranty": "1 Year Comprehensive + 10 Years on Compressor",
+  "features": [
+    "Anti-Bacterial Removable Door Gasket",
+    "Toughened Glass Shelves (Holds up to 175kg)",
+    "Fastest In-Class Ice Making in 108 Minutes",
+    "Door Lock & Key with Concealed Handle",
+    "Stabilizer Free Operation (135V - 290V)"
+  ],
+  "specifications": [
+    {
+      "groupName": "General Information",
+      "items": [
+        {
+          "key": "Capacity",
+          "value": "180 Litres"
+        },
+        {
+          "key": "Color Finish",
+          "value": "Linen Crimson Floral"
+        },
+        {
+          "key": "Door Type",
+          "value": "Single Door Direct Cool"
+        }
+      ]
+    }
+  ],
+  "dimensions": "534 x 1147 x 637 mm",
+  "weight": "32 kg",
+  "deliveryInfo": "Fast doorstep delivery across Kerala (24-48 hrs).",
+  "tags": [
+    "lg",
+    "refrigerator",
+    "single-door",
+    "180l",
+    "crimson"
+  ],
+  "isFeatured": true,
+  "isDeal": true,
+  "dealTag": "Value Pick",
+  "isPublished": true,
+  "createdAt": "2026-09-18T10:00:00Z"
+},
+  {
+  "_id": "prod-app-god-ref",
+  "name": "Godrej 244L 3-Star Nano Shield Inverter Frost Free Double Door Refrigerator",
+  "slug": "godrej-244l-3-star-nano-shield-inverter-double-door-refrigerator",
+  "brand": "Godrej",
+  "category": "appliances",
+  "subcategory": "refrigerators",
+  "sku": "GOD-REF-244-NS",
+  "description": "Trusted Indian refrigeration built to safeguard health. Godrej 244L Double Door features patented Nano Shield Technology that eliminates 95%+ of viruses and bacteria from food surfaces. Cool Balance Technology provides uniform multi-level cooling.",
+  "images": [
+      "/products/Whirlpool/Refrigerator/imgi_124_H-340L-3S-INV-DECO-INTUI-STEEL-front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_119_Alpha-Steel-Front.jpg",
+    ],
+  "mrp": 30990,
+  "price": 23490,
+  "discountPercentage": 24,
+  "stock": 11,
+  "rating": 4.6,
+  "reviewCount": 55,
+  "energyRating": "3 Star BEE Rating",
+  "capacity": "244 Litres",
+  "warranty": "1 Year on Product + 10 Years on Inverter Compressor",
+  "features": [
+    "Nano Shield Technology with 95%+ Food Surface Disinfection",
+    "Cool Balance Technology with Multi-Level Airflow",
+    "Farm Fresh Vegetable Crisper with Moisture Control",
+    "Thick Eco-PUF Insulation for 24-Hour Cooling Retention During Power Cuts"
+  ],
+  "specifications": [
+    {
+      "groupName": "General Information",
+      "items": [
+        {
+          "key": "Gross Volume",
+          "value": "244 Litres"
+        },
+        {
+          "key": "Door Finish",
+          "value": "Fossil Steel"
+        }
+      ]
+    }
+  ],
+  "dimensions": "605 x 1550 x 665 mm",
+  "weight": "49 kg",
+  "deliveryInfo": "Prompt 24-hour dispatch from Kochuvila showroom.",
+  "tags": [
+    "godrej",
+    "refrigerator",
+    "frost-free",
+    "nano-shield"
+  ],
+  "isFeatured": false,
+  "isDeal": false,
+  "isPublished": true,
+  "createdAt": "2026-09-17T12:00:00Z"
+},
+  {
+  "_id": "prod-app-hai-ref",
+  "name": "Haier 328L 3-Star Triple Inverter Bottom Mounted Refrigerator",
+  "slug": "haier-328l-3-star-triple-inverter-bottom-mounted-refrigerator",
+  "brand": "Haier",
+  "category": "appliances",
+  "subcategory": "refrigerators",
+  "sku": "HAI-REF-328-BM",
+  "description": "Designed around human ergonomics: Jhukna Mat! Haier Bottom Mounted Refrigerator places the frequently used fresh food compartment at eye level, reducing bending by 90%. Features Triple Inverter Technology, 1-Hour Icing Technology, and 14-in-1 Convertible Modes.",
+  "images": [
+      "/products/Haier/Refrigerator/imgi_100_W020250508537882496984_380.jpg",
+      "/products/Haier/Refrigerator/imgi_101_W020251114519843240851_380.jpg",
+      "/products/Haier/Refrigerator/imgi_102_W020251114528387345346_380.jpg",
+    ],
+  "mrp": 46990,
+  "price": 33990,
+  "discountPercentage": 28,
+  "stock": 7,
+  "rating": 4.8,
+  "reviewCount": 42,
+  "energyRating": "3 Star BEE Rating",
+  "capacity": "328 Litres",
+  "warranty": "1 Year Comprehensive + 10 Years on Inverter Compressor",
+  "features": [
+    "Bottom Mount Design Reduces Daily Bending by 90%",
+    "Triple Inverter & Dual Fan Technology",
+    "1-Hour Icing Technology with Rapid Chilling",
+    "14-in-1 Convertible Modes for Complete Storage Freedom",
+    "Toughened Glass Shelves with 175kg Load Capacity"
+  ],
+  "specifications": [
+    {
+      "groupName": "General Specs",
+      "items": [
+        {
+          "key": "Capacity",
+          "value": "328 L"
+        },
+        {
+          "key": "Configuration",
+          "value": "Bottom Freezer Double Door"
+        },
+        {
+          "key": "Color Finish",
+          "value": "Dazzle Steel Inox"
+        }
+      ]
+    }
+  ],
+  "dimensions": "600 x 1775 x 650 mm",
+  "weight": "68 kg",
+  "deliveryInfo": "Includes free delivery and unboxing at your doorstep.",
+  "tags": [
+    "haier",
+    "refrigerator",
+    "bottom-mount",
+    "triple-inverter"
+  ],
+  "isFeatured": true,
+  "isDeal": false,
+  "isPublished": true,
+  "createdAt": "2026-09-16T12:00:00Z"
+},
+  {
+  "_id": "prod-app-whl-mw",
+  "name": "Whirlpool 30L Magicook Pro Convection Microwave Oven with Crisp Pan",
+  "slug": "whirlpool-30l-magicook-pro-convection-microwave-oven",
+  "brand": "Whirlpool",
+  "category": "appliances",
+  "subcategory": "kitchen-appliances",
+  "sku": "WHL-MW-30L-MAG",
+  "description": "Transform your kitchen cooking with European dual crisp technology. Whirlpool Magicook Pro 30L comes with a patented Crisp Pan that fries without excess oil, baking cakes and tandoori dishes to golden perfection. Features 300 Indian auto-cook recipes.",
+  "images": [
+      "/products/Samsung/Washing Machine/imgi_60_in-wd12fb8b9-12-7-kg-front-load-washer-dryer-combo-ai-wash-wd12fb8b94gbtl-thumb-548036398.png",
+      "/products/Samsung/Washing Machine/imgi_89_in-wd5000f-wd12fg5b34bbtl-thumb-550754046.png",
+    ],
+  "mrp": 21500,
+  "price": 15990,
+  "discountPercentage": 26,
+  "stock": 10,
+  "rating": 4.7,
+  "reviewCount": 34,
+  "capacity": "30 Litres",
+  "warranty": "1 Year Comprehensive + 5 Years on Magnetron",
+  "features": [
+    "European Crisp Pan for Dual-Side Crisping and Frying",
+    "300 Auto-Cook Menus Including Authentic South Indian Recipes",
+    "Zero-Oil and Low-Oil Cooking Modes",
+    "Stainless Steel Cavity for Uniform Heat Reflection",
+    "Deodorizer and Auto Steam Clean Cycle"
+  ],
+  "specifications": [
+    {
+      "groupName": "Microwave Specs",
+      "items": [
+        {
+          "key": "Microwave Power",
+          "value": "900 Watts"
+        },
+        {
+          "key": "Grill Power",
+          "value": "1050 Watts"
+        },
+        {
+          "key": "Cavity Finish",
+          "value": "Mirror Stainless Steel"
+        }
+      ]
+    }
+  ],
+  "dimensions": "520 x 310 x 490 mm",
+  "weight": "18 kg",
+  "deliveryInfo": "Includes starter baking tray, crisp pan, and recipe guide.",
+  "tags": [
+    "whirlpool",
+    "microwave",
+    "magicook",
+    "convection",
+    "30l"
+  ],
+  "isFeatured": false,
+  "isDeal": true,
+  "dealTag": "Crisp Technology",
+  "isPublished": true,
+  "createdAt": "2026-09-15T12:00:00Z"
+},
+  {
+  "_id": "prod-app-whl-ac",
+  "name": "Whirlpool 1.5 Ton 5-Star Magicool Inverter Split AC with 6th Sense FastCool",
+  "slug": "whirlpool-1-5-ton-5-star-magicool-inverter-split-ac",
+  "brand": "Whirlpool",
+  "category": "appliances",
+  "subcategory": "air-conditioners",
+  "sku": "WHL-AC-15-MAG",
+  "description": "Beat extreme coastal heat up to 52°C. Whirlpool Magicool 1.5 Ton 5-Star Split AC features 6th Sense FastCool Technology that chills the room instantly. 100% Pure Copper Condenser with RustShield coating provides long-lasting resistance against coastal humidity and salt air.",
+  "images": [
+      "/products/Samsung/Television/imgi_82_in-mini-led-m80h-585585-ua55m80haulxl-thumb-551955198.png",
+      "/products/Samsung/Television/imgi_88_in-mini-led-m70h-583858-ua50m70haulxl-thumb-551956580.png",
+    ],
+  "mrp": 64990,
+  "price": 41490,
+  "discountPercentage": 36,
+  "stock": 9,
+  "rating": 4.8,
+  "reviewCount": 45,
+  "energyRating": "5 Star BEE Certified (ISEER 5.15)",
+  "capacity": "1.5 Ton",
+  "warranty": "1 Year Comprehensive + 5 Years on PCB + 10 Years on Inverter Compressor",
+  "features": [
+    "6th Sense FastCool Technology for Rapid Room Chilling",
+    "100% Pure Copper Tubes with RustShield Protection",
+    "Self-Clean Mode Prevents Mildew and Dust Accumulation",
+    "Gas Leak Alert & Advanced Self-Diagnosis",
+    "IntelliSense Inverter Compressor with High Energy Savings"
+  ],
+  "specifications": [
+    {
+      "groupName": "Performance",
+      "items": [
+        {
+          "key": "Cooling Capacity",
+          "value": "5100 Watts"
+        },
+        {
+          "key": "ISEER Value",
+          "value": "5.15"
+        },
+        {
+          "key": "Noise Level",
+          "value": "37 dB(A)"
+        }
+      ]
+    }
+  ],
+  "dimensions": "880 x 285 x 210 mm",
+  "weight": "10 kg (Indoor) / 30 kg (Outdoor)",
+  "deliveryInfo": "Includes free delivery and technician installation coordination.",
+  "tags": [
+    "whirlpool",
+    "ac",
+    "air-conditioner",
+    "inverter",
+    "5-star",
+    "magicool"
+  ],
+  "isFeatured": true,
+  "isDeal": false,
+  "isPublished": true,
+  "createdAt": "2026-09-14T12:00:00Z"
+},
+  {
+  "_id": "prod-app-whl-ref2",
+  "name": "Whirlpool 265L 3-Star IntelliFresh Inverter Double Door Refrigerator with Convertible 10-in-1",
+  "slug": "whirlpool-265l-3-star-intellifresh-inverter-double-door-refrigerator",
+  "brand": "Whirlpool",
+  "category": "appliances",
+  "subcategory": "refrigerators",
+  "sku": "WHL-REF-265-INT",
+  "description": "The smart refrigeration choice for modern homes. Whirlpool IntelliFresh 265L features 10-in-1 Convertible Modes to suit every family occasion. IntelliSense Inverter Technology adapts cooling dynamically, saving power and ensuring 15-day garden freshness for produce.",
+  "images": [
+      "/products/Whirlpool/Refrigerator/imgi_136_NEO-SP278-PRM-Wine-Velvet-2s_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_139_NEO-SP278-PRM-Sapphire-Velvet-2s_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_119_Alpha-Steel-Front.jpg",
+    ],
+  "mrp": 36250,
+  "price": 27490,
+  "discountPercentage": 24,
+  "stock": 14,
+  "rating": 4.7,
+  "reviewCount": 62,
+  "energyRating": "3 Star BEE Rating",
+  "capacity": "265 Litres",
+  "warranty": "1 Year Comprehensive + 10 Years on Compressor",
+  "features": [
+    "Convertible 10-in-1 Modes for Tailored Family Storage",
+    "IntelliSense Inverter Compressor with Low Power Usage",
+    "Zeolite Technology Prevents Excessive Ripening of Fruits",
+    "Microblock Technology Prevents 99% Bacterial Growth",
+    "Honeycomb Moisture Lock Vegetable Crisper"
+  ],
+  "specifications": [
+    {
+      "groupName": "Dimensions & Capacity",
+      "items": [
+        {
+          "key": "Gross Capacity",
+          "value": "265 Litres"
+        },
+        {
+          "key": "Door Finish",
+          "value": "German Steel Finish"
+        },
+        {
+          "key": "Defrosting",
+          "value": "Frost Free"
+        }
+      ]
+    }
+  ],
+  "dimensions": "570 x 1590 x 670 mm",
+  "weight": "53 kg",
+  "deliveryInfo": "Express delivery in 24-48 hours. Safe doorstep transit guaranteed.",
+  "tags": [
+    "whirlpool",
+    "refrigerator",
+    "intellifresh",
+    "double-door",
+    "convertible"
+  ],
+  "isFeatured": true,
+  "isDeal": true,
+  "dealTag": "Intellifresh",
+  "isPublished": true,
+  "createdAt": "2026-09-13T12:00:00Z"
+},
+  {
+  "_id": "prod-app-whl-fl",
+  "name": "Whirlpool 8kg 5-Star Supreme Care Inverter Front Load Washing Machine with 6th Sense SoftMove",
+  "slug": "whirlpool-8kg-5-star-supreme-care-inverter-front-load-washing-machine",
+  "brand": "Whirlpool",
+  "category": "appliances",
+  "subcategory": "washing-machines",
+  "sku": "WHL-WM-8KG-FL",
+  "description": "European craftsmanship at its finest. Whirlpool Supreme Care 8kg Front Loader is powered by the ultra-silent Zen Inverter Motor. 6th Sense SoftMove adapts drum rotation to each fabric type, while FreshCare+ gently tumbles garments with steam for up to 6 hours after cycle ends.",
+  "images": [
+      "/products/Whirlpool/Washing Machine/imgi_10_169871-440-440.webp",
+      "/products/Whirlpool/Washing Machine/imgi_12_173205-440-440.webp",
+      "/products/Whirlpool/Washing Machine/imgi_13_167853-440-440.webp",
+    ],
+  "mrp": 47500,
+  "price": 35990,
+  "discountPercentage": 24,
+  "stock": 8,
+  "rating": 4.9,
+  "reviewCount": 38,
+  "energyRating": "5 Star BEE Certified",
+  "capacity": "8.0 kg",
+  "warranty": "2 Years Comprehensive + 10 Years Inverter Motor Warranty",
+  "features": [
+    "6th Sense SoftMove Intelligent Drum Movements",
+    "FreshCare+ Steam Action Keeps Clothes Fresh for 6 Hours",
+    "Zen Direct Drive Motor for Whisper-Quiet Operation",
+    "Colours 15° Cycle for Long-Lasting Fabric Brilliance",
+    "1400 RPM High-Speed Extraction Spin"
+  ],
+  "specifications": [
+    {
+      "groupName": "Technical Details",
+      "items": [
+        {
+          "key": "Max Spin Speed",
+          "value": "1400 RPM"
+        },
+        {
+          "key": "Motor",
+          "value": "Zen Direct Drive Inverter"
+        },
+        {
+          "key": "Drum Volume",
+          "value": "58 Litres Stainless Steel"
+        }
+      ]
+    }
+  ],
+  "dimensions": "595 x 850 x 605 mm",
+  "weight": "73 kg",
+  "deliveryInfo": "Includes free unboxing and demonstration at your home.",
+  "tags": [
+    "whirlpool",
+    "washing-machine",
+    "front-load",
+    "supreme-care",
+    "inverter"
+  ],
+  "isFeatured": true,
+  "isDeal": false,
+  "isPublished": true,
+  "createdAt": "2026-09-12T12:00:00Z"
+},
+  {
+  "_id": "prod-app-whl-wm",
+  "name": "Whirlpool 8.0kg 5-Star Stainwash Pro Fully Automatic Top Load Washing Machine",
+  "slug": "whirlpool-8kg-5-star-stainwash-pro-top-load-washing-machine",
+  "brand": "Whirlpool",
+  "category": "appliances",
+  "subcategory": "washing-machines",
+  "sku": "WHL-WM-8KG-STN",
+  "description": "Whirlpool Stainwash Pro features an In-Built Heater that heats water up to 60°C to eliminate 50 tough stains including tea, coffee, turmeric, and grease. 6th Sense Stainwash Technology with 3 hot water modes guarantees spotless results even in hard Kerala water.",
+  "images": [
+      "/products/Whirlpool/Washing Machine/imgi_14_167858-440-440.webp",
+      "/products/Whirlpool/Washing Machine/imgi_17_170230-440-440.webp",
+      "/products/Whirlpool/Washing Machine/imgi_19_168398-440-440.webp",
+    ],
+  "mrp": 28750,
+  "price": 21990,
+  "discountPercentage": 24,
+  "stock": 12,
+  "rating": 4.8,
+  "reviewCount": 51,
+  "energyRating": "5 Star BEE Certified",
+  "capacity": "8.0 kg",
+  "warranty": "2 Years Comprehensive + 10 Years on Motor Warranty",
+  "features": [
+    "In-Built Heater removes 50 tough everyday stains",
+    "6th Sense Stainwash Technology with 3 Hot Water Modes",
+    "Spiro Wash Action for 20% Better Cleaning",
+    "Zero Pressure Fill Technology for Low Water Pressure Areas",
+    "Hard Water Wash Program with Soft-Close Glass Lid"
+  ],
+  "specifications": [
+    {
+      "groupName": "Wash Specs",
+      "items": [
+        {
+          "key": "Spin Speed",
+          "value": "740 RPM"
+        },
+        {
+          "key": "Tub Material",
+          "value": "Stainless Steel Spiro Drum"
+        },
+        {
+          "key": "Heater Option",
+          "value": "In-built (30°C, 40°C, 60°C)"
+        }
+      ]
+    }
+  ],
+  "dimensions": "540 x 870 x 560 mm",
+  "weight": "31 kg",
+  "deliveryInfo": "Free delivery and certified technician installation across Kerala.",
+  "tags": [
+    "whirlpool",
+    "washing-machine",
+    "top-load",
+    "stainwash",
+    "5-star"
+  ],
+  "isFeatured": true,
+  "isDeal": true,
+  "dealTag": "Stain Expert",
+  "isPublished": true,
+  "createdAt": "2026-09-11T12:00:00Z"
+},
+  {
+  "_id": "prod-app-lg-wm",
+  "name": "LG 8kg 5-Star AI Direct Drive Front Load Washing Machine with Steam",
+  "slug": "lg-8kg-5-star-ai-direct-drive-front-load-washing-machine",
+  "brand": "LG",
+  "category": "appliances",
+  "subcategory": "washing-machines",
+  "sku": "LG-WM-8KG-AIDD",
+  "description": "Engineered with AI Direct Drive (AI DD™), this LG 8kg Front Loader senses fabric weight and softness to select optimal washing motions from 20,000 patterns. Steam™ technology eliminates 99.9% of allergens and bacteria. TurboWash™ finishes a load in 59 minutes.",
+  "images": [
+      "/products/Samsung/Washing Machine/imgi_106_in-wd7000f-wd12fb7b34gbtl-thumb-553077550.jpg",
+      "/products/Samsung/Washing Machine/imgi_60_in-wd12fb8b9-12-7-kg-front-load-washer-dryer-combo-ai-wash-wd12fb8b94gbtl-thumb-548036398.png",
+    ],
+  "mrp": 51990,
+  "price": 38990,
+  "discountPercentage": 25,
+  "stock": 9,
+  "rating": 4.9,
+  "reviewCount": 56,
+  "energyRating": "5 Star BEE Certified",
+  "capacity": "8.0 kg",
+  "warranty": "2 Years Comprehensive + 10 Years on Inverter Direct Drive Motor",
+  "features": [
+    "AI DD™ Intelligent Fabric Sensing",
+    "Steam™ Allergy Care Certified",
+    "TurboWash™ 59-minute Fast Wash Cycle",
+    "6 Motion Direct Drive Motor",
+    "ThinQ™ Wi-Fi Smart Diagnostics"
+  ],
+  "specifications": [
+    {
+      "groupName": "Wash Technology",
+      "items": [
+        {
+          "key": "Motor Type",
+          "value": "Inverter Direct Drive"
+        },
+        {
+          "key": "Max Spin Speed",
+          "value": "1200 RPM"
+        },
+        {
+          "key": "Heater Option",
+          "value": "Up to 95°C"
+        }
+      ]
+    },
+    {
+      "groupName": "Dimensions & Finish",
+      "items": [
+        {
+          "key": "Dimensions (W x H x D)",
+          "value": "600 x 850 x 565 mm"
+        },
+        {
+          "key": "Finish Color",
+          "value": "Middle Black / Steel"
+        }
+      ]
+    }
+  ],
+  "dimensions": "600 x 850 x 565 mm",
+  "weight": "64 kg",
+  "deliveryInfo": "Includes free unboxing and demonstration by certified technician.",
+  "tags": [
+    "lg",
+    "washing-machine",
+    "front-load",
+    "ai-dd",
+    "5-star"
+  ],
+  "isFeatured": true,
+  "isDeal": true,
+  "dealTag": "Hot Seller",
+  "isPublished": true,
+  "createdAt": "2026-09-02T12:00:00Z"
+},
+  {
+  "_id": "prod-app-lg-ac",
+  "name": "LG DUALCOOL 1.5 Ton 5-Star AI Dual Inverter Split AC with Ocean Black Protection",
+  "slug": "lg-dualcool-1-5-ton-5-star-ai-dual-inverter-split-ac",
+  "brand": "LG",
+  "category": "appliances",
+  "subcategory": "air-conditioners",
+  "sku": "LG-AC-15-DUAL",
+  "description": "Conquer tropical Kerala heat and humidity with the LG DUALCOOL 1.5 Ton 5-Star AI Dual Inverter AC. AI Convertible 6-in-1 cooling adjusts tonnage dynamically. 100% Copper tubes with Ocean Black Fin protection prevent salt corrosion from coastal air.",
+  "images": [
+      "/products/Samsung/Television/imgi_113_in-uhd-u8000h-583562-583562-ua50u8500hulxl-thumb-551951902.png",
+      "/products/Samsung/Television/imgi_100_in-uhd-u8000h-585318-ua43u8400hulxl-thumb-551742221.png",
+    ],
+  "mrp": 68990,
+  "price": 44990,
+  "discountPercentage": 35,
+  "stock": 12,
+  "rating": 4.8,
+  "reviewCount": 78,
+  "energyRating": "5 Star BEE Certified (ISEER 5.2)",
+  "capacity": "1.5 Ton",
+  "warranty": "1 Year Comprehensive + 5 Years on PCB + 10 Years on Compressor with Gas Charging",
+  "features": [
+    "AI Convertible 6-in-1 Cooling",
+    "Dual Inverter Compressor",
+    "Ocean Black Fin anti-corrosion protection",
+    "HD Filter with Anti-Virus protection",
+    "Stabilizer Free Operation (120V - 290V)"
+  ],
+  "specifications": [
+    {
+      "groupName": "Cooling & Efficiency",
+      "items": [
+        {
+          "key": "Cooling Capacity",
+          "value": "5000 Watts"
+        },
+        {
+          "key": "ISEER Rating",
+          "value": "5.20"
+        },
+        {
+          "key": "Coil Material",
+          "value": "100% Pure Copper"
+        }
+      ]
+    }
+  ],
+  "dimensions": "837 x 308 x 189 mm",
+  "weight": "9 kg (Indoor) / 28 kg (Outdoor)",
+  "deliveryInfo": "Includes rapid delivery and authorized technician installation booking.",
+  "tags": [
+    "lg",
+    "ac",
+    "air-conditioner",
+    "dualcool",
+    "5-star",
+    "inverter"
+  ],
+  "isFeatured": true,
+  "isDeal": false,
+  "isPublished": true,
+  "createdAt": "2026-09-03T12:00:00Z"
+},
+  {
+  "_id": "prod-app-lg-oled",
+  "name": "LG 55-inch 4K OLED evo Smart TV with Dolby Vision & Atmos",
+  "slug": "lg-55-inch-4k-oled-evo-smart-tv",
+  "brand": "LG",
+  "category": "appliances",
+  "subcategory": "televisions",
+  "sku": "LG-TV-55-OLED",
+  "description": "Self-lit pixels deliver infinite contrast, true blacks, and over 1 billion rich colors. Powered by the α9 AI Processor 4K Gen6 with AI Super Upscaling. Dolby Vision IQ and Dolby Atmos bring authentic cinema to your home. 120Hz refresh and 0.1ms response for gaming.",
+  "images": [
+      "/products/Samsung/Television/imgi_45_in-oled-s95h-qa55s95hxulxl-thumb-551462223.png",
+      "/products/Samsung/Television/imgi_46_in-oled-s95h-qa55s95hxulxl-thumb-552131675.jpg",
+    ],
+  "mrp": 174990,
+  "price": 119990,
+  "discountPercentage": 31,
+  "stock": 6,
+  "rating": 4.9,
+  "reviewCount": 48,
+  "capacity": "55 Inch (139 cm)",
+  "warranty": "3 Years Comprehensive LG India Warranty",
+  "features": [
+    "Self-Lit OLED evo Technology with Infinite Contrast",
+    "α9 AI Processor 4K Gen6",
+    "Dolby Vision IQ & Dolby Atmos Audio",
+    "0.1ms Response Time with 120Hz & 4 HDMI 2.1 Ports",
+    "Magic Remote with Point & Scroll"
+  ],
+  "specifications": [
+    {
+      "groupName": "Display & Audio",
+      "items": [
+        {
+          "key": "Panel Type",
+          "value": "4K OLED evo"
+        },
+        {
+          "key": "Resolution",
+          "value": "3840 x 2160"
+        },
+        {
+          "key": "Sound Output",
+          "value": "40W 2.2 Channel Dolby Atmos"
+        }
+      ]
+    }
+  ],
+  "dimensions": "1222 x 703 x 45.1 mm",
+  "weight": "14.1 kg",
+  "deliveryInfo": "Includes free wall-mount installation by LG certified engineer.",
+  "tags": [
+    "lg",
+    "oled-tv",
+    "4k-tv",
+    "smart-tv",
+    "55-inch"
+  ],
+  "isFeatured": true,
+  "isDeal": true,
+  "dealTag": "Premium OLED",
+  "isPublished": true,
+  "createdAt": "2026-09-04T12:00:00Z"
+},
+  {
+  "_id": "prod-app-sam-ac",
+  "name": "Samsung 1.5 Ton 5-Star WindFree Inverter Split AC",
+  "slug": "samsung-1-5-ton-5-star-windfree-inverter-split-ac",
+  "brand": "Samsung",
+  "category": "appliances",
+  "subcategory": "air-conditioners",
+  "sku": "SAM-AC-15-WF",
+  "description": "Experience pleasant cool air without the chill of direct air blowing. Samsung WindFree™ cooling gently disperses air through 23,000 micro air holes. Saves up to 77% energy compared to fast cooling mode. SmartThings Wi-Fi lets you control cooling from your phone.",
+  "images": [
+      "/products/Samsung/Television/imgi_51_in-qled-qn80h-qa55qn80haulxl-thumb-551410121.png",
+      "/products/Samsung/Television/imgi_52_in-qled-qn80h-qa55qn80haulxl-thumb-551929868.jpg",
+    ],
+  "mrp": 71990,
+  "price": 46990,
+  "discountPercentage": 35,
+  "stock": 10,
+  "rating": 4.8,
+  "reviewCount": 63,
+  "energyRating": "5 Star BEE Certified",
+  "capacity": "1.5 Ton",
+  "warranty": "1 Year Comprehensive + 5 Years on PCB + 10 Years on Digital Inverter Compressor",
+  "features": [
+    "WindFree™ Cooling with 23,000 Micro-Holes",
+    "AI Auto Cooling & SmartThings App Integration",
+    "Digital Inverter Boost with 73% Power Saving",
+    "Copper Anti-Bacterial Filter",
+    "Durafin™ Ultra Anti-Corrosion Condenser"
+  ],
+  "specifications": [
+    {
+      "groupName": "Specifications",
+      "items": [
+        {
+          "key": "Capacity",
+          "value": "1.5 Ton (5000 W)"
+        },
+        {
+          "key": "ISEER",
+          "value": "5.16"
+        },
+        {
+          "key": "Refrigerant",
+          "value": "R32"
+        }
+      ]
+    }
+  ],
+  "dimensions": "820 x 299 x 215 mm",
+  "weight": "9.2 kg (Indoor) / 29 kg (Outdoor)",
+  "deliveryInfo": "Fast dispatch across Kerala with professional installation support.",
+  "tags": [
+    "samsung",
+    "windfree",
+    "ac",
+    "inverter-ac",
+    "5-star"
+  ],
+  "isFeatured": true,
+  "isDeal": false,
+  "isPublished": true,
+  "createdAt": "2026-09-05T12:00:00Z"
+},
+  {
+  "_id": "prod-app-sam-ref",
+  "name": "Samsung 580L French Door Twin Cooling Plus Refrigerator",
+  "slug": "samsung-580l-french-door-twin-cooling-plus-refrigerator",
+  "brand": "Samsung",
+  "category": "appliances",
+  "subcategory": "refrigerators",
+  "sku": "SAM-REF-580-FR",
+  "description": "Transform your kitchen with the Samsung 580L French Door Refrigerator. Twin Cooling Plus creates independent cooling zones for fridge and freezer, preventing odor mixing and keeping groceries fresh up to 2x longer. Digital Inverter ensures silent, energy-smart cooling.",
+  "images": [
+      "/products/LG/Refrigerator/lg-side-by-side-black.avif",
+      "/products/LG/Refrigerator/lg-687l-side-by-side.webp",
+      "/products/LG/Refrigerator/side by side door  black.avif",
+    ],
+  "mrp": 112990,
+  "price": 84990,
+  "discountPercentage": 25,
+  "stock": 5,
+  "rating": 4.8,
+  "reviewCount": 37,
+  "energyRating": "Inverter Grade Efficiency",
+  "capacity": "580 Litres",
+  "warranty": "1 Year Comprehensive + 20 Years on Digital Inverter Compressor",
+  "features": [
+    "Twin Cooling Plus Independent Airflows",
+    "Digital Inverter Technology with 20-Year Warranty",
+    "Fingerprint Resistant Matte Steel Finish",
+    "Power Cool & Power Freeze for Quick Chilling",
+    "EZ-Open™ Handles & Big Bottle Door Bins"
+  ],
+  "specifications": [
+    {
+      "groupName": "Capacity & Dimensions",
+      "items": [
+        {
+          "key": "Net Total Capacity",
+          "value": "580 Litres"
+        },
+        {
+          "key": "Dimensions (W x H x D)",
+          "value": "817 x 1780 x 765 mm"
+        },
+        {
+          "key": "Weight",
+          "value": "104 kg"
+        }
+      ]
+    }
+  ],
+  "dimensions": "817 x 1780 x 765 mm",
+  "weight": "104 kg",
+  "deliveryInfo": "Includes careful delivery, unpacking, and leveled positioning in your kitchen.",
+  "tags": [
+    "samsung",
+    "french-door",
+    "refrigerator",
+    "twin-cooling"
+  ],
+  "isFeatured": true,
+  "isDeal": true,
+  "dealTag": "Flagship Refrigerator",
+  "isPublished": true,
+  "createdAt": "2026-09-06T12:00:00Z"
+},
+  {
+  "_id": "prod-app-sam-mw",
+  "name": "Samsung 28L Slim Fry Convection Microwave Oven with Tandoor Technology",
+  "slug": "samsung-28l-slim-fry-convection-microwave-oven",
+  "brand": "Samsung",
+  "category": "appliances",
+  "subcategory": "kitchen-appliances",
+  "sku": "SAM-MW-28L-SLIM",
+  "description": "Crispy fried taste with minimal oil. Samsung Slim Fry™ circulates hot air around foods for a healthy crunch without deep frying. Tandoor Technology replicates authentic clay tandoor heat up to 200°C for making fluffy rotis and kebabs. Ceramic Enamel cavity is 99.9% antibacterial and easy to clean.",
+  "images": [
+      "/products/Samsung/Washing Machine/imgi_89_in-wd5000f-wd12fg5b34bbtl-thumb-550754046.png",
+      "/products/Samsung/Washing Machine/imgi_60_in-wd12fb8b9-12-7-kg-front-load-washer-dryer-combo-ai-wash-wd12fb8b94gbtl-thumb-548036398.png",
+    ],
+  "mrp": 21990,
+  "price": 16490,
+  "discountPercentage": 25,
+  "stock": 14,
+  "rating": 4.7,
+  "reviewCount": 49,
+  "capacity": "28 Litres",
+  "warranty": "1 Year Comprehensive + 10 Years on Ceramic Enamel Cavity",
+  "features": [
+    "Slim Fry™ Technology for Oil-Free Crispy Cooking",
+    "Tandoor Technology up to 200°C for Rotis and Naans",
+    "Curd Any Time Function for Natural Homemade Yogurt",
+    "Ceramic Enamel Cavity with 10-Year Warranty",
+    "Deodorization Setting to Remove Food Odors"
+  ],
+  "specifications": [
+    {
+      "groupName": "Performance",
+      "items": [
+        {
+          "key": "Microwave Power",
+          "value": "900 Watts"
+        },
+        {
+          "key": "Convection Power",
+          "value": "2100 Watts"
+        },
+        {
+          "key": "Cavity Coating",
+          "value": "Ceramic Enamel"
+        }
+      ]
+    }
+  ],
+  "dimensions": "517 x 310 x 475 mm",
+  "weight": "17.5 kg",
+  "deliveryInfo": "Includes crusty plate and wire rack with delivery.",
+  "tags": [
+    "samsung",
+    "microwave",
+    "slim-fry",
+    "convection",
+    "kitchen"
+  ],
+  "isFeatured": false,
+  "isDeal": false,
+  "isPublished": true,
+  "createdAt": "2026-09-07T12:00:00Z"
+},
+  {
+  "_id": "prod-app-ifb-ac",
+  "name": "IFB FastCool 1.5 Ton 5-Star Gold Series Heavy Duty Inverter Split AC",
+  "slug": "ifb-fastcool-1-5-ton-5-star-gold-series-inverter-split-ac",
+  "brand": "IFB",
+  "category": "appliances",
+  "subcategory": "air-conditioners",
+  "sku": "IFB-AC-15-GOLD",
+  "description": "Designed for extreme high-heat environments up to 55°C. IFB FastCool Gold Series features automotive-grade Titan Gold coating on both evaporator and condenser fins, preventing rust and moisture corrosion in humid coastal Kerala. 7-Stage air purification ensures pristine air.",
+  "images": [
+      "/products/Samsung/Television/imgi_88_in-mini-led-m70h-583858-ua50m70haulxl-thumb-551956580.png",
+      "/products/Samsung/Television/imgi_113_in-uhd-u8000h-583562-583562-ua50u8500hulxl-thumb-551951902.png",
+    ],
+  "mrp": 61990,
+  "price": 41990,
+  "discountPercentage": 32,
+  "stock": 8,
+  "rating": 4.8,
+  "reviewCount": 44,
+  "energyRating": "5 Star BEE Certified",
+  "capacity": "1.5 Ton",
+  "warranty": "1 Year Machine + 4 Years PCB + 10 Years Inverter Compressor Warranty",
+  "features": [
+    "Heavy Duty Cooling at 55°C Ambient Temperature",
+    "Titan Gold Evaporator & Condenser Fins for Rust Resistance",
+    "7-Stage Air Purification with Bio Filter & Vitamin C",
+    "Dual Inverter Heavy Duty Twin Compressor",
+    "100% Inner Grooved Pure Copper Tubes"
+  ],
+  "specifications": [
+    {
+      "groupName": "Technical Data",
+      "items": [
+        {
+          "key": "Cooling Capacity",
+          "value": "5200 Watts"
+        },
+        {
+          "key": "ISEER",
+          "value": "5.20"
+        },
+        {
+          "key": "Coil Material",
+          "value": "100% Copper with Titan Gold"
+        }
+      ]
+    }
+  ],
+  "dimensions": "880 x 280 x 205 mm",
+  "weight": "10 kg (Indoor) / 30 kg (Outdoor)",
+  "deliveryInfo": "Doorstep dispatch with technician installation coordination.",
+  "tags": [
+    "ifb",
+    "ibf",
+    "fastcool",
+    "air-conditioner",
+    "5-star",
+    "inverter"
+  ],
+  "isFeatured": true,
+  "isDeal": true,
+  "dealTag": "Heavy Duty Cooling",
+  "isPublished": true,
+  "createdAt": "2026-09-08T12:00:00Z"
+},
+  {
+  "_id": "prod-app-ifb-top",
+  "name": "IFB DeepClean 8.0kg Fully Automatic Top Load Washing Machine",
+  "slug": "ifb-deepclean-8kg-fully-automatic-top-load-washing-machine",
+  "brand": "IFB",
+  "category": "appliances",
+  "subcategory": "washing-machines",
+  "sku": "IFB-WM-8KG-TL",
+  "description": "Experience effortless high-efficiency laundry with IFB DeepClean 8kg Top Loader. Features Triadic Pulsator with 3-way wash action, Aqua Energie built-in hard water filter, Bi-axial 360-degree rotation, and 3D Waterfall technology that forces detergent deep into fibers.",
+  "images": [
+      "/products/Samsung/Washing Machine/imgi_100_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454831.png",
+      "/products/Samsung/Washing Machine/imgi_108_in-energylabel-product-wt10c4260gg-tl-thumb-551925024.png",
+    ],
+  "mrp": 34990,
+  "price": 26490,
+  "discountPercentage": 24,
+  "stock": 11,
+  "rating": 4.7,
+  "reviewCount": 38,
+  "energyRating": "5 Star BEE Certified",
+  "capacity": "8.0 kg",
+  "warranty": "4 Years Machine Warranty + 10 Years Motor Warranty + 10 Years Spares Support",
+  "features": [
+    "Triadic Pulsator with 3D Waterfall Wash Action",
+    "Aqua Energie In-built Hard Water Softener",
+    "Soft-Close Toughened Glass Hydraulic Lid",
+    "Crescent Moon Drum Protects Garments",
+    "Auto Tub Clean & Lint Filter"
+  ],
+  "specifications": [
+    {
+      "groupName": "Performance Specs",
+      "items": [
+        {
+          "key": "Spin Speed",
+          "value": "720 RPM"
+        },
+        {
+          "key": "Drum Material",
+          "value": "Stainless Steel Crescent Moon"
+        },
+        {
+          "key": "Programs",
+          "value": "8 Dedicated Wash Programs"
+        }
+      ]
+    }
+  ],
+  "dimensions": "570 x 950 x 590 mm",
+  "weight": "39 kg",
+  "deliveryInfo": "Includes free unboxing and demonstration at your home.",
+  "tags": [
+    "ifb",
+    "ibf",
+    "washing-machine",
+    "top-load",
+    "5-star"
+  ],
+  "isFeatured": false,
+  "isDeal": false,
+  "isPublished": true,
+  "createdAt": "2026-09-09T12:00:00Z"
+},
+  {
+  "_id": "prod-app-ifb-dw",
+  "name": "IFB Neptune FX 12 Place Setting Free Standing Dishwasher with Steam Wash",
+  "slug": "ifb-neptune-fx-12-place-setting-free-standing-dishwasher",
+  "brand": "IFB",
+  "category": "appliances",
+  "subcategory": "kitchen-appliances",
+  "sku": "IFB-DW-12-NEP",
+  "description": "Specially engineered for Indian cooking styles, greasy kadhais, and oily masalas. IFB Neptune FX accommodates 12 place settings with height-adjustable baskets. 70°C hygienic hot wash eliminates 99.9% of bacteria and melts tough ghee residues. Eco wash uses only 9L water.",
+  "images": [
+      "/products/Samsung/Washing Machine/imgi_106_in-wd7000f-wd12fb7b34gbtl-thumb-553077550.jpg",
+      "/products/Samsung/Washing Machine/imgi_100_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454831.png",
+    ],
+  "mrp": 43990,
+  "price": 33990,
+  "discountPercentage": 23,
+  "stock": 7,
+  "rating": 4.8,
+  "reviewCount": 29,
+  "capacity": "12 Place Settings",
+  "warranty": "2 Years Comprehensive IFB India Warranty",
+  "features": [
+    "Hot Water Hygienic Wash at 70°C for Greasy Masalas & Kadhais",
+    "Quick 40-Minute Express Wash Cycle",
+    "Built-in Water Softener Protects Against Hard Water Scaling",
+    "Eco Wash Consumes Only 9 Litres of Water",
+    "Foldable Racks Accommodate Large Pressure Cookers"
+  ],
+  "specifications": [
+    {
+      "groupName": "Dishwasher Specifications",
+      "items": [
+        {
+          "key": "Place Settings",
+          "value": "12 Place Settings"
+        },
+        {
+          "key": "Water Consumption",
+          "value": "9 Litres in Eco Mode"
+        },
+        {
+          "key": "Noise Level",
+          "value": "49 dB (Whisper Quiet)"
+        }
+      ]
+    }
+  ],
+  "dimensions": "598 x 845 x 600 mm",
+  "weight": "44 kg",
+  "deliveryInfo": "Includes starter detergent, rinse aid, and free plumbing demo.",
+  "tags": [
+    "ifb",
+    "ibf",
+    "dishwasher",
+    "kitchen",
+    "hygiene-steam"
+  ],
+  "isFeatured": true,
+  "isDeal": false,
+  "isPublished": true,
+  "createdAt": "2026-09-10T12:00:00Z"
+},
   // --- APPLIANCES (22 items) ---
   {
     _id: 'prod-app-01',
@@ -189,8 +1706,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'LG-REF-655-SBS',
     description: 'Experience massive storage and superior food freshness with the LG 655 Litres Side-by-Side Refrigerator. Engineered with LG Inverter Linear Compressor for up to 51% energy savings and silent operation. Multi Air Flow ensures uniform cooling throughout.',
     images: [
-      'https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&w=1000&q=80',
+      '/products/LG/lg-side-by-side-black.avif',
+      '/products/LG/lg-687l-side-by-side.webp',
+      '/products/LG/lg-double-door-black.webp'
     ],
     mrp: 104990,
     price: 79990,
@@ -206,7 +1724,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Multi Air Flow Cooling Vents',
       'Express Freeze Function',
       'Door Open Acoustic Alarm',
-      'Toughened Glass Shelves',
+      'Toughened Glass Shelves'
     ],
     specifications: [
       {
@@ -215,7 +1733,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
           { key: 'Model', value: 'GL-B257SL33' },
           { key: 'Door Style', value: 'Side-by-Side Dual Door' },
           { key: 'Gross Capacity', value: '655 L' },
-          { key: 'Color Finish', value: 'Dazzle Steel' },
+          { key: 'Color Finish', value: 'Dazzle Steel' }
         ],
       },
       {
@@ -223,16 +1741,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
         items: [
           { key: 'Compressor Type', value: 'Smart Inverter Linear' },
           { key: 'Refrigerant', value: 'R600a (Eco-Friendly)' },
-          { key: 'Defrosting Type', value: 'Frost Free' },
+          { key: 'Defrosting Type', value: 'Frost Free' }
         ],
       },
       {
         groupName: 'Dimensions & Weight',
         items: [
           { key: 'Dimensions (W x H x D)', value: '913 x 1790 x 735 mm' },
-          { key: 'Net Weight', value: '116 kg' },
+          { key: 'Net Weight', value: '116 kg' }
         ],
-      },
+      }
     ],
     dimensions: '913 x 1790 x 735 mm',
     weight: '116 kg',
@@ -254,9 +1772,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'SAM-REF-253-3S',
     description: 'Perfect for modern Indian homes of 3 to 4 members. The Samsung 253 Litres Double Door refrigerator comes with a Digital Inverter Compressor that automatically adjusts cooling speed across 7 levels in response to cooling demand.',
     images: [
-      'https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_124_H-340L-3S-INV-DECO-INTUI-STEEL-front.jpg",
+            "/products/Whirlpool/Refrigerator/imgi_129_NEO-SP278-PRM-ATHENA-STEEL-2S--Y_OPS.jpg"
+      ],
     mrp: 33990,
     price: 25490,
     discountPercentage: 25,
@@ -271,7 +1789,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'All-Around Cooling system',
       'Deodorizer for fresh odor-free interior',
       'MoistFresh Zone vegetable crisper',
-      'Stabilizer Free Operation (100V - 300V)',
+      'Stabilizer Free Operation (100V - 300V)'
     ],
     specifications: [
       {
@@ -280,9 +1798,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
           { key: 'Model', value: 'RT28C3053S8/HL' },
           { key: 'Capacity', value: '253 L' },
           { key: 'Door Type', value: 'Double Door Top Mount' },
-          { key: 'Color', value: 'Elegant Inox' },
+          { key: 'Color', value: 'Elegant Inox' }
         ],
-      },
+      }
     ],
     dimensions: '555 x 1545 x 637 mm',
     weight: '46 kg',
@@ -303,8 +1821,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'WHL-REF-240-TRIP',
     description: 'Whirlpool Protton 3-door refrigerator features 3 separate zones for 0% odor mixing. Features 6th Sense ActiveFresh technology that prevents up to 99% bacterial growth and keeps fruits and vegetables garden fresh for twice as long.',
     images: [
-      'https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_142_IF-INV-CNV-455-Alpha-Steel_Front.jpg",
+            "/products/Whirlpool/Refrigerator/imgi_172_IFPRO-INV-CNV-375GD-CRYSTAL-MIRROR-2S--Y_OPS.jpg"
+      ],
     mrp: 35500,
     price: 27900,
     discountPercentage: 21,
@@ -318,16 +1837,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Three Separate Temperature Zones',
       '6th Sense ActiveFresh Technology',
       'Microblock Technology prevents 99% bacterial growth',
-      'Moisture Retention Crisper Drawer',
+      'Moisture Retention Crisper Drawer'
     ],
     specifications: [
       {
         groupName: 'Specifications',
         items: [
           { key: 'Configuration', value: 'Triple Door Multi-Zone' },
-          { key: 'Finish', value: 'Alpha Steel' },
+          { key: 'Finish', value: 'Alpha Steel' }
         ],
-      },
+      }
     ],
     dimensions: '687 x 1629 x 559 mm',
     weight: '52 kg',
@@ -348,9 +1867,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'BOS-WM-8KG-FL',
     description: 'German engineered Bosch 8kg front loader equipped with EcoSilence Drive brushless motor for whisper quiet wash cycles and extended longevity. AntiTangle and ActiveWater Plus sensors optimize water usage down to each single garment.',
     images: [
-      'https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Washing Machine/imgi_41_in-ww8400d-ww12db8b54gstl-thumb-543876715.png",
+            "/products/Samsung/Washing Machine/imgi_42_in-ww8400d-ww12db8b54gstl-thumb-543876719.png"
+      ],
     mrp: 52990,
     price: 39490,
     discountPercentage: 25,
@@ -365,7 +1884,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'ActiveWater Plus Automatic Load Adjustment',
       'SpeedPerfect - 65% faster wash without compromising care',
       'AllergyPlus / Hygiene Program removes 99.9% germs',
-      'Anti-Vibration Side Walls for rock solid stability',
+      'Anti-Vibration Side Walls for rock solid stability'
     ],
     specifications: [
       {
@@ -374,9 +1893,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
           { key: 'Model', value: 'WAJ2846SIN' },
           { key: 'Max Spin Speed', value: '1400 RPM' },
           { key: 'Tub Material', value: 'Stainless Steel VarioDrum' },
-          { key: 'In-built Heater', value: 'Yes (Up to 90°C)' },
+          { key: 'In-built Heater', value: 'Yes (Up to 90°C)' }
         ],
-      },
+      }
     ],
     dimensions: '598 x 848 x 590 mm',
     weight: '71 kg',
@@ -390,16 +1909,17 @@ export const SAMPLE_PRODUCTS: Product[] = [
   },
   {
     _id: 'prod-app-05',
-    name: 'IFB Senator Neo SXS 7kg 5-Star Front Load Washing Machine',
-    slug: 'ifb-senator-neo-sxs-7kg-5-star-front-load-washing-machine',
+    name: 'IFB Senator Neo SXS 8kg 5-Star Front Load Washing Machine with Steam',
+    slug: 'ifb-senator-neo-sxs-8kg-5-star-front-load-washing-machine',
     brand: 'IFB',
     category: 'appliances',
     subcategory: 'washing-machines',
-    sku: 'IFB-WM-7KG-SXS',
-    description: 'IFB 7kg Front Loader features 3D Warm Wash, Power Dual Steam, and Aqua Energie filter that breaks down calcium bicarbonates in hard water, protecting fabric texture and color brilliance.',
+    sku: 'IFB-WM-8KG-SXS',
+    description: 'India\'s laundry specialist. IFB Senator Neo 8kg features Power Steam technology at 99.99% germ and allergen kill rate, 3D Warm Wash system, and built-in Aqua Energie filter that softens hard Kerala water. Crescent Moon Drum prevents snagging.',
     images: [
-      'https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Washing Machine/imgi_29_in-ww6000d-529739-529739-ww90dg6u24astl-thumb-544511177.png",
+            "/products/Samsung/Washing Machine/imgi_30_in-ww6000d-529739-529739-ww90dg6u24astl-thumb-544511178.png"
+      ],
     mrp: 41990,
     price: 32490,
     discountPercentage: 23,
@@ -413,21 +1933,21 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Steam Wash Cycle with 99.99% allergen reduction',
       'Aqua Energie built-in hard water softener',
       'Crescent Moon Drum protects delicate fabrics',
-      'Ball Valve Technology preserves detergent',
+      'Ball Valve Technology preserves detergent'
     ],
     specifications: [
       {
         groupName: 'Wash Specs',
         items: [
           { key: 'Max Spin Speed', value: '1200 RPM' },
-          { key: 'Programs', value: '14 Wash Cycles' },
+          { key: 'Programs', value: '14 Wash Cycles' }
         ],
-      },
+      }
     ],
     dimensions: '598 x 875 x 606 mm',
     weight: '68 kg',
     deliveryInfo: 'Standard 24-48 hr dispatch.',
-    tags: ['ifb', 'washing-machine', 'steam-wash'],
+    tags: ['ifb', 'ibf', 'washing-machine', 'steam-wash', '5-star'],
     isFeatured: false,
     isDeal: false,
     isPublished: true,
@@ -443,8 +1963,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'SAM-WM-8KG-ECO',
     description: 'Intelligent AI Control personalizes your washing routine by remembering habits and suggesting cycles. EcoBubble transforms detergent into bubbles that penetrate fabric 40x faster even in cold water.',
     images: [
-      'https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Washing Machine/imgi_76_in-front-loading-washer-ww10t534daws1-374541-ww80t504dab-tl-thumb-550754022.png",
+            "/products/Samsung/Washing Machine/imgi_77_in-front-loading-washer-ww10t534daws1-374541-ww80t504dab-tl-thumb-550754025.png"
+      ],
     mrp: 48990,
     price: 36990,
     discountPercentage: 24,
@@ -458,16 +1979,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'SmartThings App WiFi Connectivity',
       'AI Pattern Recognition & Cycle Suggestions',
       'EcoBubble Cold Wash Technology',
-      'Hygiene Steam with 99.9% Bacteria Removal',
+      'Hygiene Steam with 99.9% Bacteria Removal'
     ],
     specifications: [
       {
         groupName: 'General',
         items: [
           { key: 'Spin Speed', value: '1400 RPM' },
-          { key: 'Motor', value: 'Digital Inverter Motor' },
+          { key: 'Motor', value: 'Digital Inverter Motor' }
         ],
-      },
+      }
     ],
     dimensions: '600 x 850 x 550 mm',
     weight: '65 kg',
@@ -488,9 +2009,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'SNY-TV-55-4K',
     description: 'Immerse in breathtaking 4K picture quality powered by the Sony X1 4K Processor. Live Color technology and 4K X-Reality PRO upscale every single frame with cinema-grade realism. Dolby Audio with Open Baffle Stereo Speakers.',
     images: [
-      'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1509281373149-e957c6296406?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Television/imgi_45_in-oled-s95h-qa55s95hxulxl-thumb-551462223.png",
+            "/products/Samsung/Television/imgi_46_in-oled-s95h-qa55s95hxulxl-thumb-552131675.jpg"
+      ],
     mrp: 99900,
     price: 57990,
     discountPercentage: 42,
@@ -504,7 +2025,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Google TV with Voice Search & Chromecast Built-in',
       'Dolby Audio 20 Watts Open Baffle Speakers',
       'Apple AirPlay & HomeKit Support',
-      'PlayStation 5 Auto HDR Tone Mapping Gaming Mode',
+      'PlayStation 5 Auto HDR Tone Mapping Gaming Mode'
     ],
     specifications: [
       {
@@ -513,7 +2034,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
           { key: 'Screen Size', value: '55 Inches (138.8 cm)' },
           { key: 'Resolution', value: '3840 x 2160 Pixels (4K UHD)' },
           { key: 'Refresh Rate', value: '60 Hz' },
-          { key: 'Sound Output', value: '20W Dolby Audio' },
+          { key: 'Sound Output', value: '20W Dolby Audio' }
         ],
       },
       {
@@ -521,9 +2042,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
         items: [
           { key: 'HDMI Ports', value: '3 Ports (eARC Supported)' },
           { key: 'USB Ports', value: '2 Ports' },
-          { key: 'WiFi & Bluetooth', value: 'Dual Band WiFi 5 + BT 5.0' },
+          { key: 'WiFi & Bluetooth', value: 'Dual Band WiFi 5 + BT 5.0' }
         ],
-      },
+      }
     ],
     dimensions: '1243 x 729 x 84 mm',
     weight: '13.9 kg',
@@ -545,8 +2066,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'LG-TV-43-4K',
     description: 'Crisp 4K HDR10 Pro imagery with the Alpha 5 Gen 6 AI Processor 4K. Features LG WebOS 23 with quick cards, Apple AirPlay 2, Magic Remote compatibility, and Game Optimizer dashboard.',
     images: [
-      'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Television/imgi_70_in-qled-qn70h-qa43qn70haulxl-thumb-551772573.png",
+            "/products/Samsung/Television/imgi_71_in-qled-qn70h-qa43qn70haulxl-thumb-551925397.jpg"
+      ],
     mrp: 49990,
     price: 31990,
     discountPercentage: 36,
@@ -559,16 +2081,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Alpha 5 AI Processor Gen6 with 4K Upscaling',
       'WebOS 23 with personalized user profiles',
       'AI Sound Virtual 5.1 Surround Sound',
-      'Filmmaker Mode for authentic cinema color',
+      'Filmmaker Mode for authentic cinema color'
     ],
     specifications: [
       {
         groupName: 'Display',
         items: [
           { key: 'Resolution', value: '3840 x 2160 Pixels' },
-          { key: 'HDR', value: 'HDR10 / HLG' },
+          { key: 'HDR', value: 'HDR10 / HLG' }
         ],
-      },
+      }
     ],
     dimensions: '967 x 564 x 57 mm',
     weight: '8.8 kg',
@@ -589,8 +2111,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'SAM-TV-65-CRYS',
     description: 'Transform your living room into an expansive theater with the Samsung 65-inch Crystal 4K Vivid Pro. PurColor renders lifelike shades, while Q-Symphony harmonizes TV and soundbar speakers simultaneously.',
     images: [
-      'https://images.unsplash.com/photo-1509281373149-e957c6296406?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Television/imgi_33_in-microrgb-r95h-mra65r95hxuxxl-thumb-551486660.png",
+            "/products/Samsung/Television/imgi_34_in-microrgb-r95h-mra65r95hxuxxl-thumb-552118576.jpg"
+      ],
     mrp: 99900,
     price: 64990,
     discountPercentage: 35,
@@ -603,16 +2126,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Crystal Processor 4K Color Upscaling',
       'PurColor and Motion Xcelerator',
       'Q-Symphony Audio Integration',
-      'SolarCell Remote Control (No disposable batteries needed)',
+      'SolarCell Remote Control (No disposable batteries needed)'
     ],
     specifications: [
       {
         groupName: 'Specs',
         items: [
           { key: 'Resolution', value: '3840 x 2160' },
-          { key: 'Operating System', value: 'Tizen OS' },
+          { key: 'Operating System', value: 'Tizen OS' }
         ],
-      },
+      }
     ],
     dimensions: '1452 x 831 x 60 mm',
     weight: '20.6 kg',
@@ -633,8 +2156,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'DAI-AC-15-5S',
     description: 'World-renowned Japanese cooling engineering. Daikin 1.5 Ton 5-Star features the patented Neo Swing Inverter Compressor, 3D Airflow for corner-to-corner circulation, PM 2.5 air purification, and extreme cooling even at 54°C ambient temperature.',
     images: [
-      'https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Television/imgi_113_in-uhd-u8000h-583562-583562-ua50u8500hulxl-thumb-551951902.png"
+      ],
     mrp: 67200,
     price: 45490,
     discountPercentage: 32,
@@ -649,7 +2172,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       '100% Copper Condenser Coils with Anti-Corrosion Treatment',
       'Dew Clean Technology auto-cleans indoor heat exchanger',
       'PM 2.5 Air Filter eliminates microscopic particulates',
-      'Triple Display (Set Temp, Room Temp, Error Codes)',
+      'Triple Display (Set Temp, Room Temp, Error Codes)'
     ],
     specifications: [
       {
@@ -658,9 +2181,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
           { key: 'Cooling Capacity', value: '5280 Watts' },
           { key: 'ISEER Value', value: '5.20' },
           { key: 'Noise Level', value: '38 dB(A) (Quiet mode)' },
-          { key: 'Refrigerant', value: 'R32 (Zero Ozone Depletion)' },
+          { key: 'Refrigerant', value: 'R32 (Zero Ozone Depletion)' }
         ],
-      },
+      }
     ],
     dimensions: '885 x 298 x 229 mm (Indoor Unit)',
     weight: '11 kg (Indoor) / 32 kg (Outdoor)',
@@ -682,8 +2205,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'VOL-AC-15-3S',
     description: 'A Tata product built specifically for Indian tropical climates. Operates in 4 different cooling tonnages (0.75T to 1.5T) to save power during moderate weather. 100% copper condenser resists humid coastal Kerala air.',
     images: [
-      'https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Television/imgi_82_in-mini-led-m80h-585585-ua55m80haulxl-thumb-551955198.png"
+      ],
     mrp: 62990,
     price: 36990,
     discountPercentage: 41,
@@ -697,16 +2220,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       '4-in-1 Adjustable Cooling Modes',
       'Superdry Mode for humid monsoon days',
       'Anti-Dust and Anti-Microbial Filter',
-      'Self Diagnosis and Sleep Comfort timer',
+      'Self Diagnosis and Sleep Comfort timer'
     ],
     specifications: [
       {
         groupName: 'Specs',
         items: [
           { key: 'Cooling Capacity', value: '4800 Watts' },
-          { key: 'Coil Type', value: '100% Pure Copper' },
+          { key: 'Coil Type', value: '100% Pure Copper' }
         ],
-      },
+      }
     ],
     dimensions: '840 x 270 x 215 mm',
     weight: '38 kg (Combined)',
@@ -727,8 +2250,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'BLU-AC-10-5S',
     description: 'Ideal for bedrooms up to 120 sq ft. High cooling performance with minimal power consumption. Acoustic jacket on compressor ensures whisper quiet sleeping comfort.',
     images: [
-      'https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Television/imgi_88_in-mini-led-m70h-583858-ua50m70haulxl-thumb-551956580.png"
+      ],
     mrp: 54990,
     price: 34990,
     discountPercentage: 36,
@@ -742,13 +2265,13 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Turbo Cool Instant Chilling Mode',
       'Anti-Corrosive Blue Fins Condenser',
       'Eco Mode for Electricity Conservation',
-      'Self Clean feature prevents mold build-up',
+      'Self Clean feature prevents mold build-up'
     ],
     specifications: [
       {
         groupName: 'Specs',
         items: [{ key: 'ISEER', value: '5.15' }],
-      },
+      }
     ],
     dimensions: '805 x 285 x 194 mm',
     weight: '9.2 kg',
@@ -769,8 +2292,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'PHI-MG-750-3J',
     description: 'Built for tough Indian kitchen grinding. Powered by a robust 750W Turbo motor with advanced air ventilation to keep the motor cool during continuous grinding of tough batters, turmeric and masala pastes.',
     images: [
-      'https://images.unsplash.com/photo-1574966739985-61884488b398?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_142_IF-INV-CNV-455-Alpha-Steel_Front.jpg"
+      ],
     mrp: 5295,
     price: 3699,
     discountPercentage: 30,
@@ -784,7 +2307,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Specially designed specialized blades for fine grinding',
       'Food Grade Stainless Steel Jars with rubber gaskets',
       'Overload Protection Circuit Breaker',
-      '3-speed pulse control switch',
+      '3-speed pulse control switch'
     ],
     specifications: [
       {
@@ -793,9 +2316,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
           { key: 'Motor Power', value: '750 Watts' },
           { key: 'Wet Jar Capacity', value: '1.5 Litres' },
           { key: 'Dry Jar Capacity', value: '1.0 Litres' },
-          { key: 'Chutney Jar Capacity', value: '0.3 Litres' },
+          { key: 'Chutney Jar Capacity', value: '0.3 Litres' }
         ],
-      },
+      }
     ],
     dimensions: '210 x 220 x 230 mm',
     weight: '3.6 kg',
@@ -817,8 +2340,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'PRE-MG-ZOD-5J',
     description: 'The master kitchen companion. Preethi Zodiac is equipped with the powerful Vega W5 motor and Master Chef+ Jar that kneads atta in 1 minute, chops vegetables in 2 pulses, and extracts fresh juices instantly.',
     images: [
-      'https://images.unsplash.com/photo-1574966739985-61884488b398?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_152_IF-INV-CNV-455-Illusia-Steel_Front.jpg"
+      ],
     mrp: 11490,
     price: 8490,
     discountPercentage: 26,
@@ -831,16 +2354,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Vega W5 750 Watt Motor with 3D Cooling',
       'Master Chef Plus Food Processor Jar for kneading, chopping & slicing',
       'Citrus Press & Super Extractor Juicer Jar',
-      'Safety Indicator LED Lamp',
+      'Safety Indicator LED Lamp'
     ],
     specifications: [
       {
         groupName: 'Details',
         items: [
           { key: 'Total Jars', value: '5 Jars' },
-          { key: 'Body Material', value: 'ABS Shockproof Plastic' },
+          { key: 'Body Material', value: 'ABS Shockproof Plastic' }
         ],
-      },
+      }
     ],
     dimensions: '320 x 630 x 320 mm',
     weight: '8.5 kg',
@@ -861,8 +2384,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'IFB-MW-30L-CONV',
     description: 'Bake, grill, roast and defrost effortlessly with 101 auto-cook menus. Motorized rotisserie crisps whole chicken and paneer tikkas to restaurant perfection with uniform radiant heat.',
     images: [
-      'https://images.unsplash.com/photo-1585659722983-3a675dabf23d?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Washing Machine/imgi_60_in-wd12fb8b9-12-7-kg-front-load-washer-dryer-combo-ai-wash-wd12fb8b94gbtl-thumb-548036398.png"
+      ],
     mrp: 20990,
     price: 15490,
     discountPercentage: 26,
@@ -876,7 +2399,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Motorized Rotisserie Skewer',
       'Steam Clean Cavity Deodorizer',
       'Stainless Steel Cavity for even heat reflection',
-      'Child Safety Lock Protection',
+      'Child Safety Lock Protection'
     ],
     specifications: [
       {
@@ -884,14 +2407,14 @@ export const SAMPLE_PRODUCTS: Product[] = [
         items: [
           { key: 'Cavity Material', value: 'High Grade Stainless Steel' },
           { key: 'Microwave Power', value: '900 Watts' },
-          { key: 'Grill Power', value: '1050 Watts' },
+          { key: 'Grill Power', value: '1050 Watts' }
         ],
-      },
+      }
     ],
     dimensions: '300 x 539 x 440 mm',
     weight: '19.5 kg',
     deliveryInfo: 'Includes starter baking kit with pans and gloves.',
-    tags: ['microwave', 'convection', 'ifb', '30-litre'],
+    tags: ['microwave', 'convection', 'ifb', 'ibf', '30-litre'],
     isFeatured: false,
     isDeal: true,
     dealTag: 'Special Discount',
@@ -908,8 +2431,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'LG-MW-28L-CHAR',
     description: 'Patented Charcoal Lighting Heater creates real tandoori smoky barbecue flavors at home while maintaining juicy insides. Diet Fry technology minimizes oil usage by up to 88%.',
     images: [
-      'https://images.unsplash.com/photo-1585659722983-3a675dabf23d?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Washing Machine/imgi_89_in-wd5000f-wd12fg5b34bbtl-thumb-550754046.png"
+      ],
     mrp: 23990,
     price: 18490,
     discountPercentage: 23,
@@ -922,16 +2445,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Charcoal Lighting Heater for Smoky BBQ texture',
       'Diet Fry for healthy cooking with minimal oil',
       'Indian Roti Basket feature for soft rotis and naans',
-      'Pasteurize Milk function with zero spills',
+      'Pasteurize Milk function with zero spills'
     ],
     specifications: [
       {
         groupName: 'Specs',
         items: [
           { key: 'Turntable Diameter', value: '318 mm' },
-          { key: 'Control Type', value: 'Tactile Touch & Dial' },
+          { key: 'Control Type', value: 'Tactile Touch & Dial' }
         ],
-      },
+      }
     ],
     dimensions: '510 x 310 x 500 mm',
     weight: '17.8 kg',
@@ -952,8 +2475,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'AOS-WH-15L-5S',
     description: 'Advanced Blue Diamond glass-lined inner tank provides 2x corrosion resistance even in harsh hard water. Long-lasting glass-coated Incoloy heating element prevents scale formation.',
     images: [
-      'https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_133_IF-INV-CNV-515-ALPHA-STEEL-2S-_Front.jpg"
+      ],
     mrp: 12500,
     price: 8990,
     discountPercentage: 28,
@@ -967,16 +2490,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Blue Diamond Glass Lined Tank resists extreme corrosion',
       'Customized Alloy Anode Rod with 2x life compared to magnesium',
       'Thermal Cutout & Safety Valve for high-rise pressure endurance (8 Bar)',
-      'High density PUF insulation for maximum heat retention',
+      'High density PUF insulation for maximum heat retention'
     ],
     specifications: [
       {
         groupName: 'Ratings',
         items: [
           { key: 'Wattage', value: '2000 Watts' },
-          { key: 'Pressure Rating', value: '8 Bar (Ideal for High-Rise Apartments)' },
+          { key: 'Pressure Rating', value: '8 Bar (Ideal for High-Rise Apartments)' }
         ],
-      },
+      }
     ],
     dimensions: '373 x 373 x 348 mm',
     weight: '9.8 kg',
@@ -997,8 +2520,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'CRO-WH-15L-ARN',
     description: 'Rapid heating storage water geyser fitted with a specially designed copper heating element and magnesium anode rod. Standby heat loss is minimized through eco-friendly PUF insulation.',
     images: [
-      'https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_161_IF-INV-CNV-515-Illusia-Steel-2S-_Front.jpg"
+      ],
     mrp: 9800,
     price: 6490,
     discountPercentage: 34,
@@ -1012,16 +2535,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Nano Polybond Coating protects tank against rust and scaling',
       'Smart Energy Standby Mode',
       'Powerful 2000W Heating Element',
-      'Multi-Function Safety Valve',
+      'Multi-Function Safety Valve'
     ],
     specifications: [
       {
         groupName: 'Specs',
         items: [
           { key: 'Voltage', value: '230V, 50Hz' },
-          { key: 'Max Working Pressure', value: '8 Bar' },
+          { key: 'Max Working Pressure', value: '8 Bar' }
         ],
-      },
+      }
     ],
     dimensions: '330 x 462 x 320 mm',
     weight: '8.2 kg',
@@ -1042,8 +2565,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'ATO-FAN-1200-REN',
     description: 'Slashes your electricity bills by up to 65% consuming only 28 Watts on highest speed. Powered by efficient BLDC motor technology with smart remote control featuring Sleep and Timer modes.',
     images: [
-      'https://images.unsplash.com/photo-1591129841117-3adfd313e34f?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Television/imgi_151_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363963.png"
+      ],
     mrp: 5190,
     price: 3690,
     discountPercentage: 29,
@@ -1058,7 +2581,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Smart Remote with Boost, Sleep, and Timer Modes',
       'High Air Delivery of 235 CMM with 360 RPM',
       'Runs 3x longer on home inverter batteries',
-      'Rust-proof aluminum body with sleek LED speed indicators',
+      'Rust-proof aluminum body with sleek LED speed indicators'
     ],
     specifications: [
       {
@@ -1066,9 +2589,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
         items: [
           { key: 'Sweep Size', value: '1200 mm' },
           { key: 'Power Consumption', value: '28 W' },
-          { key: 'Air Delivery', value: '235 m³/min' },
+          { key: 'Air Delivery', value: '235 m³/min' }
         ],
-      },
+      }
     ],
     dimensions: '580 x 280 x 230 mm',
     weight: '3.4 kg',
@@ -1089,8 +2612,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'HAV-FAN-1200-AMB',
     description: 'Modern decorative ceiling fan with metallic paint finish and ornamental trims. Wide aerodynamic blades ensure superior air circulation across the room even at lower voltages.',
     images: [
-      'https://images.unsplash.com/photo-1591129841117-3adfd313e34f?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Television/imgi_152_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363943.png"
+      ],
     mrp: 3850,
     price: 2590,
     discountPercentage: 33,
@@ -1103,16 +2626,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Heavy duty copper motor with double ball bearings',
       'Metallic paint finish with dust resistant coating',
       'Wide tip blades for higher air throw',
-      'Silent operation with high torque',
+      'Silent operation with high torque'
     ],
     specifications: [
       {
         groupName: 'Specs',
         items: [
           { key: 'RPM', value: '390 RPM' },
-          { key: 'Sweep', value: '1200 mm' },
+          { key: 'Sweep', value: '1200 mm' }
         ],
-      },
+      }
     ],
     dimensions: '540 x 270 x 210 mm',
     weight: '4.2 kg',
@@ -1133,8 +2656,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FAB-CHIM-60-AUTO',
     description: 'Keep your kitchen fresh and free of oily soot. Advanced filterless technology with thermal auto-clean removes oily residue into a separate stainless steel oil collector with a single touch.',
     images: [
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Washing Machine/imgi_122_in-df7000cm-df24cg5100hrtl-thumb-549458363.png"
+      ],
     mrp: 24990,
     price: 13990,
     discountPercentage: 44,
@@ -1148,7 +2671,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Thermal Heat Auto Clean function',
       'Motion Gesture & Touch Control',
       'Durable Stainless Steel Oil Collector Tray',
-      'Twin Energy-Saving LED Spotlights',
+      'Twin Energy-Saving LED Spotlights'
     ],
     specifications: [
       {
@@ -1156,9 +2679,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
         items: [
           { key: 'Suction Capacity', value: '1200 m³/hr' },
           { key: 'Noise Level', value: '58 dB' },
-          { key: 'Size', value: '60 cm (Ideal for 2-4 burner stoves)' },
+          { key: 'Size', value: '60 cm (Ideal for 2-4 burner stoves)' }
         ],
-      },
+      }
     ],
     dimensions: '600 x 480 x 540 mm',
     weight: '12.5 kg',
@@ -1180,8 +2703,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'PRE-STV-3B-IRIS',
     description: 'Elegantly crafted spill-proof gas stove with superior toughened black glass top and high efficiency tri-pin brass burners for fast and uniform cooking.',
     images: [
-      'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_188_IF-INV-CNV-455-Steel-Onyx_Front.jpg"
+      ],
     mrp: 6795,
     price: 3890,
     discountPercentage: 43,
@@ -1193,16 +2716,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'High-grade shatterproof toughened glass top',
       'Tri-Pin durable brass burners',
       'Ergonomic smooth turning control knobs',
-      'Spill-proof stainless steel drip trays',
+      'Spill-proof stainless steel drip trays'
     ],
     specifications: [
       {
         groupName: 'Specs',
         items: [
           { key: 'Number of Burners', value: '3 (1 Small, 1 Medium, 1 Large)' },
-          { key: 'Ignition Type', value: 'Manual' },
+          { key: 'Ignition Type', value: 'Manual' }
         ],
-      },
+      }
     ],
     dimensions: '730 x 390 x 140 mm',
     weight: '6.8 kg',
@@ -1225,9 +2748,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-SOF-TEAK-311',
     description: 'Handcrafted from seasoned Grade-A plantation teak wood with rich natural grain finish. Includes one 3-seater sofa and two comfortable armchairs with high density 40D foam cushioning wrapped in premium textured beige upholstery.',
     images: [
-      'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_136_NEO-SP278-PRM-Wine-Velvet-2s_Front.jpg"
+      ],
     mrp: 78000,
     price: 54990,
     discountPercentage: 30,
@@ -1241,7 +2763,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Termite and borer resistant chemical treatment',
       'High resilience 40-density orthopedic seating foam',
       'Removable and washable premium fabric cushion covers',
-      'Classic warm teak matte lacquer polish',
+      'Classic warm teak matte lacquer polish'
     ],
     specifications: [
       {
@@ -1250,7 +2772,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
           { key: '3-Seater Size', value: '185 x 82 x 84 cm' },
           { key: 'Single Armchair Size', value: '82 x 82 x 84 cm' },
           { key: 'Seat Depth', value: '56 cm' },
-          { key: 'Seating Height', value: '44 cm' },
+          { key: 'Seating Height', value: '44 cm' }
         ],
       },
       {
@@ -1258,9 +2780,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
         items: [
           { key: 'Primary Material', value: 'Kiln-Dried Solid Teak Wood' },
           { key: 'Fabric Type', value: 'Stain-Resistant Poly-Linen Blend' },
-          { key: 'Cushion Density', value: '40 Density High Resilience' },
+          { key: 'Cushion Density', value: '40 Density High Resilience' }
         ],
-      },
+      }
     ],
     dimensions: '3-Seater: 185x82x84 cm | 1-Seater: 82x82x84 cm',
     weight: '85 kg (Combined Set)',
@@ -1282,9 +2804,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-SOF-LSHP-CHR',
     description: 'Designed for spacious luxury living. Features a deep chaise lounge, multi-position headrests, pocket spring seating foundation, and durable pet-friendly charcoal fabric that resists spills.',
     images: [
-      'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_139_NEO-SP278-PRM-Sapphire-Velvet-2s_Front.jpg"
+      ],
     mrp: 64990,
     price: 44990,
     discountPercentage: 31,
@@ -1298,7 +2819,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Pocket spring base for supreme lounging bounce',
       'Water-repellent textured upholstery',
       'Adjustable 3-stage ergonomic headrests',
-      'Includes 4 matching lumbar designer throw pillows',
+      'Includes 4 matching lumbar designer throw pillows'
     ],
     specifications: [
       {
@@ -1306,9 +2827,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
         items: [
           { key: 'Overall Length', value: '265 cm' },
           { key: 'Chaise Depth', value: '165 cm' },
-          { key: 'Height', value: '88 cm' },
+          { key: 'Height', value: '88 cm' }
         ],
-      },
+      }
     ],
     dimensions: '265 x 165 x 88 cm',
     weight: '78 kg',
@@ -1329,8 +2850,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-SOF-CHEST-BLU',
     description: 'Timeless British tufted button styling meets opulent royal sapphire velvet. Deep diamond buttoning, scrolled armrests, and turned solid wood legs elevate any luxury drawing room.',
     images: [
-      'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_146_NEO-SP278-PRM-SAPPHIRE-SILK-2S-_Front.jpg"
+      ],
     mrp: 49990,
     price: 34990,
     discountPercentage: 30,
@@ -1343,16 +2864,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Classic Deep Button Tufted Chesterfield Design',
       'Plush Soft-Touch Velvet Fabric in signature royal sapphire blue',
       'Kiln-dried hardwood internal frame',
-      'Solid turned wood legs with brass castor accents',
+      'Solid turned wood legs with brass castor accents'
     ],
     specifications: [
       {
         groupName: 'Specs',
         items: [
           { key: 'Dimensions', value: '215 x 90 x 78 cm' },
-          { key: 'Color', value: 'Royal Sapphire Blue' },
+          { key: 'Color', value: 'Royal Sapphire Blue' }
         ],
-      },
+      }
     ],
     dimensions: '215 x 90 x 78 cm',
     weight: '55 kg',
@@ -1374,9 +2895,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-BED-KING-SHSH',
     description: 'Crafted from authentic Indian Rosewood (Sheesham) with captivating natural wood grain figures. Features a tall architectural slatted headboard and dual deep under-bed storage boxes with smooth sliding lids.',
     images: [
-      'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_147_NEO-SP278-PRM-WINE-SILK-2S-_Front.jpg"
+      ],
     mrp: 58000,
     price: 39990,
     discountPercentage: 31,
@@ -1389,7 +2909,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       '100% Pure Solid Sheesham Wood Construction',
       'High storage capacity over 850 Litres with dual compartments',
       'Heavy duty wooden slats capable of bearing up to 450 kg',
-      'Warm honey teak polish with satin protective finish',
+      'Warm honey teak polish with satin protective finish'
     ],
     specifications: [
       {
@@ -1398,9 +2918,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
           { key: 'Mattress Compatibility', value: '78 x 72 Inches (King Size)' },
           { key: 'Overall Outer Dimensions', value: '208 x 190 x 102 cm' },
           { key: 'Storage Volume', value: 'Approx 850 Litres' },
-          { key: 'Headboard Height', value: '102 cm' },
+          { key: 'Headboard Height', value: '102 cm' }
         ],
-      },
+      }
     ],
     dimensions: '208 x 190 x 102 cm',
     weight: '110 kg',
@@ -1422,8 +2942,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-BED-QUN-HYD',
     description: 'Effortless hydraulic gas lift struts allow single-handed opening of the entire under-bed storage compartment without moving the mattress. Padded headboard with warm cream fabric.',
     images: [
-      'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_194_NEO-SP278-PRM-WINE-ROSE-2S--Y_OPS.jpg"
+      ],
     mrp: 46990,
     price: 31990,
     discountPercentage: 32,
@@ -1436,16 +2956,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'German engineered pneumatic hydraulic lift pistons',
       'Cushioned upholstered headboard for comfortable reading',
       'Heavy gauge steel support frame',
-      'Moisture-resistant melamine finish',
+      'Moisture-resistant melamine finish'
     ],
     specifications: [
       {
         groupName: 'Dimensions',
         items: [
           { key: 'Mattress Size Required', value: '78 x 60 Inches (Queen)' },
-          { key: 'Outer Dimensions', value: '205 x 162 x 98 cm' },
+          { key: 'Outer Dimensions', value: '205 x 162 x 98 cm' }
         ],
-      },
+      }
     ],
     dimensions: '205 x 162 x 98 cm',
     weight: '92 kg',
@@ -1466,8 +2986,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'SLP-MAT-KING-8IN',
     description: 'Recommended by orthopedic spine specialists. Engineered with Impressions Memory Foam that contours to your body pressure points and Resitec high resilience core that prevents sagging while aligning the spine naturally.',
     images: [
-      'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_135_IFPRO-INV-CNV-278-GRAVITY-BLACK-2S-_OPS.jpg"
+      ],
     mrp: 32490,
     price: 23990,
     discountPercentage: 26,
@@ -1480,7 +3000,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       '5-Zone Orthopedic Spine Alignment Support',
       'Cool-Gel Infused Memory Foam layer disperses body heat',
       'European Knitted Breathable Fabric with Neem Fresche anti-microbial treatment',
-      'Zero Motion Transfer between sleeping partners',
+      'Zero Motion Transfer between sleeping partners'
     ],
     specifications: [
       {
@@ -1488,9 +3008,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
         items: [
           { key: 'Comfort Level', value: 'Medium Firm Orthopedic' },
           { key: 'Height / Thickness', value: '8 Inches (20.3 cm)' },
-          { key: 'Dimensions', value: '78 x 72 Inches (198 x 183 cm)' },
+          { key: 'Dimensions', value: '78 x 72 Inches (198 x 183 cm)' }
         ],
-      },
+      }
     ],
     dimensions: '198 x 183 x 20.3 cm',
     weight: '34 kg',
@@ -1511,8 +3031,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'KUR-MAT-QUN-6IN',
     description: 'The natural breathability of high density rubberized natural coir combined with soft pressure-relieving memory foam. Ideal for humid tropical climates with optimal airflow.',
     images: [
-      'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_131_IFPRO-INV-CNV-355-GRAVITY-BLACK-2S-_Front.jpg"
+      ],
     mrp: 24990,
     price: 17990,
     discountPercentage: 28,
@@ -1524,16 +3044,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
     features: [
       'Natural Rubberized Coconut Coir core',
       'Breathable jacquard quilted fabric top',
-      'Firm back support for lower spine relief',
+      'Firm back support for lower spine relief'
     ],
     specifications: [
       {
         groupName: 'Specs',
         items: [
           { key: 'Thickness', value: '6 Inches' },
-          { key: 'Firmness', value: 'Firm Back Support' },
+          { key: 'Firmness', value: 'Firm Back Support' }
         ],
-      },
+      }
     ],
     dimensions: '198 x 152 x 15.2 cm',
     weight: '26 kg',
@@ -1554,9 +3074,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-DIN-TEAK-6S',
     description: 'Gather your family around authentic craftsmanship. Made from solid plantation teak with thick solid wood legs and beveled tabletop edges. Includes 6 ergonomically curved dining chairs with spill-resistant fabric seats.',
     images: [
-      'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_172_IFPRO-INV-CNV-375GD-CRYSTAL-MIRROR-2S--Y_OPS.jpg"
+      ],
     mrp: 69990,
     price: 48990,
     discountPercentage: 30,
@@ -1569,7 +3088,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Pure Solid Teak Wood Construction throughout',
       'Comfortable 32D high density cushioned chair seats',
       'Stain-resistant polyurethane satin protective topcoat',
-      'Rounded safe edges on table corners',
+      'Rounded safe edges on table corners'
     ],
     specifications: [
       {
@@ -1577,9 +3096,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
         items: [
           { key: 'Table Size', value: '152 x 91 x 76 cm' },
           { key: 'Chair Size', value: '45 x 46 x 94 cm' },
-          { key: 'Material', value: 'Natural Teak Wood' },
+          { key: 'Material', value: 'Natural Teak Wood' }
         ],
-      },
+      }
     ],
     dimensions: 'Table: 152 x 91 x 76 cm | Chairs: 45 x 46 x 94 cm',
     weight: '72 kg',
@@ -1601,8 +3120,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-DIN-GLAS-4S',
     description: 'Sleek and airy modern design for compact apartments. Features 10mm thermally toughened shatterproof frosted glass top, rust-resistant powder coated metal legs, and 4 matching ergonomic mid-century chairs.',
     images: [
-      'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_153_IFPRO-INV-CNV-375GD-CRYSTAL-BLACK-2S--Y_OPS.jpg"
+      ],
     mrp: 32990,
     price: 21990,
     discountPercentage: 33,
@@ -1615,16 +3134,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       '10mm Thermally Toughened Safety Glass Top',
       'Heavy duty metal under-structure with wood grain transfer',
       'Curved bucket chairs with comfortable foam padding',
-      'Compact footprint ideal for modern dining nooks',
+      'Compact footprint ideal for modern dining nooks'
     ],
     specifications: [
       {
         groupName: 'Specs',
         items: [
           { key: 'Table Dimensions', value: '120 x 80 x 75 cm' },
-          { key: 'Glass Thickness', value: '10 mm' },
+          { key: 'Glass Thickness', value: '10 mm' }
         ],
-      },
+      }
     ],
     dimensions: '120 x 80 x 75 cm',
     weight: '44 kg',
@@ -1645,9 +3164,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-WRD-4DR-WAL',
     description: 'Enormous storage capacity designed for master bedrooms. Includes full-length dressing mirror, hanging rods for sarees and suits, multiple deep shelving stacks, lockable security locker drawer, and smooth soft-close hinges.',
     images: [
-      'https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Washing Machine/imgi_122_in-df7000cm-df24cg5100hrtl-thumb-549458363.png"
+      ],
     mrp: 44990,
     price: 29990,
     discountPercentage: 33,
@@ -1661,7 +3179,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Full length 4mm toughened glass dressing mirror',
       'Internal security locker drawer with metal lock and key',
       'Heavy-duty alloy hanging rods capable of holding 25 kg clothes',
-      'Anti-sag shelf design with 18mm thickness',
+      'Anti-sag shelf design with 18mm thickness'
     ],
     specifications: [
       {
@@ -1670,9 +3188,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
           { key: 'Dimensions (W x D x H)', value: '160 x 52 x 195 cm' },
           { key: 'Color Finish', value: 'Walnut & Wenge Dual Tone' },
           { key: 'Number of Doors', value: '4 Hinged Doors' },
-          { key: 'Number of Drawers', value: '2 Drawers (1 with Lock)' },
+          { key: 'Number of Drawers', value: '2 Drawers (1 with Lock)' }
         ],
-      },
+      }
     ],
     dimensions: '160 x 52 x 195 cm',
     weight: '115 kg',
@@ -1694,8 +3212,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-WRD-3DR-WHT',
     description: 'Bright modern Scandinavian styling with frosty white panels and warm oak accents. Optimized interior layout includes hanging rail, 4 spacious shelves, and external drawers for daily essentials.',
     images: [
-      'https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Washing Machine/imgi_130_in-dryer-df60r8600cgsc-df60r8600cg-tl-thumb-355267146.png"
+      ],
     mrp: 34990,
     price: 23990,
     discountPercentage: 31,
@@ -1708,16 +3226,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Water and termite resistant engineered board',
       'Soft closing hydraulic hinges',
       'Central door with long decorative mirror',
-      'Concealed magnetic catches',
+      'Concealed magnetic catches'
     ],
     specifications: [
       {
         groupName: 'Specs',
         items: [
           { key: 'Dimensions', value: '120 x 48 x 190 cm' },
-          { key: 'Finish', value: 'Frosty White & Natural Oak' },
+          { key: 'Finish', value: 'Frosty White & Natural Oak' }
         ],
-      },
+      }
     ],
     dimensions: '120 x 48 x 190 cm',
     weight: '82 kg',
@@ -1738,8 +3256,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-TVU-SHSH-65',
     description: 'Sleek wall-mounted media console handcrafted from pure Sheesham wood. Features 2 drop-down acoustic fabric doors for set-top boxes, 2 deep drawers for gaming remotes, and smart cable pass-through conduits.',
     images: [
-      'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Television/imgi_100_in-uhd-u8000h-585318-ua43u8400hulxl-thumb-551742221.png"
+      ],
     mrp: 27990,
     price: 18990,
     discountPercentage: 32,
@@ -1752,7 +3270,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Solid Sheesham Wood with Honey Matte lacquer',
       'Clean concealed wall mounting brackets supporting up to 60 kg',
       'Pass-through grommets for neat hidden wire management',
-      'Ample storage for soundbar, gaming consoles, and routers',
+      'Ample storage for soundbar, gaming consoles, and routers'
     ],
     specifications: [
       {
@@ -1760,9 +3278,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
         items: [
           { key: 'Width', value: '150 cm' },
           { key: 'Depth', value: '32 cm' },
-          { key: 'Height', value: '28 cm' },
+          { key: 'Height', value: '28 cm' }
         ],
-      },
+      }
     ],
     dimensions: '150 x 32 x 28 cm',
     weight: '28 kg',
@@ -1783,8 +3301,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-CHR-EXEC-MSH',
     description: 'Designed for 10+ hours of continuous working comfort. Features 2D adjustable lumbar support pad, breathable Korean mesh back, multi-angle synchro-tilt mechanism with lock, and 3D adjustable armrests.',
     images: [
-      'https://images.unsplash.com/photo-1505797149-43b0069ec26b?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Television/imgi_151_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363963.png"
+      ],
     mrp: 18990,
     price: 12990,
     discountPercentage: 31,
@@ -1797,7 +3315,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Korean High-Tension Breathable Mesh avoids back perspiration',
       'Class 4 BIFMA Certified Gas Lift Cylinder for smooth height adjustment',
       'Synchro-tilt mechanism with 3 reclining lock positions',
-      '60mm PU Castors safe for hardwood and tile floors',
+      '60mm PU Castors safe for hardwood and tile floors'
     ],
     specifications: [
       {
@@ -1805,9 +3323,9 @@ export const SAMPLE_PRODUCTS: Product[] = [
         items: [
           { key: 'Height Adjustment', value: '10 cm travel' },
           { key: 'Armrests', value: '3D (Height, Depth & Angle)' },
-          { key: 'Headrest', value: 'Angle & Height Adjustable' },
+          { key: 'Headrest', value: 'Angle & Height Adjustable' }
         ],
-      },
+      }
     ],
     dimensions: '65 x 65 x 118-128 cm',
     weight: '18 kg',
@@ -1829,8 +3347,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-DSK-TEAK-3DR',
     description: 'A timeless study table built from pure plantation teak. Features a broad 120cm writing desktop, 3 spacious lockable side drawers on smooth metal ball-bearing tracks, and an integrated power socket cutout.',
     images: [
-      'https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Samsung/Television/imgi_152_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363943.png"
+      ],
     mrp: 31990,
     price: 21990,
     discountPercentage: 31,
@@ -1843,16 +3361,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       '100% Solid Seasoned Teak Wood',
       '3 Storage Drawers with central lock mechanism',
       'Integrated rear cable access channel for clean laptops & monitors',
-      'Satin warm honey finish resistant to tea/coffee spills',
+      'Satin warm honey finish resistant to tea/coffee spills'
     ],
     specifications: [
       {
         groupName: 'Dimensions',
         items: [
           { key: 'Length x Width x Height', value: '120 x 60 x 76 cm' },
-          { key: 'Leg Room Clearance', value: '68 cm' },
+          { key: 'Leg Room Clearance', value: '68 cm' }
         ],
-      },
+      }
     ],
     dimensions: '120 x 60 x 76 cm',
     weight: '36 kg',
@@ -1873,8 +3391,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-TBL-NEST-GLD',
     description: 'A glamorous two-piece nesting coffee table duo. Large round table nests over the smaller table for versatile living room layouts. Features scratch-resistant Carrara marble patterned tops and electrostatic coated gold metal rims.',
     images: [
-      'https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_157_IFPRO-INV-CNV-375GD-Blue-Opal-2S--Y_OPS.jpg"
+      ],
     mrp: 19990,
     price: 13490,
     discountPercentage: 32,
@@ -1887,16 +3405,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       'Space-saving 2-in-1 nesting configuration',
       'Scratch & heat resistant sintered stone marble finish',
       'Heavy weighted circular base prevents accidental tipping',
-      'Floor protecting rubber pads',
+      'Floor protecting rubber pads'
     ],
     specifications: [
       {
         groupName: 'Dimensions',
         items: [
           { key: 'Large Table Diameter', value: '70 cm (Height 45 cm)' },
-          { key: 'Small Table Diameter', value: '50 cm (Height 40 cm)' },
+          { key: 'Small Table Diameter', value: '50 cm (Height 40 cm)' }
         ],
-      },
+      }
     ],
     dimensions: 'Large: 70x45 cm | Small: 50x40 cm',
     weight: '21 kg',
@@ -1918,8 +3436,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-OUT-ACAC-3P',
     description: 'Weather-resistant solid acacia wood outdoor set consisting of a round folding table and 2 folding slatted chairs. Perfect for Kerala verandas, sit-outs and breezy balconies.',
     images: [
-      'https://images.unsplash.com/photo-1592078615290-033ee584e267?auto=format&fit=crop&w=1000&q=80',
-    ],
+            "/products/Whirlpool/Refrigerator/imgi_126_NEO-SP278-PRM-IMPERIAL-STEEL-2S--TL-01.jpg"
+      ],
     mrp: 14990,
     price: 9990,
     discountPercentage: 33,
@@ -1932,16 +3450,16 @@ export const SAMPLE_PRODUCTS: Product[] = [
       '100% Solid Natural Acacia Wood with outdoor oil treatment',
       'Foldable design for effortless storage and portability',
       'Galvanized weather-proof steel fittings',
-      'Comfortable curved backrest slats',
+      'Comfortable curved backrest slats'
     ],
     specifications: [
       {
         groupName: 'Dimensions',
         items: [
           { key: 'Table Diameter', value: '60 cm (Height 72 cm)' },
-          { key: 'Chair Dimensions', value: '42 x 48 x 82 cm' },
+          { key: 'Chair Dimensions', value: '42 x 48 x 82 cm' }
         ],
-      },
+      }
     ],
     dimensions: 'Table: 60x72 cm | Chairs: 42x48x82 cm',
     weight: '16 kg',
@@ -1952,6 +3470,3096 @@ export const SAMPLE_PRODUCTS: Product[] = [
     isPublished: true,
     createdAt: '2026-09-16T12:00:00Z',
   },
+  {
+    "_id": "prod-app-sam-wm-01",
+    "name": "Samsung 12 Kg / 8 Kg Bespoke AI Washer Dryer Combo with AI Ecobubble™ & Super Speed",
+    "slug": "samsung-12kg-8kg-bespoke-ai-washer-dryer-combo-wd12fb8b94gb",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WD12FB8B94GB",
+    "description": "The Samsung Bespoke AI™ 12 Kg Washer / 8 Kg Dryer Combo transforms your laundry experience. Finished in luxurious Black Caviar with Bespoke tempered glass, it features AI Ecobubble™ to turn detergent into bubbles for 24% better soil removal even in cool water. AI Wash automatically senses fabric weight and softness, optimizes water and detergent, while the Bespoke flat design seamlessly complements modern interiors with SmartThings WiFi control.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_60_in-wd12fb8b9-12-7-kg-front-load-washer-dryer-combo-ai-wash-wd12fb8b94gbtl-thumb-548036398.png",
+      "/products/Samsung/Washing Machine/imgi_61_in-wd12fb8b9-12-7-kg-front-load-washer-dryer-combo-ai-wash-wd12fb8b94gbtl-thumb-548036399.png",
+      "/products/Samsung/Washing Machine/imgi_62_in-wd12fb8b9-12-7-kg-front-load-washer-dryer-combo-ai-wash-wd12fb8b94gbtl-thumb-548036400.png",
+      "/products/Samsung/Washing Machine/imgi_63_in-wd12fb8b9-12-7-kg-front-load-washer-dryer-combo-ai-wash-wd12fb8b94gbtl-thumb-548036401.png",
+      "/products/Samsung/Washing Machine/imgi_58_in-wd12fb8b9-12-7-kg-front-load-washer-dryer-combo-ai-wash-wd12fb8b94gbtl-thumb-553077772.jpg"
+    ],
+    "mrp": 98990,
+    "price": 79990,
+    "discountPercentage": 19,
+    "stock": 7,
+    "rating": 4.9,
+    "reviewCount": 42,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "12 Kg Wash / 8 Kg Dry",
+    "warranty": "3 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "AI Ecobubble™ Technology for gentle deep cleansing with cool water energy savings",
+      "AI Wash intelligent 4-sensing cycle (load weight, fabric softness, water level, soil level)",
+      "100% Dry in a single cycle with Advanced Heat Dryer system",
+      "Super Speed 39-minute wash with Speed Spray and accelerated spin",
+      "Hygiene Steam cycle eliminates 99.9% of bacteria and allergens",
+      "SmartThings App WiFi connectivity with AI Energy Mode (up to 70% energy reduction)",
+      "Bespoke Flat Luxury Design in Black Caviar with tempered glass door and SpaceMax™ large drum capacity"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WD12FB8B94GB/TL"
+          },
+          {
+            "key": "Washing Capacity",
+            "value": "12.0 kg"
+          },
+          {
+            "key": "Drying Capacity",
+            "value": "8.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Front Load Washer Dryer Combo"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Black Caviar (Bespoke Glass Front)"
+          },
+          {
+            "key": "Motor",
+            "value": "Digital Inverter Motor"
+          },
+          {
+            "key": "Max Spin Speed",
+            "value": "1400 RPM"
+          }
+        ]
+      },
+      {
+        "groupName": "Performance & Cycles",
+        "items": [
+          {
+            "key": "AI Ecobubble™",
+            "value": "Yes"
+          },
+          {
+            "key": "AI Wash",
+            "value": "Yes"
+          },
+          {
+            "key": "Quick Wash",
+            "value": "15 min Quick Wash / 39 min Super Speed"
+          },
+          {
+            "key": "Hygiene Steam",
+            "value": "Yes (BEE & Intertek Certified)"
+          },
+          {
+            "key": "Drum Clean +",
+            "value": "Yes (Cleans drum and rubber gasket without chemicals)"
+          },
+          {
+            "key": "StayClean Drawer",
+            "value": "Yes"
+          },
+          {
+            "key": "Smart Control (WiFi)",
+            "value": "Yes (SmartThings, Bixby, Alexa)"
+          }
+        ]
+      }
+    ],
+    "dimensions": "600 x 850 x 600 mm",
+    "weight": "80 kg",
+    "deliveryInfo": "Free scheduled doorstep delivery within 24-48 hours with complimentary brand installation and demo.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "front-load",
+      "washer-dryer",
+      "bespoke",
+      "ai-ecobubble",
+      "smart-home"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "isPublished": true,
+    "createdAt": "2026-10-01T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-02",
+    "name": "Samsung 12 Kg Front Load Washing Machine with Bespoke AI™ & SpaceMax™",
+    "slug": "samsung-12kg-bespoke-ai-front-load-washing-machine-ww12db8b54gs",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WW12DB8B54GS",
+    "description": "Finished in an elegant Silver Steel with Bespoke tempered glass fascia, this Samsung 12 Kg Bespoke AI Front Load washer lets you wash huge family loads within standard cabinet depth thanks to SpaceMax™ design. With AI Control, it remembers your laundry habits, suggests optimal cycles, and monitors energy consumption via SmartThings AI Energy Mode.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_41_in-ww8400d-ww12db8b54gstl-thumb-543876715.png",
+      "/products/Samsung/Washing Machine/imgi_42_in-ww8400d-ww12db8b54gstl-thumb-543876719.png",
+      "/products/Samsung/Washing Machine/imgi_43_in-ww8400d-ww12db8b54gstl-thumb-543876724.png",
+      "/products/Samsung/Washing Machine/imgi_44_in-ww8400d-ww12db8b54gstl-thumb-543876729.png",
+      "/products/Samsung/Washing Machine/imgi_39_in-energylabel-product-ww12db8b54gstl-thumb-553078095.jpg"
+    ],
+    "mrp": 75990,
+    "price": 61990,
+    "discountPercentage": 18,
+    "stock": 9,
+    "rating": 4.8,
+    "reviewCount": 36,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "12 Kg",
+    "warranty": "3 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "AI Ecobubble™ washes effectively at cool temperatures, saving up to 70% energy",
+      "SpaceMax™ technology fits huge 12 kg capacity in a standard 600mm depth frame",
+      "SmartThings AI Energy Mode with predictive carbon footprint tracker",
+      "AI Pattern Recognition tailors cycles to user laundry history",
+      "Hygiene Steam removes 99.9% of bacteria and inactive house dust mites",
+      "Digital Inverter Motor backed by 20-year warranty for ultra-quiet operation"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WW12DB8B54GS/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "12.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Front Load Fully Automatic"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Silver Steel (Bespoke Glass Door)"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "1400 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "600 x 850 x 600 mm",
+    "weight": "76 kg",
+    "deliveryInfo": "Free doorstep delivery in 24-48 hours. Free installation and unboxing by Samsung service engineer.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "front-load",
+      "bespoke",
+      "ai-ecobubble",
+      "5-star"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-02T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-03",
+    "name": "Samsung 9 Kg AI Ecobubble™ Front Load Washing Machine with Super Speed",
+    "slug": "samsung-9kg-ai-ecobubble-front-load-washing-machine-ww90dg6u24as",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WW90DG6U24AS",
+    "description": "Finished in modern Silver Inox with a black crystalline door ring, the Samsung 9 Kg AI Ecobubble™ front loader brings smart dial control and flagship washing performance. It cuts wash times down to 39 minutes with Super Speed while preserving fabrics with AI Ecobubble bubble cushion care.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_29_in-ww6000d-529739-529739-ww90dg6u24astl-thumb-544511177.png",
+      "/products/Samsung/Washing Machine/imgi_30_in-ww6000d-529739-529739-ww90dg6u24astl-thumb-544511178.png",
+      "/products/Samsung/Washing Machine/imgi_31_in-ww6000d-529739-529739-ww90dg6u24astl-thumb-544511179.png",
+      "/products/Samsung/Washing Machine/imgi_32_in-ww6000d-529739-529739-ww90dg6u24astl-thumb-544511180.png",
+      "/products/Samsung/Washing Machine/imgi_27_in-energylabel-product-ww90dg6u24astl-thumb-553085127.jpg"
+    ],
+    "mrp": 56990,
+    "price": 44990,
+    "discountPercentage": 21,
+    "stock": 12,
+    "rating": 4.8,
+    "reviewCount": 57,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "9 Kg",
+    "warranty": "3 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "AI Ecobubble™ turns detergent into micro-bubbles for 40x faster penetration",
+      "Super Speed 39-minute wash with intensive water spray",
+      "AI Energy Mode cuts electricity usage up to 70%",
+      "Hygiene Steam cycle with 60°C hot sanitization",
+      "Smart Control with SmartThings App & WiFi voice assistance",
+      "Drum Clean+ removes grime and 99.9% of odor-causing bacteria from drum"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WW90DG6U24AS/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "9.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Front Load Fully Automatic"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Silver Inox / Dark Bezel"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "1400 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "600 x 850 x 550 mm",
+    "weight": "67 kg",
+    "deliveryInfo": "Fast doorstep dispatch within 24 hours. Includes free plumbing hookup and demo.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "front-load",
+      "ai-ecobubble",
+      "super-speed",
+      "5-star"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "isPublished": true,
+    "createdAt": "2026-10-03T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-04",
+    "name": "Samsung 8 Kg AI Ecobubble™ Front Load Washing Machine with Hygiene Steam",
+    "slug": "samsung-8kg-ai-ecobubble-front-load-washing-machine-ww80t504dab",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WW80T504DAB",
+    "description": "Finished in a stunning Black Caviar hue, the Samsung 8 Kg WW80T504DAB is one of India’s top-selling front loaders. Delivers whisper-quiet performance with Digital Inverter, Hygiene Steam allergy protection, and AI Control personalized program scheduling.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_76_in-front-loading-washer-ww10t534daws1-374541-ww80t504dab-tl-thumb-550754022.png",
+      "/products/Samsung/Washing Machine/imgi_77_in-front-loading-washer-ww10t534daws1-374541-ww80t504dab-tl-thumb-550754025.png",
+      "/products/Samsung/Washing Machine/imgi_78_in-front-loading-washer-ww10t534daws1-374541-ww80t504dab-tl-thumb-478643311.png",
+      "/products/Samsung/Washing Machine/imgi_79_in-front-loading-washer-ww10t534daws1-374541-ww80t504dab-tl-thumb-383418954.png",
+      "/products/Samsung/Washing Machine/imgi_80_in-front-loading-washer-ww10t534daws1-374541-ww80t504dab-tl-thumb-383418955.png"
+    ],
+    "mrp": 49990,
+    "price": 38490,
+    "discountPercentage": 23,
+    "stock": 18,
+    "rating": 4.7,
+    "reviewCount": 94,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "8 Kg",
+    "warranty": "3 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "Intelligent AI Control wash tailored to your habits and weather updates",
+      "Ecobubble™ technology ensures thorough cleaning at lower water temperatures",
+      "Hygiene Steam sanitizes deep into fibers without pre-treating",
+      "Digital Inverter Motor with 20-year warranty and low vibration noise",
+      "Diamond Drum surface engineered with gentle curl design for silk and delicate protection",
+      "StayClean Drawer with special water flushing system to rinse out detergent residue"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WW80T504DAB/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "8.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Front Load Fully Automatic"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Black Caviar"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "1400 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "600 x 850 x 550 mm",
+    "weight": "65 kg",
+    "deliveryInfo": "Express delivery in 24 hours. Free brand installation & warranty activation.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "front-load",
+      "ai-ecobubble",
+      "hygiene-steam",
+      "5-star"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-04T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-05",
+    "name": "Samsung 7 Kg AI Ecobubble™ Front Load Washing Machine",
+    "slug": "samsung-7kg-ai-ecobubble-front-load-washing-machine-ww70fg4s02ab",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WW70FG4S02AB",
+    "description": "Compact yet feature-rich in a sleek Black Inox finish, the Samsung 7 Kg AI Ecobubble™ Front Load washing machine brings flagship AI intelligence and 5-star energy conservation to modern apartments. Keep your clothes looking new with gentle fabric care and hygienic steam wash.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_84_in-ww4000f-ww90fg4u04abtl-ww90fg4u04astl-thumb-548036463.png",
+      "/products/Samsung/Washing Machine/imgi_85_in-ww4000f-ww90fg4u04abtl-ww90fg4u04astl-thumb-548036459.png",
+      "/products/Samsung/Washing Machine/imgi_86_in-ww4000f-ww90fg4u04abtl-ww90fg4u04astl-thumb-548036460.png",
+      "/products/Samsung/Washing Machine/imgi_116_in-energylabel-product-ww70fg4s02abtl-thumb-552855322.png"
+    ],
+    "mrp": 41990,
+    "price": 31990,
+    "discountPercentage": 24,
+    "stock": 15,
+    "rating": 4.6,
+    "reviewCount": 78,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "7 Kg",
+    "warranty": "3 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "Ecobubble™ foam generator delivers spotless cleaning on delicate garments",
+      "BEE 5-Star Highest Energy Rating for reduced electric bills",
+      "Hygiene Steam removes 99.9% allergens, bacteria, and dust mites",
+      "15-Minute Quick Wash for urgent lightly soiled daily wear",
+      "Delay End timer allows custom scheduled wash completion",
+      "Child Lock & Voltage Surge Protector built-in"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WW70FG4S02AB/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "7.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Front Load Fully Automatic"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Black Inox"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "1200 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "600 x 850 x 500 mm",
+    "weight": "62 kg",
+    "deliveryInfo": "Fast doorstep shipping with free installation kit and demonstration.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "front-load",
+      "ecobubble",
+      "5-star"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-05T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-06",
+    "name": "Samsung 8 Kg Ecobubble™ Top Load Washing Machine with In-Built Heater",
+    "slug": "samsung-8kg-ecobubble-top-load-washing-machine-inbuilt-heater-wa80bg4686br",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WA80BG4686BR",
+    "description": "Featuring a rich Mocha Brown finish with rose gold trim and a soft-closing tempered glass door, this Samsung 8 Kg Ecobubble™ Top Load machine features an In-Built Heater that heats water up to 60°C to dissolve stubborn oily stains and eliminate bacteria. Digital Inverter Technology ensures long-lasting, quiet and powerful washing performance.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_97_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454828.png",
+      "/products/Samsung/Washing Machine/imgi_98_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454829.png",
+      "/products/Samsung/Washing Machine/imgi_99_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454830.png",
+      "/products/Samsung/Washing Machine/imgi_100_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454831.png"
+    ],
+    "mrp": 32990,
+    "price": 24990,
+    "discountPercentage": 24,
+    "stock": 22,
+    "rating": 4.7,
+    "reviewCount": 65,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "8 Kg",
+    "warranty": "3 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "In-Built Heater cleans with 60°C hot water for deep stain and germ removal",
+      "Ecobubble™ Dual Storm™ pulsator generates rich bubble cushions for fabric protection",
+      "Super Clean cycle washes 2.5x cleaner than conventional top load machines",
+      "Soft Closing Tempered Glass door prevents loud bangs and finger pinches",
+      "Magic Filter collects lint, fluff, and particles even at low water levels",
+      "Smart Check error monitoring via smartphone camera"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WA80BG4686BR/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "8.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Top Load Fully Automatic with Heater"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mocha Brown / Rose Gold trim"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "700 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "540 x 988 x 568 mm",
+    "weight": "32 kg",
+    "deliveryInfo": "Prompt delivery in 24-48 hours. Free installation and tap connector included.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "top-load",
+      "ecobubble",
+      "inbuilt-heater",
+      "5-star"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "isPublished": true,
+    "createdAt": "2026-10-06T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-07",
+    "name": "Samsung 8 Kg Ecobubble™ Top Load Washing Machine with Digital Inverter",
+    "slug": "samsung-8kg-ecobubble-top-load-washing-machine-digital-inverter-wa80bg4441bg",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WA80BG4441BG",
+    "description": "Presented in a clean Light Grey with Midnight Black control panel, the Samsung 8 Kg WA80BG4441BG Top Load washing machine delivers the perfect synergy of gentle care and robust cleaning. Powered by Digital Inverter Motor and Ecobubble™, it washes clothes thoroughly while cutting down water and energy consumption.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_97_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454828.png",
+      "/products/Samsung/Washing Machine/imgi_98_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454829.png",
+      "/products/Samsung/Washing Machine/imgi_99_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454830.png",
+      "/products/Samsung/Washing Machine/imgi_100_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454831.png",
+      "/products/Samsung/Washing Machine/imgi_95_in-energylabel-product-wa80bg4441bgtl-thumb-552914989.png"
+    ],
+    "mrp": 27990,
+    "price": 20990,
+    "discountPercentage": 25,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 112,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "8 Kg",
+    "warranty": "3 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "Ecobubble™ technology mixes water and air with detergent for superior washing",
+      "Digital Inverter Motor delivers 20-year proven reliability with minimal noise",
+      "Dual Storm™ pulsator creates multidirectional water currents",
+      "Soft Closing Door with transparent scratch-resistant glass",
+      "Eco Tub Clean keeps your washing machine fresh without harsh chemicals",
+      "Power Storm & Intensive Wash modes for heavily soiled sportswear"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WA80BG4441BG/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "8.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Top Load Fully Automatic"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Light Grey with Black Lid Panel"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "700 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "540 x 988 x 568 mm",
+    "weight": "31 kg",
+    "deliveryInfo": "Standard free 24-48 hr doorstep drop-off and technician installation.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "top-load",
+      "ecobubble",
+      "digital-inverter",
+      "5-star"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-07T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-08",
+    "name": "Samsung 7 Kg Ecobubble™ Top Load Washing Machine (5 Star Rating)",
+    "slug": "samsung-7kg-ecobubble-top-load-washing-machine-wa70bg4441by",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WA70BG4441BY",
+    "description": "Adorned in an appealing Lavender Grey with soft curves, the Samsung 7 Kg WA70BG4441BY delivers top-tier 5-star energy savings with Ecobubble™ technology. The gentle diamond drum prevents fabric snags while Dual Storm pulsators eliminate ground-in dirt.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_97_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454828.png",
+      "/products/Samsung/Washing Machine/imgi_98_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454829.png",
+      "/products/Samsung/Washing Machine/imgi_99_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454830.png"
+    ],
+    "mrp": 23990,
+    "price": 17990,
+    "discountPercentage": 25,
+    "stock": 30,
+    "rating": 4.6,
+    "reviewCount": 142,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "7 Kg",
+    "warranty": "3 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "5-Star Energy Star Rating ensures minimal power consumption",
+      "Ecobubble™ generates bubbles quickly to penetrate fabrics deeply",
+      "Digital Inverter Motor with 20 Years warranty",
+      "Dual Storm™ pulsator with powerful inner & outer water flows",
+      "Diamond Drum prevents snagging and extends clothing life",
+      "Child Lock security and Auto Restart on power recovery"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WA70BG4441BY/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "7.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Top Load Fully Automatic"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Lavender Grey"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "700 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "540 x 988 x 568 mm",
+    "weight": "30 kg",
+    "deliveryInfo": "Free delivery within 2 days with brand-authorized installation support.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "top-load",
+      "ecobubble",
+      "5-star"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-08T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-09",
+    "name": "Samsung 9.5 Kg Semi-Automatic Washing Machine with Hexa Storm Pulsator",
+    "slug": "samsung-9-5kg-semi-automatic-washing-machine-wt95a4260gd",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WT95A4260GD",
+    "description": "Crafted in Dark Grey with Burgundy Wine Red translucent lids and large mobility wheels, this Samsung 9.5 Kg Semi-Automatic washer handles massive family laundry loads effortlessly. Featuring Hexa Storm Pulsator technology, rust-proof plastic body, and Air Turbo Drying system for quick evaporation.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_126_in-twin-washer-wt95a4200lltl-wt95a4200rr-tl-thumb-553941083.png",
+      "/products/Samsung/Washing Machine/imgi_108_in-energylabel-product-wt10c4260gg-tl-thumb-551925024.png"
+    ],
+    "mrp": 19990,
+    "price": 15490,
+    "discountPercentage": 23,
+    "stock": 20,
+    "rating": 4.5,
+    "reviewCount": 89,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "9.5 Kg",
+    "warranty": "2 Years Comprehensive + 5 Years on Wash Motor",
+    "features": [
+      "Hexa Storm Pulsator with 3 rollers and 6 blades for 3D dynamic water flow",
+      "Air Turbo Drying System spins drum rapidly to draw out more water for faster drying",
+      "Rust-proof and non-corrosive durable polymer cabinet",
+      "Magic Filter traps lint from both high and low water levels",
+      "Caster big wheels allow easy moving between balcony and laundry room",
+      "Soak mode loosens stubborn stains before the main wash cycle"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WT95A4260GD/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "9.5 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Semi Automatic Twin Tub"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Dark Grey with Wine Red Translucent Lid"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "1350 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "820 x 1000 x 504 mm",
+    "weight": "27 kg",
+    "deliveryInfo": "Fast delivery with unboxing support. Ready to use immediately.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "semi-automatic",
+      "hexa-storm",
+      "5-star"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-09T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-10",
+    "name": "Samsung 8 Kg Semi-Automatic Washing Machine with Air Turbo Drying",
+    "slug": "samsung-8kg-semi-automatic-washing-machine-wt80c4200gg",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WT80C4200GG",
+    "description": "Designed in a striking Light Grey body with an Ebony Black scratch-resistant lid, this 8 Kg Samsung Semi-Automatic washing machine features Air Turbo Drying System, Center Jet pulsator, and a 5-star energy rating to keep power bills light while tackling heavy Indian garments like bedsheets and curtains.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_126_in-twin-washer-wt95a4200lltl-wt95a4200rr-tl-thumb-553941083.png",
+      "/products/Samsung/Washing Machine/imgi_101_in-energylabel-product-wt80c4200gg-tl-thumb-550587379.png"
+    ],
+    "mrp": 17990,
+    "price": 13990,
+    "discountPercentage": 22,
+    "stock": 24,
+    "rating": 4.5,
+    "reviewCount": 76,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "8 Kg",
+    "warranty": "2 Years Comprehensive + 5 Years on Wash Motor",
+    "features": [
+      "Center Jet Pulsator generates water jets from center to lift heavy fabrics",
+      "Air Turbo Drying spins laundry at 1350 RPM to drastically cut drying time",
+      "Rat Protection design prevents rodent damage to internal wires",
+      "BEE 5-Star efficiency rating ensures minimal energy consumption",
+      "Buzzer alarm alerts at cycle completion"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WT80C4200GG/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "8.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Semi Automatic Twin Tub"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Light Grey with Ebony Black Lid"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "1350 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "820 x 965 x 504 mm",
+    "weight": "25 kg",
+    "deliveryInfo": "Fast delivery with unboxing support.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "semi-automatic",
+      "center-jet",
+      "5-star"
+    ],
+    "isFeatured": false,
+    "isDeal": true,
+    "isPublished": true,
+    "createdAt": "2026-10-10T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-11",
+    "name": "Samsung 7 Kg Semi-Automatic Washing Machine with Center Jet & Soak",
+    "slug": "samsung-7kg-semi-automatic-washing-machine-wt70c3200ll",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WT70C3200LL",
+    "description": "Finished in crisp Light Grey with Royal Blue translucent lids, this affordable and durable workhorse features a rust-free polymer body, Center Jet pulsator that prevents tangled clothes, and Air Turbo spin drying that leaves clothes ready to dry rapidly even in monsoon humidity.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_126_in-twin-washer-wt95a4200lltl-wt95a4200rr-tl-thumb-553941083.png",
+      "/products/Samsung/Washing Machine/imgi_112_in-energylabel-product-wt70c3200ll-tl-thumb-551925421.png"
+    ],
+    "mrp": 14990,
+    "price": 11490,
+    "discountPercentage": 23,
+    "stock": 28,
+    "rating": 4.4,
+    "reviewCount": 95,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "7 Kg",
+    "warranty": "2 Years Comprehensive + 5 Years on Wash Motor",
+    "features": [
+      "Center Jet Pulsator creates dynamic water flow preventing fabric tangles",
+      "Air Turbo Drying System with dual air intakes",
+      "Soak feature loosens tough dirt before wash begins",
+      "BEE 5-Star rated for best-in-class power and water conservation",
+      "Durable non-corrosive plastic body prevents rusting"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WT70C3200LL/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "7.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Semi Automatic Twin Tub"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Light Grey with Royal Blue Lid"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "1300 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "820 x 965 x 504 mm",
+    "weight": "24 kg",
+    "deliveryInfo": "Doorstep delivery with unboxing support.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "semi-automatic",
+      "center-jet",
+      "5-star"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-11T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-12",
+    "name": "Samsung 12 Kg AI Ecobubble™ Front Load Washer with AI Energy Mode",
+    "slug": "samsung-12kg-ai-ecobubble-front-load-washing-machine-ww12db7b24gb",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WW12DB7B24GB",
+    "description": "Bathed in refined Black Caviar with Bespoke flush styling, the Samsung WW12DB7B24GB 12 Kg front load washing machine provides generous capacity for large families. Equipped with AI Ecobubble™, Hygiene Steam, and WiFi SmartThings AI Energy mode that reduces energy consumption by up to 70%.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_47_in-ww7000d-ww12db7b24gbtl-thumb-543877136.png",
+      "/products/Samsung/Washing Machine/imgi_48_in-ww7000d-ww12db7b24gbtl-thumb-543877246.png",
+      "/products/Samsung/Washing Machine/imgi_49_in-ww7000d-ww12db7b24gbtl-thumb-543877251.png",
+      "/products/Samsung/Washing Machine/imgi_50_in-ww7000d-ww12db7b24gbtl-thumb-543877263.png",
+      "/products/Samsung/Washing Machine/imgi_45_in-energylabel-product-ww12db7b24gbtl-thumb-553077890.jpg"
+    ],
+    "mrp": 71990,
+    "price": 58990,
+    "discountPercentage": 18,
+    "stock": 8,
+    "rating": 4.8,
+    "reviewCount": 29,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "12 Kg",
+    "warranty": "3 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "AI Ecobubble™ foam care provides superior cleaning in cold water washes",
+      "SpaceMax™ technology fits 12kg of laundry into a standard depth body",
+      "AI Energy Mode monitors and optimizes electricity usage on SmartThings",
+      "Hygiene Steam sanitizes at 60°C to eliminate 99.9% bacteria",
+      "Drum Clean+ cleans door gasket and drum without harsh chemicals"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WW12DB7B24GB/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "12.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Front Load Fully Automatic"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Black Caviar (Bespoke Series)"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "1400 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "600 x 850 x 600 mm",
+    "weight": "75 kg",
+    "deliveryInfo": "Free scheduled doorstep delivery within 24-48 hours with brand installation.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "front-load",
+      "ai-ecobubble",
+      "5-star",
+      "bespoke"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-12T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-13",
+    "name": "Samsung 12 Kg / 7 Kg AI Ecobubble™ Washer Dryer Combo with Super Speed",
+    "slug": "samsung-12kg-7kg-ai-ecobubble-washer-dryer-combo-wd12fg5b34bb",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WD12FG5B34BB",
+    "description": "Coated in deep Midnight Black with tinted glass fascia, this all-in-one laundry center washes 12 Kg and dries 7 Kg continuously without transferring laundry. Features AI Ecobubble™, Super Speed 39-minute wash, Air Wash steam deodorization, and SmartThings WiFi control.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_89_in-wd5000f-wd12fg5b34bbtl-thumb-550754046.png",
+      "/products/Samsung/Washing Machine/imgi_90_in-wd5000f-wd12fg5b34bbtl-thumb-548623876.png",
+      "/products/Samsung/Washing Machine/imgi_91_in-wd5000f-wd12fg5b34bbtl-thumb-548523088.png",
+      "/products/Samsung/Washing Machine/imgi_92_in-wd5000f-wd12fg5b34bbtl-thumb-548523089.png",
+      "/products/Samsung/Washing Machine/imgi_93_in-wd5000f-wd12fg5b34bbtl-thumb-548523090.png",
+      "/products/Samsung/Washing Machine/imgi_94_in-wd5000f-wd12fg5b34bbtl-thumb-548523091.png"
+    ],
+    "mrp": 89990,
+    "price": 72490,
+    "discountPercentage": 19,
+    "stock": 6,
+    "rating": 4.8,
+    "reviewCount": 38,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "12 Kg Wash / 7 Kg Dry",
+    "warranty": "3 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "Continuous Wash-to-Dry cycle without opening the door",
+      "AI Ecobubble™ produces active foam for high-efficiency cleaning",
+      "Air Wash technology deodorizes and refreshes suits and jackets without water",
+      "Super Speed 39-minute wash with multi-directional jets",
+      "Hygiene Steam sanitized cycle removing 99.9% dust allergens"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WD12FG5B34BB/TL"
+          },
+          {
+            "key": "Washing Capacity",
+            "value": "12.0 kg"
+          },
+          {
+            "key": "Drying Capacity",
+            "value": "7.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Front Load Washer Dryer Combo"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Midnight Black"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "1400 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "600 x 850 x 600 mm",
+    "weight": "78 kg",
+    "deliveryInfo": "Doorstep delivery within 24-48 hours. Includes free plumbing connection and demo.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "washer-dryer",
+      "front-load",
+      "ai-ecobubble",
+      "5-star"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "isPublished": true,
+    "createdAt": "2026-10-13T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-14",
+    "name": "Samsung 9 Kg AI Ecobubble™ Front Load Washer with Refined Inox Finish",
+    "slug": "samsung-9kg-ai-ecobubble-front-load-washing-machine-ww90dg5u24ax",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WW90DG5U24AX",
+    "description": "Elevate your utility aesthetic with Refined Inox metallic body and dark crystalline accents. The Samsung 9 Kg WW90DG5U24AX front load washing machine provides AI Ecobubble™ gentle cleansing, Hygiene Steam hot sanitization, and SmartThings AI Energy mode.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_66_in-washing-machines-ww90dg5u24axtl-l-perspective-refined-inox-thumb-545549784.png",
+      "/products/Samsung/Washing Machine/imgi_67_in-washing-machines-ww90dg5u24axtl-r-perspective-refined-inox-thumb-545549788.png",
+      "/products/Samsung/Washing Machine/imgi_68_in-washing-machines-ww90dg5u24axtl-back-refined-inox-thumb-545549774.png",
+      "/products/Samsung/Washing Machine/imgi_69_in-washing-machines-ww90dg5u24axtl-r-side-refined-inox-thumb-545549790.png",
+      "/products/Samsung/Washing Machine/imgi_64_in-energylabel-product-ww90dg5u24axtl-thumb-553085038.jpg"
+    ],
+    "mrp": 52990,
+    "price": 41990,
+    "discountPercentage": 21,
+    "stock": 14,
+    "rating": 4.7,
+    "reviewCount": 51,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "9 Kg",
+    "warranty": "3 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "AI Ecobubble™ technology ensures deep fiber cleaning and delicate fabric care",
+      "SmartThings AI Energy Mode cuts energy consumption by up to 70%",
+      "Hygiene Steam removes 99.9% of bacteria and household allergens",
+      "Digital Inverter Motor backed by 20-year warranty",
+      "Drum Clean removes dirt and bacteria inside the drum without chemicals"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WW90DG5U24AX/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "9.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Front Load Fully Automatic"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Refined Inox Metallic"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "1400 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "600 x 850 x 550 mm",
+    "weight": "66 kg",
+    "deliveryInfo": "Express 24-hr delivery with free installation kit and demonstration.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "front-load",
+      "ai-ecobubble",
+      "5-star"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-14T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-15",
+    "name": "Samsung Bespoke AI AirDresser Clothing Care System with JetSteam",
+    "slug": "samsung-bespoke-ai-air-dresser-clothing-care-system-df24cg5100hr",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "DF24CG5100HR",
+    "description": "The pinnacle of garment sanitization and refreshment. Finished in Bespoke Crystal Mirror / Satin Glass, the Samsung AirDresser uses JetAir and AirHangers to blow away dust, JetSteam to sanitize 99.9% of bacteria, viruses, and allergens, and HeatPump Drying to gently dry delicate silks, suits, and woolens without shrinking.",
+    "images": [
+      "/products/Samsung/Washing Machine/imgi_122_in-df7000cm-df24cg5100hrtl-thumb-549458363.png",
+      "/products/Samsung/Washing Machine/imgi_130_in-dryer-df60r8600cgsc-df60r8600cg-tl-thumb-355267146.png"
+    ],
+    "mrp": 145000,
+    "price": 119990,
+    "discountPercentage": 17,
+    "stock": 4,
+    "rating": 4.9,
+    "reviewCount": 19,
+    "energyRating": "5 Star Energy Efficient HeatPump",
+    "capacity": "5 Hangers + Pants Press",
+    "warranty": "2 Years Comprehensive + 10 Years on Digital Inverter Compressor",
+    "features": [
+      "JetSteam eliminates 99.9% of bacteria, viruses, house dust mites, and odors",
+      "HeatPump gentle low-temperature drying prevents clothes from shrinking and heat damage",
+      "Deodorizing Filter captures and reduces 99% of lingering odor particles (sweat, tobacco, food)",
+      "Wrinkle Care uses steam and air to smooth out creases on trousers, jackets, and shirts",
+      "SmartThings AI Clothing Care customizes care cycles based on fabric and lifestyle"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "DF24CG5100HR/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "5 Hangers + Weight Kit for Pants"
+          },
+          {
+            "key": "Type",
+            "value": "Smart Clothing Care & Sanitization Cabinet"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Bespoke Glam Mirror & Glam Rose"
+          },
+          {
+            "key": "Drying Tech",
+            "value": "HeatPump Gentle Dry"
+          }
+        ]
+      }
+    ],
+    "dimensions": "445 x 1850 x 615 mm",
+    "weight": "89 kg",
+    "deliveryInfo": "White-glove premium delivery and setup with customized indoor demonstration.",
+    "tags": [
+      "samsung",
+      "airdresser",
+      "steam-closet",
+      "clothing-care",
+      "bespoke",
+      "smart-home"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-15T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-whl-ref-01",
+    "name": "Whirlpool 278L Frost Free Double Door Refrigerator (Athena Steel)",
+    "slug": "whirlpool-278l-frost-free-double-door-refrigerator-athena-steel-neo-sp278",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "refrigerators",
+    "sku": "NEO-SP278-ATHENA-STEEL",
+    "description": "Whirlpool NEO SP278 278L Double Door refrigerator in Athena Steel finish. Powered by 6th Sense DeepFreeze technology and Microblock protection, it prevents up to 99% bacterial growth and delivers uniform chilling across the entire cabinet.",
+    "images": [
+      "/products/Whirlpool/Refrigerator/imgi_129_NEO-SP278-PRM-ATHENA-STEEL-2S--Y_OPS.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_126_NEO-SP278-PRM-IMPERIAL-STEEL-2S--TL-01.jpg"
+    ],
+    "mrp": 36990,
+    "price": 27990,
+    "discountPercentage": 24,
+    "stock": 14,
+    "rating": 4.6,
+    "reviewCount": 38,
+    "energyRating": "2 Star BEE Rating",
+    "capacity": "278 Litres",
+    "warranty": "1 Year Comprehensive + 10 Years on Inverter Compressor",
+    "features": [
+      "6th Sense DeepFreeze Technology chills bottles 40% faster",
+      "Microblock Technology prevents 99% bacterial growth",
+      "FreshFlow Air Tower with Active Deo for continuous fresh air distribution",
+      "Chilling Gel traps cold air during power outages",
+      "Athena Steel anti-fingerprint brushed metallic finish"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "NEO SP278 PRM 2S"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Athena Steel"
+          },
+          {
+            "key": "Defrosting Type",
+            "value": "Frost Free"
+          },
+          {
+            "key": "Gross Capacity",
+            "value": "278 Litres"
+          },
+          {
+            "key": "Compressor",
+            "value": "Intellisense Inverter Compressor"
+          }
+        ]
+      }
+    ],
+    "dimensions": "570 x 1590 x 670 mm",
+    "weight": "54 kg",
+    "deliveryInfo": "Fast delivery across Kerala within 24-48 hours with unboxing assistance.",
+    "tags": [
+      "whirlpool",
+      "refrigerator",
+      "double-door",
+      "frost-free",
+      "athena-steel"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-16T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-whl-ref-02",
+    "name": "Whirlpool 278L Frost Free Double Door Refrigerator (Wine Velvet)",
+    "slug": "whirlpool-278l-frost-free-double-door-refrigerator-wine-velvet-neo-sp278",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "refrigerators",
+    "sku": "NEO-SP278-WINE-VELVET",
+    "description": "A luxurious focal point for any kitchen, the Whirlpool NEO SP278 278L Double Door refrigerator in Wine Velvet features deep wine-red textured aesthetics with floral motifs. Features 6th Sense Intellisensor, Garden Fresh Crisper, and Microblock technology.",
+    "images": [
+      "/products/Whirlpool/Refrigerator/imgi_136_NEO-SP278-PRM-Wine-Velvet-2s_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_147_NEO-SP278-PRM-WINE-SILK-2S-_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_194_NEO-SP278-PRM-WINE-ROSE-2S--Y_OPS.jpg"
+    ],
+    "mrp": 37490,
+    "price": 28490,
+    "discountPercentage": 24,
+    "stock": 10,
+    "rating": 4.7,
+    "reviewCount": 45,
+    "energyRating": "2 Star BEE Rating",
+    "capacity": "278 Litres",
+    "warranty": "1 Year Comprehensive + 10 Years on Inverter Compressor",
+    "features": [
+      "Exquisite Wine Velvet designer floral exterior",
+      "6th Sense DeepFreeze Technology with circular airflow vents",
+      "Honeycomb Moisture Lock vegetable crisper",
+      "Everyday Fresh air distribution channels"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "NEO SP278 PRM 2S"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Wine Velvet (Floral Finish)"
+          },
+          {
+            "key": "Defrosting Type",
+            "value": "Frost Free"
+          },
+          {
+            "key": "Gross Capacity",
+            "value": "278 Litres"
+          }
+        ]
+      }
+    ],
+    "dimensions": "570 x 1590 x 670 mm",
+    "weight": "54 kg",
+    "deliveryInfo": "Doorstep shipping with unboxing and leveling support.",
+    "tags": [
+      "whirlpool",
+      "refrigerator",
+      "double-door",
+      "wine-velvet",
+      "designer"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "isPublished": true,
+    "createdAt": "2026-10-17T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-whl-ref-03",
+    "name": "Whirlpool 278L Frost Free Double Door Refrigerator (Sapphire Velvet)",
+    "slug": "whirlpool-278l-frost-free-double-door-refrigerator-sapphire-velvet-neo-sp278",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "refrigerators",
+    "sku": "NEO-SP278-SAPPHIRE-VELVET",
+    "description": "Adorned in breathtaking Sapphire Velvet metallic blue with floral filigree, this Whirlpool 278L Double Door refrigerator brings vibrant elegance and cutting-edge cooling to your dining and kitchen space. Features Intellisense Inverter Compressor and 6th Sense Intellisensor technology.",
+    "images": [
+      "/products/Whirlpool/Refrigerator/imgi_139_NEO-SP278-PRM-Sapphire-Velvet-2s_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_146_NEO-SP278-PRM-SAPPHIRE-SILK-2S-_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_193_NEO-SP-278-PRM-Sapphire-Rose_OPS.jpg"
+    ],
+    "mrp": 37490,
+    "price": 28490,
+    "discountPercentage": 24,
+    "stock": 11,
+    "rating": 4.7,
+    "reviewCount": 39,
+    "energyRating": "2 Star BEE Rating",
+    "capacity": "278 Litres",
+    "warranty": "1 Year Comprehensive + 10 Years on Inverter Compressor",
+    "features": [
+      "Sapphire Velvet royal blue designer artwork",
+      "Microblock Technology prevents bacterial growth up to 99%",
+      "DeepFreeze airflow vents preserve ice creams without melting",
+      "Vegetable crisper with Honeycomb moisture lock"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "NEO SP278 PRM 2S"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Sapphire Velvet (Royal Blue)"
+          },
+          {
+            "key": "Defrosting Type",
+            "value": "Frost Free"
+          },
+          {
+            "key": "Gross Capacity",
+            "value": "278 Litres"
+          }
+        ]
+      }
+    ],
+    "dimensions": "570 x 1590 x 670 mm",
+    "weight": "54 kg",
+    "deliveryInfo": "Doorstep delivery within 24-48 hours.",
+    "tags": [
+      "whirlpool",
+      "refrigerator",
+      "double-door",
+      "sapphire-velvet",
+      "blue"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-18T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-whl-ref-04",
+    "name": "Whirlpool 278L Frost Free Double Door Refrigerator (Imperial Steel)",
+    "slug": "whirlpool-278l-frost-free-double-door-refrigerator-imperial-steel-neo-sp278",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "refrigerators",
+    "sku": "NEO-SP278-IMPERIAL-STEEL",
+    "description": "Sophisticated and resilient, the Whirlpool NEO SP278 in Imperial Steel finish is engineered with a modern brushed graphite metallic coat. Provides 6th Sense Intellisensor that connects with temperature sensors to adapt cooling based on internal load and ambient weather.",
+    "images": [
+      "/products/Whirlpool/Refrigerator/imgi_126_NEO-SP278-PRM-IMPERIAL-STEEL-2S--TL-01.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_144_NEO-DF278-PRM-IMPERIAL-STEEL-2S-_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_154_NEO-SP278-PRM-LUNAR-STEEL-2S--Y_OPS.jpg"
+    ],
+    "mrp": 36990,
+    "price": 27990,
+    "discountPercentage": 24,
+    "stock": 12,
+    "rating": 4.6,
+    "reviewCount": 32,
+    "energyRating": "2 Star BEE Rating",
+    "capacity": "278 Litres",
+    "warranty": "1 Year Comprehensive + 10 Years on Inverter Compressor",
+    "features": [
+      "Imperial Steel smudge-resistant finish",
+      "6th Sense Intellisensor load-adapting cooling",
+      "Microblock Technology inhibits 99% bacterial growth",
+      "FreshFlow Air Tower with Active Deo filter"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "NEO SP278 PRM 2S"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Imperial Steel (Graphite Finish)"
+          },
+          {
+            "key": "Defrosting Type",
+            "value": "Frost Free"
+          },
+          {
+            "key": "Gross Capacity",
+            "value": "278 Litres"
+          }
+        ]
+      }
+    ],
+    "dimensions": "570 x 1590 x 670 mm",
+    "weight": "54 kg",
+    "deliveryInfo": "Doorstep delivery with free installation support.",
+    "tags": [
+      "whirlpool",
+      "refrigerator",
+      "double-door",
+      "imperial-steel"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-19T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-whl-ref-05",
+    "name": "Whirlpool Intellifresh Pro 278L 10-in-1 Convertible Refrigerator (Gravity Black)",
+    "slug": "whirlpool-intellifresh-pro-278l-convertible-refrigerator-gravity-black-ifpro-278",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "refrigerators",
+    "sku": "IFPRO-INV-CNV-278-GRAVITY-BLACK",
+    "description": "The Whirlpool Intellifresh Pro 278L Convertible Double Door Refrigerator finished in sleek Gravity Black brings versatility to the next level. Featuring 10-in-1 Convertible Modes powered by Intellisense Inverter, it adapts from party cooling to vacation saver in seconds.",
+    "images": [
+      "/products/Whirlpool/Refrigerator/imgi_135_IFPRO-INV-CNV-278-GRAVITY-BLACK-2S-_OPS.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_155_IFPRO-INV-CNV-278-ATHENA-STEEL-2s-_Front.jpg"
+    ],
+    "mrp": 41990,
+    "price": 32990,
+    "discountPercentage": 21,
+    "stock": 8,
+    "rating": 4.8,
+    "reviewCount": 52,
+    "energyRating": "2 Star BEE Rating",
+    "capacity": "278 Litres",
+    "warranty": "1 Year Comprehensive + 10 Years on Inverter Compressor",
+    "features": [
+      "10-in-1 Convertible Modes (Chef Mode, Dessert Mode, Party Mode, etc.)",
+      "Adaptive Intelligence with 3 Intellisensors",
+      "Zeolite Technology prevents excessive ripening of fruits and veggies",
+      "Microblock Technology for germ-free storage",
+      "Gravity Black deep glossy metallic tone"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "IFPRO INV CNV 278 2S"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Gravity Black"
+          },
+          {
+            "key": "Convertible Modes",
+            "value": "10-in-1 Modes"
+          },
+          {
+            "key": "Capacity",
+            "value": "278 Litres"
+          }
+        ]
+      }
+    ],
+    "dimensions": "570 x 1590 x 670 mm",
+    "weight": "56 kg",
+    "deliveryInfo": "Doorstep delivery in 24 hours with free demonstration.",
+    "tags": [
+      "whirlpool",
+      "refrigerator",
+      "convertible",
+      "gravity-black",
+      "intellifresh"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "isPublished": true,
+    "createdAt": "2026-10-20T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-whl-ref-06",
+    "name": "Whirlpool Intellifresh Pro 355L 10-in-1 Convertible Refrigerator (Gravity Black)",
+    "slug": "whirlpool-intellifresh-pro-355l-convertible-refrigerator-gravity-black-ifpro-355",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "refrigerators",
+    "sku": "IFPRO-INV-CNV-355-GRAVITY-BLACK",
+    "description": "Designed for larger families desiring immense food storage flexibility, this 355L Whirlpool Intellifresh Pro refrigerator in bold Gravity Black features 10-in-1 convertible modes, Intellisense Inverter, and 15 days of garden freshness guaranteed by Zeolite and Microblock technology.",
+    "images": [
+      "/products/Whirlpool/Refrigerator/imgi_131_IFPRO-INV-CNV-355-GRAVITY-BLACK-2S-_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_184_IFPRO-INV-CNV-355-TITAN-STEEL-2S--Y_OPS.jpg"
+    ],
+    "mrp": 49990,
+    "price": 39990,
+    "discountPercentage": 20,
+    "stock": 7,
+    "rating": 4.8,
+    "reviewCount": 41,
+    "energyRating": "2 Star BEE Rating",
+    "capacity": "355 Litres",
+    "warranty": "1 Year Comprehensive + 10 Years on Inverter Compressor",
+    "features": [
+      "Generous 355L capacity ideal for households of 4 to 6 persons",
+      "10-in-1 Multi-Convertible cooling modes",
+      "Intellisense Inverter Compressor with auto-connect to home inverter",
+      "FreshFlow Air Tower with Anti-Bacterial Filter",
+      "Gravity Black sleek modern finish"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "IFPRO INV CNV 355 2S"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Gravity Black"
+          },
+          {
+            "key": "Capacity",
+            "value": "355 Litres"
+          }
+        ]
+      }
+    ],
+    "dimensions": "632 x 1680 x 717 mm",
+    "weight": "64 kg",
+    "deliveryInfo": "Scheduled doorstep delivery with complimentary unpacking.",
+    "tags": [
+      "whirlpool",
+      "refrigerator",
+      "convertible",
+      "gravity-black",
+      "large-capacity"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-21T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-whl-ref-07",
+    "name": "Whirlpool Intellifresh Pro 375L 10-in-1 Convertible Refrigerator (Crystal Mirror Glass)",
+    "slug": "whirlpool-intellifresh-pro-375l-convertible-refrigerator-crystal-mirror-ifpro-375gd",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "refrigerators",
+    "sku": "IFPRO-INV-CNV-375GD-CRYSTAL-MIRROR",
+    "description": "The epitome of luxury kitchen appliances: The Whirlpool 375L Glass Door Refrigerator in Crystal Mirror finish reflects surrounding decor while delivering class-leading 10-in-1 convertible cooling. Features feather-touch digital control panel and auto-connecting Intellisense Inverter.",
+    "images": [
+      "/products/Whirlpool/Refrigerator/imgi_172_IFPRO-INV-CNV-375GD-CRYSTAL-MIRROR-2S--Y_OPS.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_153_IFPRO-INV-CNV-375GD-CRYSTAL-BLACK-2S--Y_OPS.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_157_IFPRO-INV-CNV-375GD-Blue-Opal-2S--Y_OPS.jpg"
+    ],
+    "mrp": 57990,
+    "price": 45990,
+    "discountPercentage": 21,
+    "stock": 5,
+    "rating": 4.9,
+    "reviewCount": 34,
+    "energyRating": "2 Star BEE Rating",
+    "capacity": "375 Litres",
+    "warranty": "1 Year Comprehensive + 10 Years on Inverter Compressor",
+    "features": [
+      "Crystal Mirror Reflective Glass Door finish",
+      "10-in-1 Multi-Convertible cooling cycles",
+      "External UI Feather-Touch digital display",
+      "Zeolite & Microblock technology ensures 15 days garden freshness",
+      "Auto-connect to home inverter during power cuts"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "IFPRO INV CNV 375GD 2S"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Crystal Mirror (Glass Door)"
+          },
+          {
+            "key": "Capacity",
+            "value": "375 Litres"
+          }
+        ]
+      }
+    ],
+    "dimensions": "632 x 1750 x 717 mm",
+    "weight": "70 kg",
+    "deliveryInfo": "White-glove doorstep delivery with specialized appliance handling.",
+    "tags": [
+      "whirlpool",
+      "refrigerator",
+      "glass-door",
+      "crystal-mirror",
+      "convertible"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "isPublished": true,
+    "createdAt": "2026-10-22T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-whl-ref-08",
+    "name": "Whirlpool Intellifresh 455L Convertible Frost Free Refrigerator (Alpha Steel)",
+    "slug": "whirlpool-intellifresh-455l-convertible-refrigerator-alpha-steel-if-455",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "refrigerators",
+    "sku": "IF-INV-CNV-455-ALPHA-STEEL",
+    "description": "High-capacity 455L double door refrigerator clad in durable Alpha Steel finish. Engineered with Adaptive Intelligence technology that continuously senses, adapts, and controls temperature to maintain optimum freshness for all food types.",
+    "images": [
+      "/products/Whirlpool/Refrigerator/imgi_142_IF-INV-CNV-455-Alpha-Steel_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_152_IF-INV-CNV-455-Illusia-Steel_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_156_IF-INV-CNV-455-Gravity-Black_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_188_IF-INV-CNV-455-Steel-Onyx_Front.jpg"
+    ],
+    "mrp": 64990,
+    "price": 52490,
+    "discountPercentage": 19,
+    "stock": 6,
+    "rating": 4.8,
+    "reviewCount": 29,
+    "energyRating": "2 Star BEE Rating",
+    "capacity": "455 Litres",
+    "warranty": "1 Year Comprehensive + 10 Years on Inverter Compressor",
+    "features": [
+      "Massive 455 Litres capacity with wide glass shelves",
+      "Alpha Steel brushed metallic exterior",
+      "Convertible Freezer modes for customized party needs",
+      "Intellisense Inverter compressor with quiet operation"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "IF INV CNV 455"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Alpha Steel"
+          },
+          {
+            "key": "Capacity",
+            "value": "455 Litres"
+          }
+        ]
+      }
+    ],
+    "dimensions": "700 x 1780 x 740 mm",
+    "weight": "76 kg",
+    "deliveryInfo": "Doorstep delivery with free installation support.",
+    "tags": [
+      "whirlpool",
+      "refrigerator",
+      "alpha-steel",
+      "large-capacity",
+      "convertible"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-23T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-whl-ref-09",
+    "name": "Whirlpool Intellifresh 515L Frost Free Double Door Refrigerator (Gravity Black)",
+    "slug": "whirlpool-intellifresh-515l-frost-free-refrigerator-gravity-black-if-515",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "refrigerators",
+    "sku": "IF-INV-CNV-515-GRAVITY-BLACK",
+    "description": "Whirlpool’s flagship double door refrigerator offering an enormous 515L volume in a luxurious Gravity Black finish. Features Microblock technology, Adaptive Intelligence, and dedicated moisture-controlled crispers for joint family culinary demands.",
+    "images": [
+      "/products/Whirlpool/Refrigerator/imgi_145_IF-INV-CNV-515-GRAVITY-BLACK-2S-_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_133_IF-INV-CNV-515-ALPHA-STEEL-2S-_Front.jpg",
+      "/products/Whirlpool/Refrigerator/imgi_161_IF-INV-CNV-515-Illusia-Steel-2S-_Front.jpg"
+    ],
+    "mrp": 74990,
+    "price": 61990,
+    "discountPercentage": 17,
+    "stock": 5,
+    "rating": 4.8,
+    "reviewCount": 22,
+    "energyRating": "2 Star BEE Rating",
+    "capacity": "515 Litres",
+    "warranty": "1 Year Comprehensive + 10 Years on Inverter Compressor",
+    "features": [
+      "Huge 515L volume handles large pots and catering pans effortlessly",
+      "Gravity Black deep reflective metallic finish",
+      "Convertible multi-zone cooling",
+      "FreshFlow Air Tower with active deodorization"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "IF INV CNV 515 2S"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Gravity Black"
+          },
+          {
+            "key": "Capacity",
+            "value": "515 Litres"
+          }
+        ]
+      }
+    ],
+    "dimensions": "750 x 1850 x 780 mm",
+    "weight": "84 kg",
+    "deliveryInfo": "Doorstep delivery with unboxing and leveling by certified technicians.",
+    "tags": [
+      "whirlpool",
+      "refrigerator",
+      "gravity-black",
+      "515l",
+      "flagship"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-24T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-tv-01",
+    "name": "Samsung 55 Inch OLED 4K Smart TV S95H (Titan Black with LaserSlim Design)",
+    "slug": "samsung-55-inch-oled-4k-smart-tv-s95h-titan-black-qa55s95hxulxl",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "televisions",
+    "sku": "QA55S95HXULXL",
+    "description": "Immerse yourself in OLED brilliance with the Samsung 55 Inch S95H. Featuring self-illuminating pixels, OLED Glare Free technology, NQ4 AI Gen2 Processor, and an ultra-thin LaserSlim profile in Titan Black. Delivers deep blacks, pure whites, and Dolby Atmos cinematic sound.",
+    "images": [
+      "/products/Samsung/Television/imgi_45_in-oled-s95h-qa55s95hxulxl-thumb-551462223.png",
+      "/products/Samsung/Television/imgi_46_in-oled-s95h-qa55s95hxulxl-thumb-552131675.jpg",
+      "/products/Samsung/Television/imgi_47_in-oled-s95h-qa55s95hxulxl-thumb-552131679.jpg",
+      "/products/Samsung/Television/imgi_48_in-oled-s95h-qa55s95hxulxl-thumb-552131704.jpg",
+      "/products/Samsung/Television/imgi_43_in-energylabel-product-qa55s95hxulxl-thumb-552702246.png"
+    ],
+    "mrp": 189900,
+    "price": 149990,
+    "discountPercentage": 21,
+    "stock": 6,
+    "rating": 4.9,
+    "reviewCount": 28,
+    "energyRating": "3 Star BEE Energy Rating",
+    "capacity": "55 Inch (138 cm)",
+    "warranty": "3 Years Comprehensive Brand Warranty",
+    "features": [
+      "OLED Glare Free technology prevents window reflections during daytime viewing",
+      "NQ4 AI Gen2 Processor with 20 AI neural networks for 4K AI upscaling",
+      "Quantum HDR OLED Pro delivers unmatched contrast and 100% color volume",
+      "Dolby Atmos with 70W 4.2.2 Channel speakers and Object Tracking Sound+",
+      "Motion Xcelerator 144Hz for pro-grade smooth gaming",
+      "LaserSlim Profile in Titan Black with One Connect Box cable-free wall mount"
+    ],
+    "specifications": [
+      {
+        "groupName": "Display & Audio",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "QA55S95HXULXL"
+          },
+          {
+            "key": "Screen Size",
+            "value": "55 Inch (138 cm)"
+          },
+          {
+            "key": "Display Type",
+            "value": "OLED Glare Free 4K"
+          },
+          {
+            "key": "Color / Bezel Finish",
+            "value": "Titan Black / Infinity One Design"
+          },
+          {
+            "key": "Refresh Rate",
+            "value": "144Hz"
+          },
+          {
+            "key": "Sound Output",
+            "value": "70W Dolby Atmos (4.2.2CH)"
+          }
+        ]
+      }
+    ],
+    "dimensions": "1224.6 x 706.3 x 11.0 mm (Without Stand)",
+    "weight": "13.8 kg",
+    "deliveryInfo": "Free insured white-glove doorstep delivery and complimentary wall-mount installation.",
+    "tags": [
+      "samsung",
+      "oled",
+      "smart-tv",
+      "4k",
+      "gaming",
+      "titan-black"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "isPublished": true,
+    "createdAt": "2026-10-25T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-tv-02",
+    "name": "Samsung 48 Inch OLED 4K Smart TV S90H (Eclipse Silver)",
+    "slug": "samsung-48-inch-oled-4k-smart-tv-s90h-eclipse-silver-qa48s90haelxl",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "televisions",
+    "sku": "QA48S90HAELXL",
+    "description": "The sweet spot for medium bedrooms and ultimate gaming setups: Samsung 48 Inch S90H OLED TV in Eclipse Silver. Powered by NQ4 AI Gen2 processor, Pantone Validated color accuracy, 144Hz refresh rate with AMD FreeSync Premium Pro, and immersive Object Tracking Sound Lite.",
+    "images": [
+      "/products/Samsung/Television/imgi_57_in-oled-s90h-qa48s90haelxl-thumb-551466355.png",
+      "/products/Samsung/Television/imgi_58_in-oled-s90h-qa48s90haelxl-thumb-552115306.jpg",
+      "/products/Samsung/Television/imgi_59_in-oled-s90h-qa48s90haelxl-thumb-552115313.jpg",
+      "/products/Samsung/Television/imgi_60_in-oled-s90h-qa48s90haelxl-thumb-552115342.jpg",
+      "/products/Samsung/Television/imgi_56_in-energylabel-qa48s90haelxl-thumb-552703434.png"
+    ],
+    "mrp": 139900,
+    "price": 109990,
+    "discountPercentage": 21,
+    "stock": 8,
+    "rating": 4.8,
+    "reviewCount": 31,
+    "energyRating": "3 Star BEE Energy Rating",
+    "capacity": "48 Inch (120 cm)",
+    "warranty": "3 Years Comprehensive Brand Warranty",
+    "features": [
+      "Self-illuminating OLED pixels with deep contrast and vibrant highlights",
+      "NQ4 AI Gen2 Processor with intelligent 4K scene upscaling",
+      "Motion Xcelerator 144Hz with FreeSync Premium Pro for blur-free action",
+      "LaserSlim Bezel design in refined Eclipse Silver",
+      "Dolby Atmos with OTS Lite and Q-Symphony sound sync"
+    ],
+    "specifications": [
+      {
+        "groupName": "Display & Audio",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "QA48S90HAELXL"
+          },
+          {
+            "key": "Screen Size",
+            "value": "48 Inch (120 cm)"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Eclipse Silver"
+          },
+          {
+            "key": "Refresh Rate",
+            "value": "144Hz"
+          },
+          {
+            "key": "Operating System",
+            "value": "Tizen OS with Knox Security"
+          }
+        ]
+      }
+    ],
+    "dimensions": "1068.5 x 617.9 x 39.9 mm",
+    "weight": "11.5 kg",
+    "deliveryInfo": "Delivered in 24 hours with free table-top or wall-mount installation.",
+    "tags": [
+      "samsung",
+      "oled",
+      "smart-tv",
+      "4k",
+      "144hz",
+      "eclipse-silver"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-26T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-tv-03",
+    "name": "Samsung 55 Inch Neo QLED 4K Smart TV QN80H (Titan Grey)",
+    "slug": "samsung-55-inch-neo-qled-4k-smart-tv-qn80h-titan-grey-qa55qn80haulxl",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "televisions",
+    "sku": "QA55QN80HAULXL",
+    "description": "Quantum Matrix Technology with Quantum Mini LEDs delivers breathtaking light control, preventing blooming and bringing lifelike HDR detail to your living room. The Samsung 55 Inch QN80H in Titan Grey features Neo Quantum HDR+, Real Depth Enhancer, and Dolby Atmos audio.",
+    "images": [
+      "/products/Samsung/Television/imgi_51_in-qled-qn80h-qa55qn80haulxl-thumb-551410121.png",
+      "/products/Samsung/Television/imgi_52_in-qled-qn80h-qa55qn80haulxl-thumb-551929868.jpg",
+      "/products/Samsung/Television/imgi_53_in-qled-qn80h-qa55qn80haulxl-thumb-551929895.jpg",
+      "/products/Samsung/Television/imgi_54_in-qled-qn80h-qa55qn80haulxl-thumb-551929937.jpg",
+      "/products/Samsung/Television/imgi_50_in-energylabel-qa55qn80haulxl-thumb-551930801.png"
+    ],
+    "mrp": 144900,
+    "price": 114990,
+    "discountPercentage": 21,
+    "stock": 9,
+    "rating": 4.8,
+    "reviewCount": 42,
+    "energyRating": "3 Star BEE Rating",
+    "capacity": "55 Inch (138 cm)",
+    "warranty": "3 Years Comprehensive Brand Warranty",
+    "features": [
+      "Quantum Mini LED technology controls light with micro-precision",
+      "Neo Quantum HDR+ reveals hidden details in bright sun and dark night scenes",
+      "NQ4 AI Gen2 Processor with 4K AI upscaling",
+      "Dolby Atmos with OTS sound tracking screen actions",
+      "Ultra-slim Titan Grey metallic frame with central hex stand"
+    ],
+    "specifications": [
+      {
+        "groupName": "Display & Audio",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "QA55QN80HAULXL"
+          },
+          {
+            "key": "Screen Size",
+            "value": "55 Inch (138 cm)"
+          },
+          {
+            "key": "Display Type",
+            "value": "Neo QLED Mini LED 4K"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Titan Grey"
+          },
+          {
+            "key": "Refresh Rate",
+            "value": "120Hz"
+          }
+        ]
+      }
+    ],
+    "dimensions": "1227.4 x 705.6 x 26.9 mm",
+    "weight": "17.2 kg",
+    "deliveryInfo": "Doorstep delivery with complimentary unboxing and wall mounting.",
+    "tags": [
+      "samsung",
+      "neo-qled",
+      "mini-led",
+      "4k",
+      "smart-tv",
+      "titan-grey"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-27T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-tv-04",
+    "name": "Samsung 50 Inch Crystal 4K UHD Smart TV U8500H (Titan Grey Slim Look)",
+    "slug": "samsung-50-inch-crystal-4k-uhd-smart-tv-u8500h-titan-grey-ua50u8500hulxl",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "televisions",
+    "sku": "UA50U8500HULXL",
+    "description": "Dynamic Crystal Color delivers 1 billion shades of true-to-life colors. Powered by Crystal Processor 4K and AirSlim Design in Titan Grey, this 50-inch Samsung Smart TV integrates smoothly into any room while offering OTS Lite, Q-Symphony, and SmartThings IoT hub.",
+    "images": [
+      "/products/Samsung/Television/imgi_113_in-uhd-u8000h-583562-583562-ua50u8500hulxl-thumb-551951902.png",
+      "/products/Samsung/Television/imgi_114_in-uhd-u8000h-583562-ua50u8500hulxl-thumb-553830453.jpg",
+      "/products/Samsung/Television/imgi_115_in-uhd-u8000h-583562-ua50u8500hulxl-thumb-553830460.jpg",
+      "/products/Samsung/Television/imgi_116_in-uhd-u8000h-583562-ua50u8500hulxl-thumb-553830467.jpg",
+      "/products/Samsung/Television/imgi_111_in-energylabel-product-ua50u8500hulxl-thumb-552904568.png"
+    ],
+    "mrp": 62900,
+    "price": 45990,
+    "discountPercentage": 27,
+    "stock": 16,
+    "rating": 4.7,
+    "reviewCount": 88,
+    "energyRating": "3 Star BEE Energy Rating",
+    "capacity": "50 Inch (125 cm)",
+    "warranty": "2 Years Comprehensive Brand Warranty",
+    "features": [
+      "Dynamic Crystal Color with 1 billion true-to-life color shades",
+      "Crystal Processor 4K with intelligent noise reduction",
+      "AirSlim Design with ultra-thin profile that hugs the wall",
+      "Q-Symphony harmonizes TV speakers with compatible Samsung soundbars",
+      "SolarCell Remote charges with indoor room lighting"
+    ],
+    "specifications": [
+      {
+        "groupName": "Display & Audio",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "UA50U8500HULXL"
+          },
+          {
+            "key": "Screen Size",
+            "value": "50 Inch (125 cm)"
+          },
+          {
+            "key": "Display Type",
+            "value": "Crystal 4K UHD"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Titan Grey (AirSlim)"
+          },
+          {
+            "key": "Resolution",
+            "value": "3840 x 2160 pixels"
+          }
+        ]
+      }
+    ],
+    "dimensions": "1118.3 x 644.6 x 25.7 mm",
+    "weight": "11.5 kg",
+    "deliveryInfo": "Fast delivery within 24 hours. Includes wall-mount kit and brand demo.",
+    "tags": [
+      "samsung",
+      "crystal-4k",
+      "smart-tv",
+      "50-inch",
+      "titan-grey"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "isPublished": true,
+    "createdAt": "2026-10-28T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-tv-05",
+    "name": "Samsung 43 Inch Crystal 4K UHD Smart TV U8400H (Black AirSlim)",
+    "slug": "samsung-43-inch-crystal-4k-uhd-smart-tv-u8400h-black-ua43u8400hulxl",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "televisions",
+    "sku": "UA43U8400HULXL",
+    "description": "Crisp, vivid, and elegant: The Samsung 43 Inch U8400H Crystal 4K Smart TV in Classic Black AirSlim finish is the ultimate bedroom and living room choice. Features PurColor, HDR10+, Smart Hub with OTT apps, Knox Security, and PC on TV remote desktop capabilities.",
+    "images": [
+      "/products/Samsung/Television/imgi_100_in-uhd-u8000h-585318-ua43u8400hulxl-thumb-551742221.png",
+      "/products/Samsung/Television/imgi_101_in-uhd-u8000h-585318-ua43u8400hulxl-thumb-553813680.jpg",
+      "/products/Samsung/Television/imgi_102_in-uhd-u8000h-585318-ua43u8400hulxl-thumb-553813688.jpg",
+      "/products/Samsung/Television/imgi_103_in-uhd-u8000h-585318-ua43u8400hulxl-thumb-553813694.jpg"
+    ],
+    "mrp": 47900,
+    "price": 33990,
+    "discountPercentage": 29,
+    "stock": 20,
+    "rating": 4.6,
+    "reviewCount": 114,
+    "energyRating": "3 Star BEE Rating",
+    "capacity": "43 Inch (108 cm)",
+    "warranty": "2 Years Comprehensive Brand Warranty",
+    "features": [
+      "PurColor fine-tunes colors for a vibrant, lifelike picture",
+      "AirSlim Design creates a minimalist wall-mounted aesthetic",
+      "Motion Xcelerator for clear video motion in live sports and gaming",
+      "Smart Hub aggregates Netflix, Prime Video, Disney+ Hotstar in one screen",
+      "Samsung Knox security protects passwords and connected IoT devices"
+    ],
+    "specifications": [
+      {
+        "groupName": "Display & Audio",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "UA43U8400HULXL"
+          },
+          {
+            "key": "Screen Size",
+            "value": "43 Inch (108 cm)"
+          },
+          {
+            "key": "Display Type",
+            "value": "Crystal 4K UHD"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Classic Black (3-Side Bezel-less)"
+          },
+          {
+            "key": "Sound Output",
+            "value": "20W with OTS Lite"
+          }
+        ]
+      }
+    ],
+    "dimensions": "965.5 x 559.8 x 25.7 mm",
+    "weight": "8.4 kg",
+    "deliveryInfo": "Doorstep shipping in 24 hours with free installation.",
+    "tags": [
+      "samsung",
+      "crystal-4k",
+      "smart-tv",
+      "43-inch",
+      "black"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-29T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-tv-06",
+    "name": "Samsung 85 Inch Crystal 4K UHD Smart TV U8300H (Titan Grey Giant Screen)",
+    "slug": "samsung-85-inch-crystal-4k-uhd-smart-tv-u8300h-titan-grey-ua85u8300hulxl",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "televisions",
+    "sku": "UA85U8300HULXL",
+    "description": "Transform your living room into an authentic movie theater with the monumental 85-Inch Samsung U8300H Crystal 4K TV. Finished in Titan Grey with ultra-slim bezels, it offers immersive stadium-level viewing, 4K AI upscaling, and room-filling Q-Symphony sound.",
+    "images": [
+      "/products/Samsung/Television/imgi_107_in-uhd-u8000h-583569-ua85u8300hulxl-thumb-551457159.png",
+      "/products/Samsung/Television/imgi_108_in-uhd-u8000h-583569-ua85u8300hulxl-thumb-553830691.jpg",
+      "/products/Samsung/Television/imgi_109_in-uhd-u8000h-583569-ua85u8300hulxl-thumb-553830697.jpg",
+      "/products/Samsung/Television/imgi_110_in-uhd-u8000h-583569-ua85u8300hulxl-thumb-553830701.jpg",
+      "/products/Samsung/Television/imgi_105_in-energylabel-product-ua85u8300hulxl-thumb-552678741.png"
+    ],
+    "mrp": 249900,
+    "price": 189990,
+    "discountPercentage": 24,
+    "stock": 3,
+    "rating": 4.9,
+    "reviewCount": 18,
+    "energyRating": "3 Star BEE Rating",
+    "capacity": "85 Inch (214 cm)",
+    "warranty": "3 Years Comprehensive Brand Warranty",
+    "features": [
+      "Massive 85-inch cinematic canvas with HDR10+ contrast enhancement",
+      "Crystal Processor 4K with AI scene analysis",
+      "AirSlim Design engineered with Titan Grey minimalist chassis",
+      "Object Tracking Sound Lite for 3D surround sensation"
+    ],
+    "specifications": [
+      {
+        "groupName": "Display & Audio",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "UA85U8300HULXL"
+          },
+          {
+            "key": "Screen Size",
+            "value": "85 Inch (214 cm)"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Titan Grey"
+          },
+          {
+            "key": "Resolution",
+            "value": "3840 x 2160 pixels"
+          }
+        ]
+      }
+    ],
+    "dimensions": "1900.9 x 1086.1 x 26.9 mm",
+    "weight": "41.5 kg",
+    "deliveryInfo": "White-glove 2-man freight delivery with customized heavy-duty wall-mount setup.",
+    "tags": [
+      "samsung",
+      "giant-screen",
+      "85-inch",
+      "crystal-4k",
+      "titan-grey"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-10-30T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-tv-07",
+    "name": "Samsung 27 Inch The MovingStyle FHD Smart Monitor TV (Warm White)",
+    "slug": "samsung-27-inch-movingstyle-smart-monitor-tv-warm-white-ua27lsm7faxxxl",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "televisions",
+    "sku": "UA27LSM7FAXXXL",
+    "description": "The ultimate versatile portable entertainment companion: Samsung The MovingStyle 27-inch Smart Monitor TV in chic Warm White. Featuring a built-in battery, mobile roller stand, tilt/swivel/pivot adjustability, touchscreen controls, and full Tizen Smart TV OS with streaming apps.",
+    "images": [
+      "/products/Samsung/Television/imgi_151_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363963.png",
+      "/products/Samsung/Television/imgi_152_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363943.png",
+      "/products/Samsung/Television/imgi_153_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363944.png",
+      "/products/Samsung/Television/imgi_154_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363945.png",
+      "/products/Samsung/Television/imgi_155_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363946.png",
+      "/products/Samsung/Television/imgi_156_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363947.png"
+    ],
+    "mrp": 64900,
+    "price": 49990,
+    "discountPercentage": 23,
+    "stock": 8,
+    "rating": 4.9,
+    "reviewCount": 23,
+    "energyRating": "5 Star Energy Efficient Portable",
+    "capacity": "27 Inch (68 cm)",
+    "warranty": "2 Years Comprehensive Brand Warranty",
+    "features": [
+      "Cordless freedom with up to 3 hours built-in battery power",
+      "Smooth mobility wheel stand moves effortlessly from kitchen to bedroom or balcony",
+      "Pivot, swivel, and height adjustment (horizontal and vertical orientation)",
+      "Touchscreen UI plus SolarCell remote and voice control",
+      "Warm White contemporary lifestyle designer finish"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "UA27LSM7FAXXXL"
+          },
+          {
+            "key": "Screen Size",
+            "value": "27 Inch (68 cm)"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Warm White"
+          },
+          {
+            "key": "Form Factor",
+            "value": "Mobile Smart Monitor TV with Roller Stand"
+          },
+          {
+            "key": "Battery",
+            "value": "Built-in 3-Hour Rechargeable Battery"
+          }
+        ]
+      }
+    ],
+    "dimensions": "620 x 1080 x 420 mm (On Stand)",
+    "weight": "12.4 kg",
+    "deliveryInfo": "Fast doorstep shipping with complete assembly instructions and demo.",
+    "tags": [
+      "samsung",
+      "movingstyle",
+      "smart-monitor",
+      "portable-tv",
+      "touchscreen",
+      "warm-white"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "isPublished": true,
+    "createdAt": "2026-10-31T10:00:00Z"
+  }
+,
+  {
+    "_id": "prod-app-hai-wm-fl8",
+    "name": "Haier 8.0 kg 5-Star Direct Motion Front Load Washing Machine with PuriSteam (Titanium Grey)",
+    "slug": "haier-8kg-5-star-direct-motion-front-load-washing-machine-titanium-grey",
+    "brand": "Haier",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "HAI-WM-FL-80-TG",
+    "description": "Industry-leading wash care with Haier Direct Motion Inverter Motor attached directly to the drum for whisper-quiet, zero-belt operation. PuriSteam eliminates 99.9% of bacteria and allergens while the 525mm Super Drum provides superior mechanical action.",
+    "images": [
+      "/products/Haier/Washing Machine/imgi_40_W020250530564127162547.png",
+      "/products/Haier/Washing Machine/imgi_6_W020250530564127162547_380.png",
+      "/products/Haier/Washing Machine/imgi_18_W020250530564127162547_370.png"
+    ],
+    "mrp": 46990,
+    "price": 33990,
+    "discountPercentage": 28,
+    "stock": 9,
+    "rating": 4.8,
+    "reviewCount": 42,
+    "energyRating": "5 Star",
+    "capacity": "8.0 kg",
+    "warranty": "5 Years Comprehensive & 12 Years Motor Warranty",
+    "features": [
+      "Inverter Direct Motion Motor (Beltless, Ultra-Quiet)",
+      "PuriSteam Allergy & Bacteria Elimination",
+      "525mm Super Drum with Laser Seamless Welding",
+      "Dual Spray Technology removes foam residues",
+      "Anti-Bacterial Treatment (ABT) on Gasket & Dispenser"
+    ],
+    "specifications": [
+      {
+        "groupName": "Key Specs",
+        "items": [
+          {
+            "key": "Type",
+            "value": "Fully Automatic Front Load"
+          },
+          {
+            "key": "Capacity",
+            "value": "8.0 kg"
+          },
+          {
+            "key": "Colour",
+            "value": "Titanium Grey"
+          },
+          {
+            "key": "Max Spin Speed",
+            "value": "1400 RPM"
+          },
+          {
+            "key": "Motor",
+            "value": "Direct Motion Inverter"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Front Load",
+      "Direct Motion",
+      "Steam Wash",
+      "5 Star",
+      "Haier"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "dealTag": "FESTIVE STEAM SPECIAL",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "updatedAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "_id": "prod-app-hai-wm-tl75",
+    "name": "Haier 7.5 kg 5-Star Oceanus Wave Fully Automatic Top Load Washing Machine (Metallic Silver)",
+    "slug": "haier-7-5kg-5-star-oceanus-wave-top-load-washing-machine-metallic-silver",
+    "brand": "Haier",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "HAI-WM-TL-75-MS",
+    "description": "Gentle yet deep cleansing engineered for Kerala households. The Oceanus Wave stainless steel drum features cubic water flow channels to protect delicate fabrics. Near Zero Pressure (NZP) technology works smoothly even with low water pressure.",
+    "images": [
+      "/products/Haier/Washing Machine/imgi_38_W020260407521621751575.jpg",
+      "/products/Haier/Washing Machine/imgi_4_W020260407521621751575_380.jpg",
+      "/products/Haier/Washing Machine/imgi_16_W020260407521621751575_370.jpg"
+    ],
+    "mrp": 26990,
+    "price": 18490,
+    "discountPercentage": 31,
+    "stock": 14,
+    "rating": 4.7,
+    "reviewCount": 38,
+    "energyRating": "5 Star",
+    "capacity": "7.5 kg",
+    "warranty": "3 Years Comprehensive & 12 Years Motor Warranty",
+    "features": [
+      "Oceanus Wave Stainless Steel Drum",
+      "Near Zero Pressure (NZP) Advanced Water Valve",
+      "Bionic Magic Filter for lint-free garments",
+      "Softfall Tempered Glass Lid with Hydraulic Damping",
+      "Storm Pulsator with 8 Specialized Wash Cycles"
+    ],
+    "specifications": [
+      {
+        "groupName": "Key Specs",
+        "items": [
+          {
+            "key": "Type",
+            "value": "Fully Automatic Top Load"
+          },
+          {
+            "key": "Capacity",
+            "value": "7.5 kg"
+          },
+          {
+            "key": "Colour",
+            "value": "Metallic Silver"
+          },
+          {
+            "key": "Lid",
+            "value": "Soft Closing Toughened Glass"
+          },
+          {
+            "key": "Energy Rating",
+            "value": "5 Star"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Top Load",
+      "Oceanus Wave",
+      "NZP",
+      "Silver",
+      "Haier"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "updatedAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "_id": "prod-app-hai-wm-tl85",
+    "name": "Haier 8.5 kg 5-Star Oceanus Wave Fully Automatic Top Load Washing Machine (Dark Jade Black)",
+    "slug": "haier-8-5kg-5-star-oceanus-wave-top-load-washing-machine-dark-jade-black",
+    "brand": "Haier",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "HAI-WM-TL-85-DJB",
+    "description": "Premium large-family capacity in an ultra-luxurious Dark Jade Black finish. Equipped with an oversized Oceanus Wave drum, Two Bionic Magic Filters, and Deep Clean technology for heavy Kerala monsoon laundry and king-size bedspreads.",
+    "images": [
+      "/products/Haier/Washing Machine/imgi_39_W020260407541917865148.jpg",
+      "/products/Haier/Washing Machine/imgi_5_W020260407541917865148_380.jpg",
+      "/products/Haier/Washing Machine/imgi_17_W020260407541917865148_370.jpg"
+    ],
+    "mrp": 29990,
+    "price": 21990,
+    "discountPercentage": 27,
+    "stock": 10,
+    "rating": 4.8,
+    "reviewCount": 29,
+    "energyRating": "5 Star",
+    "capacity": "8.5 kg",
+    "warranty": "3 Years Comprehensive & 12 Years Motor Warranty",
+    "features": [
+      "Large 8.5kg Capacity for Bedding & Curtains",
+      "Dark Jade Black Metallic Scratch-Resistant Finish",
+      "Near Zero Pressure Water Inlet Operation",
+      "Dual Bionic Magic Lint Filters",
+      "Soft Closing Hydraulic Glass Lid"
+    ],
+    "specifications": [
+      {
+        "groupName": "Key Specs",
+        "items": [
+          {
+            "key": "Type",
+            "value": "Fully Automatic Top Load"
+          },
+          {
+            "key": "Capacity",
+            "value": "8.5 kg"
+          },
+          {
+            "key": "Colour",
+            "value": "Dark Jade Black"
+          },
+          {
+            "key": "Control Panel",
+            "value": "Rear-Mounted Digital LED"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Top Load",
+      "Dark Jade",
+      "8.5kg",
+      "Haier"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "dealTag": "LARGE CAPACITY SPECIAL",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "updatedAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "_id": "prod-app-hai-wm-sa90",
+    "name": "Haier 9.0 kg 5-Star Vortex Pulsator Semi-Automatic Washing Machine (Burgundy Wine)",
+    "slug": "haier-9kg-5-star-vortex-pulsator-semi-automatic-washing-machine-burgundy-wine",
+    "brand": "Haier",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "HAI-WM-SA-90-BW",
+    "description": "Robust, power-efficient twin-tub cleaning with rich Burgundy Wine finish. The patented Anti-Bacterial Vortex Pulsator creates dynamic 3D water currents to detach stubborn mud stains without manual scrubbing. 100% rust-free PP cabinet.",
+    "images": [
+      "/products/Haier/Washing Machine/imgi_41_W020231127637297102249.jpg",
+      "/products/Haier/Washing Machine/imgi_7_W020231127637297102249_380.jpg",
+      "/products/Haier/Washing Machine/imgi_19_W020231127637297102249_370.jpg"
+    ],
+    "mrp": 17490,
+    "price": 12490,
+    "discountPercentage": 29,
+    "stock": 16,
+    "rating": 4.6,
+    "reviewCount": 52,
+    "energyRating": "5 Star",
+    "capacity": "9.0 kg",
+    "warranty": "2 Years Comprehensive & 5 Years Motor Warranty",
+    "features": [
+      "Vortex Pulsator with 3D Vigorous Flow",
+      "Anti-Bacterial Protection in Pulsator and Drum",
+      "Toughened Glass Lids with Floral Wine Accents",
+      "1300 RPM High Speed Spin Dryer for fast drying",
+      "Castor Wheels for Effortless 360-Degree Movement"
+    ],
+    "specifications": [
+      {
+        "groupName": "Key Specs",
+        "items": [
+          {
+            "key": "Type",
+            "value": "Semi Automatic Twin Tub"
+          },
+          {
+            "key": "Wash Capacity",
+            "value": "9.0 kg"
+          },
+          {
+            "key": "Colour",
+            "value": "Burgundy Wine"
+          },
+          {
+            "key": "Cabinet",
+            "value": "Rust-Free Polypropylene"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Semi Automatic",
+      "Burgundy Wine",
+      "9kg",
+      "Haier"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "updatedAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "_id": "prod-app-hai-wm-sa80",
+    "name": "Haier 8.0 kg 5-Star Cross Pulsator Semi-Automatic Washing Machine (Ocean Blue)",
+    "slug": "haier-8kg-5-star-cross-pulsator-semi-automatic-washing-machine-ocean-blue",
+    "brand": "Haier",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "HAI-WM-SA-80-OB",
+    "description": "Compact and rugged semi-automatic washer with vibrant Ocean Blue transparent lids. Features Cross Pulsator technology with high torque motor, magic lint filter, and soak wash option for school uniforms and daily workwear.",
+    "images": [
+      "/products/Haier/Washing Machine/imgi_42_W020240327649426114783.jpg",
+      "/products/Haier/Washing Machine/imgi_8_W020240327649426114783_380.jpg",
+      "/products/Haier/Washing Machine/imgi_20_W020240327649426114783_370.jpg"
+    ],
+    "mrp": 15990,
+    "price": 11290,
+    "discountPercentage": 29,
+    "stock": 12,
+    "rating": 4.5,
+    "reviewCount": 46,
+    "energyRating": "5 Star",
+    "capacity": "8.0 kg",
+    "warranty": "2 Years Comprehensive & 5 Years Motor Warranty",
+    "features": [
+      "Cross Pulsator for deep collar and cuff cleaning",
+      "20-Minute Pre-Soak Timer",
+      "Wind Dry High-Speed Extractor",
+      "Rust-Proof Plastic Body",
+      "Rat Protection Mesh Screen Included"
+    ],
+    "specifications": [
+      {
+        "groupName": "Key Specs",
+        "items": [
+          {
+            "key": "Type",
+            "value": "Semi Automatic Twin Tub"
+          },
+          {
+            "key": "Wash Capacity",
+            "value": "8.0 kg"
+          },
+          {
+            "key": "Colour",
+            "value": "Ocean Blue"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Semi Automatic",
+      "Ocean Blue",
+      "8kg",
+      "Haier"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "updatedAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "_id": "prod-app-hai-wm-sa105",
+    "name": "Haier 10.5 kg Heavy Duty Semi-Automatic Washing Machine (Dark Steel Grey)",
+    "slug": "haier-10-5kg-heavy-duty-semi-automatic-washing-machine-dark-steel-grey",
+    "brand": "Haier",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "HAI-WM-SA-105-DSG",
+    "description": "Commercial-grade capacity for large joint families. The massive 10.5 kg wash tub handles heavy dhotis, sarees, quilts, and blankets effortlessly. Features Dual Waterfall circulation, reinforced gear drive, and high-tensile glass tops.",
+    "images": [
+      "/products/Haier/Washing Machine/imgi_43_W020240321575110475277.jpg",
+      "/products/Haier/Washing Machine/imgi_9_W020240321575110475277_380.jpg",
+      "/products/Haier/Washing Machine/imgi_21_W020240321575110475277_370.jpg"
+    ],
+    "mrp": 21990,
+    "price": 15490,
+    "discountPercentage": 30,
+    "stock": 8,
+    "rating": 4.8,
+    "reviewCount": 31,
+    "energyRating": "5 Star",
+    "capacity": "10.5 kg",
+    "warranty": "2 Years Comprehensive & 5 Years Motor Warranty",
+    "features": [
+      "Extra Large 10.5 kg Wash Tub",
+      "Dual Waterfall Rinse Circulation",
+      "Heavy Duty High-Torque Pulsator Motor",
+      "Scratch-Proof Toughened Glass Lid",
+      "Spin Air Dry System with High RPM"
+    ],
+    "specifications": [
+      {
+        "groupName": "Key Specs",
+        "items": [
+          {
+            "key": "Type",
+            "value": "Semi Automatic Twin Tub"
+          },
+          {
+            "key": "Wash Capacity",
+            "value": "10.5 kg"
+          },
+          {
+            "key": "Colour",
+            "value": "Dark Steel Grey"
+          },
+          {
+            "key": "Motor Power",
+            "value": "480 Watts Heavy Duty"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Semi Automatic",
+      "Heavy Duty",
+      "10.5kg",
+      "Dark Steel",
+      "Haier"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "updatedAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "_id": "prod-app-whl-wm-mc90",
+    "name": "Whirlpool Magic Clean 9.0 kg 5-Star Semi-Automatic Washing Machine (Grey Dazzle)",
+    "slug": "whirlpool-magic-clean-9kg-5-star-semi-automatic-washing-machine-grey-dazzle",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WHL-WM-SA-MC90-GD",
+    "description": "Smart, effortless laundry with Whirlpool Magic Clean. The 9.0 kg capacity easily caters to 5-6 members, while the 3D Scrub Pulsator rolls clothes in a circular wave to lift grime without fabric wear. Elegant Grey Dazzle finish with chrome accents.",
+    "images": [
+      "/products/Whirlpool/Washing Machine/imgi_25_30365_MAGIC-CLEAN-9.0-GREY-DAZZLE-001.png"
+    ],
+    "mrp": 18990,
+    "price": 13990,
+    "discountPercentage": 26,
+    "stock": 15,
+    "rating": 4.7,
+    "reviewCount": 64,
+    "energyRating": "5 Star",
+    "capacity": "9.0 kg",
+    "warranty": "2 Years Comprehensive & 5 Years Motor Warranty",
+    "features": [
+      "3D Scrub Pulsator with Dynamic Scrub Pads",
+      "66L Large Wash Tub for Free Movement",
+      "Collar Scrubber on Wash Tub Rim",
+      "Rust-Proof Heavy Duty Polypropylene Body",
+      "Multi-Utility Lint Collector"
+    ],
+    "specifications": [
+      {
+        "groupName": "Key Specs",
+        "items": [
+          {
+            "key": "Type",
+            "value": "Semi Automatic Twin Tub"
+          },
+          {
+            "key": "Capacity",
+            "value": "9.0 kg"
+          },
+          {
+            "key": "Colour",
+            "value": "Grey Dazzle"
+          },
+          {
+            "key": "Energy Rating",
+            "value": "5 Star"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Semi Automatic",
+      "Grey Dazzle",
+      "9kg",
+      "Whirlpool"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "dealTag": "WHIRLPOOL BAZAAR DEAL",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "updatedAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "_id": "prod-app-whl-wm-ace80",
+    "name": "Whirlpool Ace 8.0 kg Super Soak Xtra Semi-Automatic Washing Machine (Coral Red)",
+    "slug": "whirlpool-ace-8kg-super-soak-xtra-semi-automatic-washing-machine-coral-red",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WHL-WM-SA-ACE80-CR",
+    "description": "India's beloved Ace series in stunning Coral Red. Equipped with Super Soak Technology that continuously circulates detergent water through fabrics for 25 minutes before the wash begins, loosening stubborn mud, soil, and tea stains.",
+    "images": [
+      "/products/Whirlpool/Washing Machine/imgi_36_30360_-ACE-8.0-SUPER-SOAK-XTRA-CRL-RED-001.png"
+    ],
+    "mrp": 17290,
+    "price": 12290,
+    "discountPercentage": 29,
+    "stock": 18,
+    "rating": 4.8,
+    "reviewCount": 88,
+    "energyRating": "5 Star",
+    "capacity": "8.0 kg",
+    "warranty": "2 Years Comprehensive & 5 Years Motor Warranty",
+    "features": [
+      "Super Soak 25-Minute Pre-Wash Agitation",
+      "Maxx Dry Spin Tub with 10-Minute Rapid Dry",
+      "Coral Red Shock-Proof Body & Floral Lids",
+      "Lint Filter with Easy-Detach Mechanism",
+      "Smart Handle & Easy-Roll Wheels"
+    ],
+    "specifications": [
+      {
+        "groupName": "Key Specs",
+        "items": [
+          {
+            "key": "Type",
+            "value": "Semi Automatic Twin Tub"
+          },
+          {
+            "key": "Capacity",
+            "value": "8.0 kg"
+          },
+          {
+            "key": "Colour",
+            "value": "Coral Red"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "1400 RPM"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Semi Automatic",
+      "Coral Red",
+      "Super Soak",
+      "Whirlpool"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "updatedAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "_id": "prod-app-whl-wm-acexl10",
+    "name": "Whirlpool Ace XL 10.0 kg Semi-Automatic Washing Machine (Dazzle Grey)",
+    "slug": "whirlpool-ace-xl-10kg-semi-automatic-washing-machine-dazzle-grey",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WHL-WM-SA-ACEXL10-DG",
+    "description": "Extra large 10.0 kg capacity designed to wash up to 14 clothes in a single load. Features a built-in Work Station tray on top for sorting and treating clothes before washing, 3D Turbo Scrub, and high-efficiency 5-star motor.",
+    "images": [
+      "/products/Whirlpool/Washing Machine/imgi_42_Ace-XL-Dazzle-Grey-10.0--KG-01.png.png",
+      "/products/Whirlpool/Washing Machine/imgi_40_Ace-XL-Dazzle-Grey-9.5-KG-02.png.png",
+      "/products/Whirlpool/Washing Machine/imgi_43_Ace-XL-Dazzle-Grey-9.0-KG-01.png.png"
+    ],
+    "mrp": 19990,
+    "price": 14490,
+    "discountPercentage": 28,
+    "stock": 11,
+    "rating": 4.7,
+    "reviewCount": 49,
+    "energyRating": "5 Star",
+    "capacity": "10.0 kg",
+    "warranty": "2 Years Comprehensive & 5 Years Motor Warranty",
+    "features": [
+      "10.0 kg XL Wash Capacity for Heavy Blankets",
+      "3D Turbo Scrub Technology with Central Impeller",
+      "Work Station Multi-Utility Tray with Water Inlet",
+      "High RPM Turbo Dry System",
+      "5 Star Rated Energy & Water Efficiency"
+    ],
+    "specifications": [
+      {
+        "groupName": "Key Specs",
+        "items": [
+          {
+            "key": "Type",
+            "value": "Semi Automatic Twin Tub"
+          },
+          {
+            "key": "Capacity",
+            "value": "10.0 kg"
+          },
+          {
+            "key": "Colour",
+            "value": "Dazzle Grey"
+          },
+          {
+            "key": "Work Station",
+            "value": "Integrated Sorting & Scrub Tray"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Ace XL",
+      "10kg",
+      "Dazzle Grey",
+      "Whirlpool"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "updatedAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "_id": "prod-app-whl-wm-acexl12",
+    "name": "Whirlpool Ace XL 12.0 kg Heavy Duty Semi-Automatic Washing Machine (Graphite Grey)",
+    "slug": "whirlpool-ace-xl-12kg-heavy-duty-semi-automatic-washing-machine-graphite-grey",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WHL-WM-SA-ACEXL12-GG",
+    "description": "The giant of laundry care. Massive 12.0 kg capacity tackles entire weekly wash loads, heavy curtains, and bulky comforters in one go. Fitted with 5 high-pressure spray jets, heavy-duty suspension, and Graphite Grey premium styling.",
+    "images": [
+      "/products/Whirlpool/Washing Machine/imgi_41_Ace-XL-Grey-12.0-KG-01.png.png",
+      "/products/Whirlpool/Washing Machine/imgi_44_Copy-of-Ace-XL-Grey-11.5-KG-01.png.png"
+    ],
+    "mrp": 23990,
+    "price": 16990,
+    "discountPercentage": 29,
+    "stock": 7,
+    "rating": 4.9,
+    "reviewCount": 35,
+    "energyRating": "5 Star",
+    "capacity": "12.0 kg",
+    "warranty": "2 Years Comprehensive & 5 Years Motor Warranty",
+    "features": [
+      "Huge 12.0 kg Washing Capacity",
+      "5 High-Pressure Jet Spray Rinsing",
+      "Graphite Grey Double-Wall Tough Body",
+      "Castor Wheels & Ergonomic Handles",
+      "Spin Shower Rinse removes residual detergent"
+    ],
+    "specifications": [
+      {
+        "groupName": "Key Specs",
+        "items": [
+          {
+            "key": "Type",
+            "value": "Semi Automatic Twin Tub"
+          },
+          {
+            "key": "Capacity",
+            "value": "12.0 kg"
+          },
+          {
+            "key": "Colour",
+            "value": "Graphite Grey"
+          },
+          {
+            "key": "Motor Rating",
+            "value": "500W Heavy Duty"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Ace XL",
+      "12kg",
+      "Graphite Grey",
+      "Heavy Duty",
+      "Whirlpool"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "dealTag": "MEGA CAPACITY DEAL",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "updatedAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "_id": "prod-app-whl-wm-turbodry",
+    "name": "Whirlpool TurboDry 7.5 kg Semi-Automatic Washing Machine with Chrome Panel (Chrome Grey)",
+    "slug": "whirlpool-turbodry-7-5kg-semi-automatic-washing-machine-chrome-grey",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WHL-WM-SA-TD75-CG",
+    "description": "Sleek and contemporary styling with a mirror-finish chrome control panel. Features TurboDry technology that extracts maximum moisture in just 15 minutes of sun-simulated high-velocity spin.",
+    "images": [
+      "/products/Whirlpool/Washing Machine/imgi_34_30233-Turbodry-without-handle-chrome-panel-grey-0001.png"
+    ],
+    "mrp": 15490,
+    "price": 11190,
+    "discountPercentage": 28,
+    "stock": 14,
+    "rating": 4.6,
+    "reviewCount": 57,
+    "energyRating": "5 Star",
+    "capacity": "7.5 kg",
+    "warranty": "2 Years Comprehensive & 5 Years Motor Warranty",
+    "features": [
+      "TurboDry High RPM Moisture Extraction",
+      "Chrome Finish Luxury Control Dials",
+      "Built-in Scrub Station",
+      "Smart Soak Technology",
+      "Rust-Proof Body with Rat Proof Bottom"
+    ],
+    "specifications": [
+      {
+        "groupName": "Key Specs",
+        "items": [
+          {
+            "key": "Type",
+            "value": "Semi Automatic Twin Tub"
+          },
+          {
+            "key": "Capacity",
+            "value": "7.5 kg"
+          },
+          {
+            "key": "Colour",
+            "value": "Chrome Grey"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "TurboDry",
+      "Chrome Panel",
+      "7.5kg",
+      "Whirlpool"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "updatedAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "_id": "prod-app-whl-wm-wmelite70",
+    "name": "Whirlpool WhiteMagic Elite 7.0 kg 5-Star Fully Automatic Top Load Washing Machine",
+    "slug": "whirlpool-whitemagic-elite-7kg-5-star-top-load-washing-machine",
+    "brand": "Whirlpool",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WHL-WM-TL-WME70",
+    "description": "Fully automatic perfection powered by 6th Sense Smart Sensors. Senses load weight, optimizes water intake, and automatically adjusts wash agitation. Available in Grey and Rosewood Wine colorways with soft-closing glass lid.",
+    "images": [
+      "/products/Whirlpool/Washing Machine/imgi_61_31683_WHITEMAGIC-ELITE-7.0-GREY-001.png.png",
+      "/products/Whirlpool/Washing Machine/imgi_70_31685_WHITEMAGIC-ELITE-7.0-Rosewood-Wine-001.png.png"
+    ],
+    "mrp": 23490,
+    "price": 16990,
+    "discountPercentage": 28,
+    "stock": 18,
+    "rating": 4.8,
+    "reviewCount": 73,
+    "energyRating": "5 Star",
+    "capacity": "7.0 kg",
+    "warranty": "2 Years Comprehensive & 10 Years Motor Warranty",
+    "features": [
+      "6th Sense Smart Wash Sensors",
+      "Spiro Wash Action for 20% Better Cleaning",
+      "Hard Water Wash Technology",
+      "Zero Pressure Fill (ZPF) Technology",
+      "Soft Closing Transparent Glass Lid"
+    ],
+    "specifications": [
+      {
+        "groupName": "Key Specs",
+        "items": [
+          {
+            "key": "Type",
+            "value": "Fully Automatic Top Load"
+          },
+          {
+            "key": "Capacity",
+            "value": "7.0 kg"
+          },
+          {
+            "key": "Colours Available",
+            "value": "Grey / Rosewood Wine"
+          },
+          {
+            "key": "Energy Rating",
+            "value": "5 Star"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "_id": "v-wme70-grey",
+        "name": "Grey",
+        "sku": "WHL-WM-TL-WME70-GRY",
+        "price": 16990,
+        "mrp": 23490,
+        "stock": 10,
+        "inStock": true
+      },
+      {
+        "_id": "v-wme70-wine",
+        "name": "Rosewood Wine",
+        "sku": "WHL-WM-TL-WME70-RWW",
+        "price": 17290,
+        "mrp": 23990,
+        "stock": 8,
+        "inStock": true,
+        "image": "/products/Whirlpool/Washing Machine/imgi_70_31685_WHITEMAGIC-ELITE-7.0-Rosewood-Wine-001.png.png"
+      }
+    ],
+    "tags": [
+      "WhiteMagic Elite",
+      "Top Load",
+      "Grey",
+      "Rosewood Wine",
+      "Whirlpool"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "dealTag": "BESTSELLER WASHING MACHINE",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "updatedAt": "2026-11-28T12:00:00.000Z"
+  }
 ];
 
 export const SAMPLE_COUPONS: Coupon[] = [
@@ -1981,5 +6589,5 @@ export const SAMPLE_COUPONS: Coupon[] = [
     minOrderAmount: 5000,
     validUntil: '2027-12-31T23:59:59Z',
     isActive: true,
-  },
+  }
 ];
