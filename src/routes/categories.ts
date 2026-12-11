@@ -1,5 +1,6 @@
 import { Router, Request, Response } from 'express';
 import { getCategories, createOrUpdateCategory, deleteCategory } from '../services/data-store';
+import { requireAdmin } from '../middleware/auth';
 
 const router = Router();
 
@@ -14,7 +15,7 @@ router.get('/', async (_req: Request, res: Response) => {
 });
 
 // POST add new category
-router.post('/', async (req: Request, res: Response) => {
+router.post('/', requireAdmin, async (req: Request, res: Response) => {
   try {
     const { name } = req.body;
     if (!name) {
@@ -28,7 +29,7 @@ router.post('/', async (req: Request, res: Response) => {
 });
 
 // PUT update category
-router.put('/:id', async (req: Request, res: Response) => {
+router.put('/:id', requireAdmin, async (req: Request, res: Response) => {
   try {
     const saved = await createOrUpdateCategory({
       ...req.body,
@@ -41,7 +42,7 @@ router.put('/:id', async (req: Request, res: Response) => {
 });
 
 // DELETE remove category
-router.delete('/:id', async (req: Request, res: Response) => {
+router.delete('/:id', requireAdmin, async (req: Request, res: Response) => {
   try {
     await deleteCategory(req.params.id);
     res.json({ success: true, message: 'Category deleted successfully' });

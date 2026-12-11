@@ -1,5 +1,6 @@
 import { Router, Request, Response } from 'express';
 import { getStoreSettings, updateStoreSettings } from '../services/data-store';
+import { requireAdmin } from '../middleware/auth';
 
 const router = Router();
 
@@ -28,7 +29,7 @@ const handleUpdate = async (req: Request, res: Response) => {
   }
 };
 
-router.put('/', handleUpdate);
-router.patch('/', handleUpdate);
+router.put('/', requireAdmin, handleUpdate);
+router.patch('/', requireAdmin, handleUpdate);
 
 export default router;

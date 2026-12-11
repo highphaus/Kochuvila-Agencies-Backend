@@ -4044,17 +4044,22 @@ export const SAMPLE_PRODUCTS: Product[] = [
   },
   {
     "_id": "prod-app-sam-wm-08",
-    "name": "Samsung 7 Kg Ecobubble™ Top Load Washing Machine (5 Star Rating)",
+    "name": "Samsung 7 Kg Inverter Ecobubble 5 Star Fully Automatic Top Load Washing Machine (WA70BG4441BYTL, Lavender Gray)",
     "slug": "samsung-7kg-ecobubble-top-load-washing-machine-wa70bg4441by",
     "brand": "Samsung",
     "category": "appliances",
     "subcategory": "washing-machines",
-    "sku": "WA70BG4441BY",
-    "description": "Adorned in an appealing Lavender Grey with soft curves, the Samsung 7 Kg WA70BG4441BY delivers top-tier 5-star energy savings with Ecobubble™ technology. The gentle diamond drum prevents fabric snags while Dual Storm pulsators eliminate ground-in dirt.",
+    "sku": "WA70BG4441BYTL",
+    "description": "Finished in an elegant Lavender Gray with a soft-closing tempered glass lid, the Samsung 7.0 kg WA70BG4441BYTL Fully Automatic Top Load Washing Machine combines 5-Star BEE energy efficiency with Ecobubble™ technology and Digital Inverter reliability. BubbleStorm™ helps detergent penetrate fabrics 2.5x faster with up to 20% better fabric care, while Dual Storm™ creates a powerful vortex water current for thorough stain removal. Built with a Diamond Drum, Magic Filter, Eco Tub Clean, and Smart Check diagnostics for effortless daily laundry.",
     "images": [
-      "/products/Samsung/Washing Machine/imgi_97_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454828.png",
-      "/products/Samsung/Washing Machine/imgi_98_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454829.png",
-      "/products/Samsung/Washing Machine/imgi_99_in-wa4000b-433542-wa80bg4441bgtl-thumb-533454830.png"
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BYTL/51xL-bYSEzL._SX679_.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BYTL/517w359GU8L._SX679_.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BYTL/61nrVbfbYnL._SX522_.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BYTL/719BaphCbNL._SL1500_.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BYTL/61i8uYeV7DL._SL1500_.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BYTL/81Q-qHSpyJL._SL1500_.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BYTL/81TcRR++RIL._SL1500_.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BYTL/61CV9jewqDL._SL1424_.avif"
     ],
     "mrp": 23990,
     "price": 17990,
@@ -4063,15 +4068,15 @@ export const SAMPLE_PRODUCTS: Product[] = [
     "rating": 4.6,
     "reviewCount": 142,
     "energyRating": "5 Star BEE Rating",
-    "capacity": "7 Kg",
-    "warranty": "3 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "capacity": "7.0 kg",
+    "warranty": "2 Years Comprehensive + 20 Years on Digital Inverter Motor",
     "features": [
-      "5-Star Energy Star Rating ensures minimal power consumption",
-      "Ecobubble™ generates bubbles quickly to penetrate fabrics deeply",
-      "Digital Inverter Motor with 20 Years warranty",
-      "Dual Storm™ pulsator with powerful inner & outer water flows",
-      "Diamond Drum prevents snagging and extends clothing life",
-      "Child Lock security and Auto Restart on power recovery"
+      "5-Star BEE Energy Rating for ultra-low electricity & water consumption",
+      "Ecobubble™ with BubbleStorm™ dissolves detergent quickly for 2.5x faster penetration",
+      "Digital Inverter Motor backed by a 20-year warranty for quiet, durable performance",
+      "Dual Storm™ pulsator creates powerful inner and outer water currents for deep cleaning",
+      "Diamond Drum gentle wash embossment prevents fabric snags and wear",
+      "Magic Filter traps lint cleanly and Soft Closing Tempered Glass Door shuts smoothly"
     ],
     "specifications": [
       {
@@ -4079,7 +4084,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
         "items": [
           {
             "key": "Model Code",
-            "value": "WA70BG4441BY/TL"
+            "value": "WA70BG4441BYTL"
           },
           {
             "key": "Capacity",
@@ -4087,11 +4092,11 @@ export const SAMPLE_PRODUCTS: Product[] = [
           },
           {
             "key": "Type",
-            "value": "Top Load Fully Automatic"
+            "value": "Fully Automatic Top Load"
           },
           {
             "key": "Color / Finish",
-            "value": "Lavender Grey"
+            "value": "Lavender Gray"
           },
           {
             "key": "Spin Speed",
@@ -4108,12 +4113,341 @@ export const SAMPLE_PRODUCTS: Product[] = [
       "washing-machine",
       "top-load",
       "ecobubble",
+      "lavender-gray",
       "5-star"
     ],
     "isFeatured": true,
     "isDeal": false,
     "isPublished": true,
     "createdAt": "2026-10-08T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-16",
+    "name": "Samsung 7.0 kg Top Load Washing Machine with Ecobubble™, 5★ (WA70BG4441YY, Lavender Gray)",
+    "slug": "samsung-7kg-ecobubble-top-load-washing-machine-wa70bg4441yy",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WA70BG4441YY",
+    "description": "Designed in a sleek Lavender Gray finish with a recessed rear LED control panel, the Samsung 7.0 kg WA70BG4441YY 5-Star Ecobubble™ Top Load Washing Machine delivers gentle yet deep stain removal while saving up to 73% energy and 19% water. Driven by Digital Inverter Technology, its Dual Storm™ pulsator and Magic Dispenser keep clothes fresh without detergent residue, while Eco Tub Clean and Soft Closing Door elevate everyday convenience.",
+    "images": [
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441YY/(Lavender Gray)/in-wa4000b-433542-wa70bg4441yytl-533454776.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441YY/(Lavender Gray)/in-energylabel-product-wa70bg4441yytl-552911946.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441YY/(Lavender Gray)/in-wa4000b-433542-wa70bg4441yytl-533454775.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441YY/(Lavender Gray)/in-wa4000b-433542-wa70bg4441yytl-533454783.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441YY/(Lavender Gray)/in-wa4000b-433542-wa70bg4441yytl-533454777.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441YY/(Lavender Gray)/in-wa4000b-433542-wa70bg4441yytl-533454780.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441YY/(Lavender Gray)/in-wa4000b-433542-wa70bg4441yytl-533454779.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441YY/(Lavender Gray)/in-wa4000b-433542-wa70bg4441yytl-533454778.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441YY/(Lavender Gray)/in-wa4000b-433542-wa70bg4441yytl-533454781.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441YY/(Lavender Gray)/in-wa4000b-433542-wa70bg4441yytl-533454782.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441YY/(Lavender Gray)/in-wa4000b-433542-wa70bg4441yytl-553324475.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441YY/(Lavender Gray)/in-energylabel-wa70bg4441yytl-552911938.avif"
+    ],
+    "mrp": 24490,
+    "price": 18490,
+    "discountPercentage": 24,
+    "stock": 24,
+    "rating": 4.7,
+    "reviewCount": 89,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "7.0 kg",
+    "warranty": "2 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "Ecobubble™ & Digital Inverter save up to 73% energy with powerful fabric-safe washing",
+      "5-Star BEE certified energy consumption with 700 RPM crisp spin extraction",
+      "Magic Dispenser rotating propeller dissolves liquid and powder detergent evenly",
+      "Eco Tub Clean sanitizes the drum without harsh chemicals and alerts every 40 washes",
+      "Soft Closing Door with safety damper and wide tempered glass viewing window",
+      "Intensive Wash, Quick Wash, Delicates, Jeans & Bedding dedicated wash programs"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WA70BG4441YY/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "7.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Fully Automatic Top Load"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Lavender Gray"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "700 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "540 x 988 x 568 mm",
+    "weight": "30 kg",
+    "deliveryInfo": "Free doorstep delivery & authorized Samsung demo setup across Trivandrum and Kerala.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "top-load",
+      "ecobubble",
+      "lavender-gray",
+      "5-star"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-12-11T10:00:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-17",
+    "name": "Samsung 7.0 kg Ecobubble™ Digital Inverter 5 Star Top Load Washing Machine (WA70BG4441BG, Light Gray)",
+    "slug": "samsung-7kg-ecobubble-top-load-washing-machine-wa70bg4441bg",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WA70BG4441BG",
+    "description": "Styled in a crisp Light Gray body contrasted with a bold Midnight Black tempered-glass lid and rear control panel, the Samsung 7.0 kg WA70BG4441BG Top Load Washing Machine brings 5-Star BEE efficiency to medium-sized households. Equipped with Ecobubble™, Digital Inverter Motor (20-year warranty), Magic Filter lint trap, and Diamond Drum care, it removes stubborn everyday stains quietly and economically.",
+    "images": [
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BG(Light Gray)/in-wa4000b-433542-wa70bg4441bgtl-533454738.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BG(Light Gray)/in-energylabel-product-wa70bg4441bgtl-552911777.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BG(Light Gray)/in-wa4000b-433542-wa70bg4441bgtl-533454737.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BG(Light Gray)/in-wa4000b-433542-wa70bg4441bgtl-533454739.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BG(Light Gray)/in-wa4000b-433542-wa70bg4441bgtl-533454742.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BG(Light Gray)/in-wa4000b-433542-wa70bg4441bgtl-533454741.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BG(Light Gray)/in-wa4000b-433542-wa70bg4441bgtl-533454740.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BG(Light Gray)/in-wa4000b-433542-wa70bg4441bgtl-533454743.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BG(Light Gray)/in-wa4000b-433542-wa70bg4441bgtl-533454744.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA70BG4441BG(Light Gray)/in-wa4000b-433542-wa70bg4441bgtl-553324479.avif"
+    ],
+    "mrp": 23990,
+    "price": 17990,
+    "discountPercentage": 25,
+    "stock": 22,
+    "rating": 4.6,
+    "reviewCount": 76,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "7.0 kg",
+    "warranty": "2 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "5-Star BEE certified energy efficiency engineered for daily family laundry",
+      "Ecobubble™ + Dual Storm™ pulsator loosen grease & ground-in dirt effortlessly",
+      "Digital Inverter Motor delivers whisper-quiet operation with 20-year motor warranty",
+      "Rear Slanted Control Panel protected from water splashes during loading",
+      "Magic Filter collects fluff and lint efficiently across high and low water levels",
+      "Soft Closing Door with toughened glass and Auto Restart memory"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WA70BG4441BG/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "7.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Fully Automatic Top Load"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Light Gray with Black Lid"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "700 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "540 x 988 x 568 mm",
+    "weight": "30 kg",
+    "deliveryInfo": "Prompt 24-48 hr delivery across Kerala with manufacturer installation support.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "top-load",
+      "ecobubble",
+      "light-gray",
+      "5-star"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-12-11T10:15:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-18",
+    "name": "Samsung 8.0 kg Ecobubble™ Digital Inverter 5 Star Top Load Washing Machine (WA40F08H2C, Deep Charcoal)",
+    "slug": "samsung-8kg-ecobubble-top-load-washing-machine-wa40f08h2c",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WA40F08H2C",
+    "description": "Built for larger families in a sophisticated Deep Charcoal brushed finish, the Samsung 8.0 kg WA40F08H2C Fully Automatic Top Load Washing Machine delivers superior 5-Star energy efficiency with Ecobubble™ & Digital Inverter Technology. Its spacious 8.0 kg Diamond Drum, Dual Storm™ multidirectional wash currents, Magic Dispenser, and Soft-Closing Tempered Glass Door make heavy bedding and daily loads effortless.",
+    "images": [
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2C(Deep charcoal 8.0kg)/in-wa80f21-589029-wa40f08h2ctl-552384692.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2C(Deep charcoal 8.0kg)/in-wa80f21-589029-wa40f08h2ctl-552384691.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2C(Deep charcoal 8.0kg)/in-wa80f21-589029-wa40f08h2ctl-552384693.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2C(Deep charcoal 8.0kg)/in-wa80f21-589029-wa40f08h2ctl-552384696.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2C(Deep charcoal 8.0kg)/in-wa80f21-589029-wa40f08h2ctl-552384695.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2C(Deep charcoal 8.0kg)/in-wa80f21-589029-wa40f08h2ctl-552384694.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2C(Deep charcoal 8.0kg)/in-wa80f21-589029-wa40f08h2ctl-552384697.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2C(Deep charcoal 8.0kg)/in-wa80f21-589029-wa40f08h2ctl-552384698.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2C(Deep charcoal 8.0kg)/in-energylabel-wa40f08h2ctl-552849855.avif"
+    ],
+    "mrp": 28490,
+    "price": 21490,
+    "discountPercentage": 25,
+    "stock": 18,
+    "rating": 4.8,
+    "reviewCount": 64,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "8.0 kg",
+    "warranty": "2 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "Generous 8.0 kg family capacity in premium Deep Charcoal rust-proof cabinet",
+      "5-Star BEE certified energy savings with Digital Inverter Technology (20-year warranty)",
+      "Ecobubble™ & BubbleStorm™ infuse detergent bubbles deeply for gentle fabric protection",
+      "Magic Filter & Eco Tub Clean keep drum and dark clothes completely lint-free",
+      "Soft Closing Tempered Glass Door with ergonomic rear control LED console",
+      "Smart Check automatic error diagnosis + Child Lock & Auto Restart support"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WA40F08H2C/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "8.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Fully Automatic Top Load"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Deep Charcoal"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "700 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "540 x 988 x 568 mm",
+    "weight": "31 kg",
+    "deliveryInfo": "Free doorstep delivery & authorized Samsung technician demo across Kerala.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "top-load",
+      "ecobubble",
+      "deep-charcoal",
+      "8kg",
+      "5-star"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "createdAt": "2026-12-11T10:30:00Z"
+  },
+  {
+    "_id": "prod-app-sam-wm-19",
+    "name": "Samsung 8.0 kg Ecobubble™ Digital Inverter 5 Star Top Load Washing Machine (WA40F08H2B, Black)",
+    "slug": "samsung-8kg-ecobubble-top-load-washing-machine-wa40f08h2b",
+    "brand": "Samsung",
+    "category": "appliances",
+    "subcategory": "washing-machines",
+    "sku": "WA40F08H2B",
+    "description": "Crafted in an executive Matte Black aesthetic for modern utility spaces, the Samsung 8.0 kg WA40F08H2B 5-Star Top Load Washing Machine pairs Digital Inverter performance with Ecobubble™ and Dual Storm™ cleaning. Engineered to handle heavy curtains, denims, and full family laundry effortlessly, it features a whisper-quiet motor backed by a 20-year warranty, Magic Dispenser, Diamond Drum, and Soft-Closing Tempered Glass Lid.",
+    "images": [
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2B (Black)/in-wa80f21-589029-wa40f08h2btl-552384677.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2B (Black)/in-energylabel-product-wa40f08h2btl-552849843.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2B (Black)/in-wa80f21-589029-wa40f08h2btl-552384678.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2B (Black)/in-wa80f21-589029-wa40f08h2btl-552384676.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2B (Black)/in-wa80f21-589029-wa40f08h2btl-552384675.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2B (Black)/in-wa80f21-589029-wa40f08h2btl-552384674.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2B (Black)/in-wa80f21-589029-wa40f08h2btl-552384673.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2B (Black)/in-wa80f21-589029-wa40f08h2btl-552384672.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2B (Black)/in-wa80f21-589029-wa40f08h2btl-552384671.avif",
+      "/products/Samsung/Washing Machine/Full Automatic or Top Load/WA40F08H2B (Black)/in-energylabel-wa40f08h2btl-552849791.avif"
+    ],
+    "mrp": 28990,
+    "price": 21990,
+    "discountPercentage": 24,
+    "stock": 20,
+    "rating": 4.8,
+    "reviewCount": 58,
+    "energyRating": "5 Star BEE Rating",
+    "capacity": "8.0 kg",
+    "warranty": "2 Years Comprehensive + 20 Years on Digital Inverter Motor",
+    "features": [
+      "Sleek Black finish with Soft-Closing Tempered Glass top door & rear LED controls",
+      "5-Star BEE certified energy efficiency with Digital Inverter Motor (20-year warranty)",
+      "Ecobubble™ with BubbleStorm™ dissolves detergent into micro-bubbles for fast penetration",
+      "Dual Storm™ pulsator generates multidimensional agitation for powerful stain removal",
+      "Magic Filter captures lint cleanly; Diamond Drum protects delicate weaves",
+      "Eco Tub Clean, Intensive Wash, Monsoon / Super Clean & Smart Check diagnostics"
+    ],
+    "specifications": [
+      {
+        "groupName": "General Information",
+        "items": [
+          {
+            "key": "Model Code",
+            "value": "WA40F08H2B/TL"
+          },
+          {
+            "key": "Capacity",
+            "value": "8.0 kg"
+          },
+          {
+            "key": "Type",
+            "value": "Fully Automatic Top Load"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Black"
+          },
+          {
+            "key": "Spin Speed",
+            "value": "700 RPM"
+          }
+        ]
+      }
+    ],
+    "dimensions": "540 x 988 x 568 mm",
+    "weight": "31 kg",
+    "deliveryInfo": "Free doorstep delivery & authorized Samsung installation support across Kerala.",
+    "tags": [
+      "samsung",
+      "washing-machine",
+      "top-load",
+      "ecobubble",
+      "black",
+      "8kg",
+      "5-star"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "dealTag": "NEW ARRIVAL",
+    "isPublished": true,
+    "createdAt": "2026-12-11T10:45:00Z"
   },
   {
     "_id": "prod-app-sam-wm-09",

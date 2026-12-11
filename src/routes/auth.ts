@@ -11,15 +11,23 @@ import {
 } from '../services/data-store';
 import jwt from 'jsonwebtoken';
 import { sendOtpEmail, sendWelcomeEmail } from '../services/email';
+import {
+  AuthenticatedRequest,
+  createRateLimiter,
+  getJwtSecret,
+  requireAuth,
+} from '../middleware/auth';
 
 const router = Router();
-const JWT_SECRET = process.env.JWT_SECRET || 'kochuvila_super_secure_jwt_secret_key_retail_2026_dev';
+const authLimiter = createRateLimiter({ windowMs: 15 * 60 * 1000, max: 25 });
+const otpSendLimiter = createRateLimiter({ windowMs: 15 * 60 * 1000, max: 6 });
 
-// In-memory OTP storage with expiration
+// In-memory OTP storage with expiration and attempt tracking
 interface OtpEntry {
   otp: string;
   expiresAt: number;
   purpose: 'login' | 'signup' | 'recovery';
+  attempts: number;
 }
 const otpStore = new Map<string, OtpEntry>();
 
@@ -31,7 +39,7 @@ function generateOtp(): string {
 /**
  * 1. TRADITIONAL EMAIL + PASSWORD LOGIN
  */
-router.post('/login', async (req: Request, res: Response) => {
+router.post('/login', authLimiter, async (req: Request, res: Response) => {
   try {
     const { email, password } = req.body;
     if (!email || !password) {
@@ -51,7 +59,7 @@ router.post('/login', async (req: Request, res: Response) => {
         role: user.role,
         name: user.name,
       },
-      JWT_SECRET,
+      getJwtSecret(),
       { expiresIn: '7d' }
     );
 
@@ -69,11 +77,11 @@ router.post('/login', async (req: Request, res: Response) => {
 /**
  * 2. FULL SIGN UP (EMAIL + PASSWORD)
  */
-router.post('/signup', async (req: Request, res: Response) => {
+router.post('/signup', authLimiter, async (req: Request, res: Response) => {
   try {
     const { name, email, password, phone } = req.body;
-    if (!email || !password) {
-      return res.status(400).json({ error: 'Email and password are required' });
+    if (!email || !password || String(password).length < 6) {
+      return res.status(400).json({ error: 'Valid email and password (minimum 6 characters) are required' });
     }
 
     const cleanEmail = email.toLowerCase().trim();
@@ -87,6 +95,7 @@ router.post('/signup', async (req: Request, res: Response) => {
       email: cleanEmail,
       password,
       phone: phone || '+91 97451 11141',
+      role: 'customer',
     });
 
     const token = jwt.sign(
@@ -96,7 +105,7 @@ router.post('/signup', async (req: Request, res: Response) => {
         role: user.role,
         name: user.name,
       },
-      JWT_SECRET,
+      getJwtSecret(),
       { expiresIn: '7d' }
     );
 
@@ -119,7 +128,7 @@ router.post('/signup', async (req: Request, res: Response) => {
 /**
  * 3. SEND OTP (FOR LOGIN, SIGNUP, OR RECOVERY)
  */
-router.post('/send-otp', async (req: Request, res: Response) => {
+router.post('/send-otp', otpSendLimiter, async (req: Request, res: Response) => {
   try {
     const { email, purpose = 'login' } = req.body;
     if (!email) {
@@ -135,9 +144,12 @@ router.post('/send-otp', async (req: Request, res: Response) => {
       otp,
       expiresAt: Date.now() + 10 * 60 * 1000, // 10 minutes
       purpose: validPurpose,
+      attempts: 0,
     });
 
-    console.log(`[AUTH OTP] Generated OTP [${otp}] for ${cleanEmail} (purpose: ${validPurpose})`);
+    if (process.env.NODE_ENV !== 'production') {
+      console.log(`[AUTH OTP] Generated dev OTP for ${cleanEmail} (purpose: ${validPurpose})`);
+    }
 
     let emailSent = false;
     let emailError: string | null = null;
@@ -167,7 +179,7 @@ router.post('/send-otp', async (req: Request, res: Response) => {
 /**
  * 4. VERIFY OTP & SIGN IN / SIGN UP
  */
-router.post('/verify-otp', async (req: Request, res: Response) => {
+router.post('/verify-otp', authLimiter, async (req: Request, res: Response) => {
   try {
     const { email, otp, name } = req.body;
     if (!email || !otp) {
@@ -177,17 +189,24 @@ router.post('/verify-otp', async (req: Request, res: Response) => {
     const cleanEmail = email.toLowerCase().trim();
     const entry = otpStore.get(cleanEmail);
 
-    // Accept real generated OTP, or demo OTP 123456
-    const isValid = (entry && entry.otp === otp && entry.expiresAt > Date.now()) || otp === '123456';
+    if (!entry || entry.expiresAt <= Date.now()) {
+      otpStore.delete(cleanEmail);
+      return res.status(400).json({ error: 'Invalid or expired OTP. Please request a new code.' });
+    }
 
-    if (!isValid) {
+    if (entry.otp !== String(otp).trim()) {
+      entry.attempts += 1;
+      if (entry.attempts >= 5) {
+        otpStore.delete(cleanEmail);
+        return res.status(429).json({ error: 'Too many invalid OTP attempts. Please request a new code.' });
+      }
       return res.status(400).json({ error: 'Invalid or expired OTP. Please try again.' });
     }
 
     // Clear OTP after successful use
     otpStore.delete(cleanEmail);
 
-    // Find or create user
+    // Find or create user (always default new OTP signups to 'customer')
     let user = await findUserByEmail(cleanEmail);
     const resolvedName = (name && name.trim()) || (user && user.name) || cleanEmail.split('@')[0];
 
@@ -195,15 +214,12 @@ router.post('/verify-otp', async (req: Request, res: Response) => {
       user = await createUser({
         name: resolvedName,
         email: cleanEmail,
-        role: cleanEmail.includes('admin') ? 'admin' : 'customer',
+        role: 'customer',
       });
 
       sendWelcomeEmail(cleanEmail, user.name).catch(() => {});
     } else if (name && name.trim() && user.name !== name.trim()) {
-      user = await createUser({
-        name: name.trim(),
-        email: cleanEmail,
-      });
+      user = (await updateUserProfile(cleanEmail, { name: name.trim() })) || user;
     }
 
     const token = jwt.sign(
@@ -213,7 +229,7 @@ router.post('/verify-otp', async (req: Request, res: Response) => {
         role: user.role,
         name: user.name,
       },
-      JWT_SECRET,
+      getJwtSecret(),
       { expiresIn: '7d' }
     );
 
@@ -231,7 +247,7 @@ router.post('/verify-otp', async (req: Request, res: Response) => {
 /**
  * 5. FORGOT PASSWORD (SEND RECOVERY OTP)
  */
-router.post('/forgot-password', async (req: Request, res: Response) => {
+router.post('/forgot-password', otpSendLimiter, async (req: Request, res: Response) => {
   try {
     const { email } = req.body;
     if (!email) {
@@ -244,9 +260,12 @@ router.post('/forgot-password', async (req: Request, res: Response) => {
       otp,
       expiresAt: Date.now() + 10 * 60 * 1000,
       purpose: 'recovery',
+      attempts: 0,
     });
 
-    console.log(`[AUTH RECOVERY] Generated recovery OTP [${otp}] for ${cleanEmail}`);
+    if (process.env.NODE_ENV !== 'production') {
+      console.log(`[AUTH RECOVERY] Generated recovery OTP for ${cleanEmail}`);
+    }
 
     let emailSent = false;
     let emailError: string | null = null;
@@ -273,19 +292,27 @@ router.post('/forgot-password', async (req: Request, res: Response) => {
 /**
  * 6. RESET PASSWORD WITH RECOVERY OTP
  */
-router.post('/reset-password', async (req: Request, res: Response) => {
+router.post('/reset-password', authLimiter, async (req: Request, res: Response) => {
   try {
     const { email, otp, newPassword } = req.body;
-    if (!email || !otp || !newPassword) {
-      return res.status(400).json({ error: 'Email, recovery OTP, and new password are required' });
+    if (!email || !otp || !newPassword || String(newPassword).length < 6) {
+      return res.status(400).json({ error: 'Email, recovery OTP, and a new password (min 6 chars) are required' });
     }
 
     const cleanEmail = email.toLowerCase().trim();
     const entry = otpStore.get(cleanEmail);
 
-    const isValid = (entry && entry.otp === otp && entry.expiresAt > Date.now()) || otp === '123456';
+    if (!entry || entry.expiresAt <= Date.now()) {
+      otpStore.delete(cleanEmail);
+      return res.status(400).json({ error: 'Invalid or expired recovery OTP' });
+    }
 
-    if (!isValid) {
+    if (entry.otp !== String(otp).trim()) {
+      entry.attempts += 1;
+      if (entry.attempts >= 5) {
+        otpStore.delete(cleanEmail);
+        return res.status(429).json({ error: 'Too many invalid recovery attempts. Please request a new code.' });
+      }
       return res.status(400).json({ error: 'Invalid or expired recovery OTP' });
     }
 
@@ -304,16 +331,13 @@ router.post('/reset-password', async (req: Request, res: Response) => {
 /**
  * 7. GET CURRENT LOGGED IN USER (/me)
  */
-router.get('/me', async (req: Request, res: Response) => {
+router.get('/me', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
-    const authHeader = req.headers.authorization;
-    if (!authHeader || !authHeader.startsWith('Bearer ')) {
-      return res.status(401).json({ error: 'No authorization token provided' });
+    const email = req.user?.email;
+    if (!email) {
+      return res.status(401).json({ error: 'Invalid authentication token' });
     }
-
-    const token = authHeader.split(' ')[1];
-    const decoded = jwt.verify(token, JWT_SECRET) as { userId: string; email: string };
-    const user = await findUserByEmail(decoded.email);
+    const user = await findUserByEmail(email);
 
     if (!user) {
       return res.status(404).json({ error: 'User not found' });
@@ -326,31 +350,18 @@ router.get('/me', async (req: Request, res: Response) => {
 });
 
 /**
- * Helper to get user email or ID from request
+ * Helper to extract verified user identifier from JWT only (prevents IDOR via req.body)
  */
-function getAuthIdentifier(req: Request): string | null {
-  const authHeader = req.headers.authorization;
-  if (authHeader && authHeader.startsWith('Bearer ')) {
-    try {
-      const token = authHeader.split(' ')[1];
-      const decoded = jwt.verify(token, JWT_SECRET) as { userId?: string; email?: string };
-      if (decoded.email) return decoded.email;
-      if (decoded.userId) return decoded.userId;
-    } catch {
-      // ignore
-    }
-  }
-  if (req.body && req.body.userEmail) return req.body.userEmail;
-  if (req.body && req.body.email) return req.body.email;
-  return null;
+function getVerifiedIdentifier(req: AuthenticatedRequest): string | null {
+  return req.user?.email || req.user?.userId || null;
 }
 
 /**
  * 8. UPDATE USER PROFILE (NAME & PHONE)
  */
-router.put('/profile', async (req: Request, res: Response) => {
+router.put('/profile', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
-    const identifier = getAuthIdentifier(req);
+    const identifier = getVerifiedIdentifier(req);
     if (!identifier) {
       return res.status(401).json({ error: 'Authentication required to update profile' });
     }
@@ -374,9 +385,9 @@ router.put('/profile', async (req: Request, res: Response) => {
 /**
  * 9. ADD DELIVERY ADDRESS
  */
-router.post('/address', async (req: Request, res: Response) => {
+router.post('/address', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
-    const identifier = getAuthIdentifier(req);
+    const identifier = getVerifiedIdentifier(req);
     if (!identifier) {
       return res.status(401).json({ error: 'Authentication required to save address' });
     }
@@ -416,9 +427,9 @@ router.post('/address', async (req: Request, res: Response) => {
 /**
  * 10. UPDATE DELIVERY ADDRESS
  */
-router.put('/address/:addressId', async (req: Request, res: Response) => {
+router.put('/address/:addressId', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
-    const identifier = getAuthIdentifier(req);
+    const identifier = getVerifiedIdentifier(req);
     if (!identifier) {
       return res.status(401).json({ error: 'Authentication required' });
     }
@@ -443,9 +454,9 @@ router.put('/address/:addressId', async (req: Request, res: Response) => {
 /**
  * 11. DELETE DELIVERY ADDRESS
  */
-router.delete('/address/:addressId', async (req: Request, res: Response) => {
+router.delete('/address/:addressId', requireAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
-    const identifier = getAuthIdentifier(req);
+    const identifier = getVerifiedIdentifier(req);
     if (!identifier) {
       return res.status(401).json({ error: 'Authentication required' });
     }

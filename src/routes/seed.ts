@@ -1,7 +1,9 @@
 import { Router, Request, Response } from 'express';
 import { seedDatabase } from '../services/data-store';
+import { requireAdmin } from '../middleware/auth';
 
 const router = Router();
+router.use(requireAdmin);
 
 router.post('/', async (_req: Request, res: Response) => {
   try {

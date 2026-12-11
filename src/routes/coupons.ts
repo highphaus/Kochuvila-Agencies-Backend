@@ -5,11 +5,13 @@ import {
   createOrUpdateCoupon,
   deleteCoupon,
 } from '../services/data-store';
+import { createRateLimiter, requireAdmin } from '../middleware/auth';
 
 const router = Router();
+const couponValidateLimiter = createRateLimiter({ windowMs: 15 * 60 * 1000, max: 30 });
 
-// GET all coupons
-router.get('/', async (_req: Request, res: Response) => {
+// GET all coupons (admin only)
+router.get('/', requireAdmin, async (_req: Request, res: Response) => {
   try {
     const coupons = await getCoupons();
     res.json(coupons);
@@ -18,8 +20,8 @@ router.get('/', async (_req: Request, res: Response) => {
   }
 });
 
-// POST validate coupon
-router.post('/validate', async (req: Request, res: Response) => {
+// POST validate coupon (public checkout)
+router.post('/validate', couponValidateLimiter, async (req: Request, res: Response) => {
   try {
     const { code, cartTotal } = req.body;
     if (!code || typeof cartTotal !== 'number') {
@@ -32,8 +34,8 @@ router.post('/validate', async (req: Request, res: Response) => {
   }
 });
 
-// POST create or update coupon
-router.post('/', async (req: Request, res: Response) => {
+// POST create or update coupon (admin only)
+router.post('/', requireAdmin, async (req: Request, res: Response) => {
   try {
     const { code } = req.body;
     if (!code) {
@@ -46,8 +48,8 @@ router.post('/', async (req: Request, res: Response) => {
   }
 });
 
-// PATCH toggle or update coupon status
-router.patch('/:id', async (req: Request, res: Response) => {
+// PATCH toggle or update coupon status (admin only)
+router.patch('/:id', requireAdmin, async (req: Request, res: Response) => {
   try {
     const { id } = req.params;
     const saved = await createOrUpdateCoupon({ ...req.body, _id: id });
@@ -57,8 +59,8 @@ router.patch('/:id', async (req: Request, res: Response) => {
   }
 });
 
-// DELETE coupon
-router.delete('/:id', async (req: Request, res: Response) => {
+// DELETE coupon (admin only)
+router.delete('/:id', requireAdmin, async (req: Request, res: Response) => {
   try {
     const { id } = req.params;
     await deleteCoupon(id);

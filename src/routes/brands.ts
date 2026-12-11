@@ -1,5 +1,6 @@
 import { Router, Request, Response } from 'express';
 import { getBrands, createOrUpdateBrand, deleteBrand } from '../services/data-store';
+import { requireAdmin } from '../middleware/auth';
 
 const router = Router();
 
@@ -14,7 +15,7 @@ router.get('/', async (_req: Request, res: Response) => {
 });
 
 // POST add new brand
-router.post('/', async (req: Request, res: Response) => {
+router.post('/', requireAdmin, async (req: Request, res: Response) => {
   try {
     const { name } = req.body;
     if (!name) {
@@ -28,7 +29,7 @@ router.post('/', async (req: Request, res: Response) => {
 });
 
 // PUT update brand
-router.put('/:id', async (req: Request, res: Response) => {
+router.put('/:id', requireAdmin, async (req: Request, res: Response) => {
   try {
     const saved = await createOrUpdateBrand({
       ...req.body,
@@ -41,7 +42,7 @@ router.put('/:id', async (req: Request, res: Response) => {
 });
 
 // DELETE remove brand
-router.delete('/:id', async (req: Request, res: Response) => {
+router.delete('/:id', requireAdmin, async (req: Request, res: Response) => {
   try {
     await deleteBrand(req.params.id);
     res.json({ success: true, message: 'Brand deleted successfully' });

@@ -7,8 +7,10 @@ import {
   getCoupons,
 } from '../services/data-store';
 import { Role } from '../types';
+import { requireAdmin } from '../middleware/auth';
 
 const router = Router();
+router.use(requireAdmin);
 
 // GET all registered users with their roles
 router.get('/users', async (_req: Request, res: Response) => {

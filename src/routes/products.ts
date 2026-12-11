@@ -5,6 +5,7 @@ import {
   createOrUpdateProduct,
   deleteProduct,
 } from '../services/data-store';
+import { requireAdmin } from '../middleware/auth';
 
 const router = Router();
 
@@ -60,7 +61,7 @@ router.get('/:slug', async (req: Request, res: Response) => {
   }
 });
 
-router.post('/', async (req: Request, res: Response) => {
+router.post('/', requireAdmin, async (req: Request, res: Response) => {
   try {
     const body = { ...req.body };
     const name = body.name || body.title;
@@ -85,7 +86,7 @@ router.post('/', async (req: Request, res: Response) => {
   }
 });
 
-router.put('/:slug', async (req: Request, res: Response) => {
+router.put('/:slug', requireAdmin, async (req: Request, res: Response) => {
   try {
     const existing = await getProductBySlug(req.params.slug);
     const body = { ...req.body };
@@ -107,7 +108,7 @@ router.put('/:slug', async (req: Request, res: Response) => {
   }
 });
 
-router.delete('/:slug', async (req: Request, res: Response) => {
+router.delete('/:slug', requireAdmin, async (req: Request, res: Response) => {
   try {
     const product = await getProductBySlug(req.params.slug);
     const idToDelete = product ? product._id : req.params.slug;
@@ -118,7 +119,7 @@ router.delete('/:slug', async (req: Request, res: Response) => {
   }
 });
 
-router.patch('/:slug/stock', async (req: Request, res: Response) => {
+router.patch('/:slug/stock', requireAdmin, async (req: Request, res: Response) => {
   try {
     const { inStock, stock } = req.body;
     const product = await getProductBySlug(req.params.slug);

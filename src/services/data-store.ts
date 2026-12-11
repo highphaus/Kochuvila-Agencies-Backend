@@ -10,6 +10,7 @@ import { CouponModel } from '../models/Coupon';
 import { ReviewModel } from '../models/Review';
 import { SettingsModel } from '../models/Settings';
 import bcrypt from 'bcryptjs';
+import crypto from 'crypto';
 
 // In-memory fallback cache to allow 100% functionality with or without MongoDB running
 interface MemoryStore {
@@ -602,24 +603,32 @@ export async function createOrder(orderData: Partial<Order>): Promise<Order> {
   });
 
   const subtotal = calculatedSubtotal;
-  const discount = orderData.discount || 0;
 
-  // Accurately determine delivery charge from store settings or client override
-  let deliveryCharge = 0;
-  if (orderData.deliveryCharge !== undefined) {
-    deliveryCharge = Math.max(0, Number(orderData.deliveryCharge));
-  } else {
-    const currentSettings = mem.settings;
-    if (currentSettings.freeDeliveryThreshold > 0 && subtotal >= currentSettings.freeDeliveryThreshold) {
-      deliveryCharge = 0;
+  // Validate coupon server-side instead of trusting client discount amount
+  let discount = 0;
+  let validatedCouponCode = orderData.couponCode;
+  if (validatedCouponCode) {
+    const couponCheck = await validateCoupon(validatedCouponCode, subtotal);
+    if (couponCheck.valid) {
+      discount = Math.max(0, Math.min(subtotal, couponCheck.discount));
+      validatedCouponCode = String(validatedCouponCode).trim().toUpperCase();
     } else {
-      deliveryCharge = currentSettings.deliveryCharge || 0;
+      validatedCouponCode = undefined;
     }
   }
 
-  const handlingCharge = (orderData as any).handlingCharge !== undefined 
-    ? Math.max(0, Number((orderData as any).handlingCharge)) 
-    : (mem.settings.handlingCharge || 0);
+  // Compute delivery & handling server-side from authoritative StoreSettings
+  const currentSettings = await getStoreSettings();
+  let deliveryCharge = 0;
+  if (subtotal > 0) {
+    if (currentSettings.freeDeliveryThreshold > 0 && subtotal >= currentSettings.freeDeliveryThreshold) {
+      deliveryCharge = 0;
+    } else {
+      deliveryCharge = Math.max(0, Number(currentSettings.deliveryCharge || 0));
+    }
+  }
+
+  const handlingCharge = subtotal > 0 ? Math.max(0, Number(currentSettings.handlingCharge || 0)) : 0;
 
   const totalAmount = Math.max(0, subtotal - discount + deliveryCharge + handlingCharge);
 
@@ -630,7 +639,7 @@ export async function createOrder(orderData: Partial<Order>): Promise<Order> {
     items: processedItems,
     subtotal,
     discount,
-    couponCode: orderData.couponCode,
+    couponCode: validatedCouponCode,
     deliveryCharge,
     totalAmount,
     paymentMethod: orderData.paymentMethod || 'cod',
@@ -1156,8 +1165,9 @@ export async function createUser(data: {
   const cleanEmail = data.email.toLowerCase().trim();
   const passwordHash = data.password
     ? await bcrypt.hash(data.password, 10)
-    : await bcrypt.hash('Kochuvila@Otp2026', 10);
-  const role = data.role || (cleanEmail.includes('admin') ? 'admin' : 'customer');
+    : await bcrypt.hash(crypto.randomBytes(24).toString('hex'), 10);
+  // Never auto-promote based on email substring
+  const role = data.role === 'admin' ? 'admin' : 'customer';
   const phone = data.phone || '+91 97451 11141';
 
   try {
@@ -1250,20 +1260,10 @@ export async function updateUserPassword(email: string, newPassword: string): Pr
 
 export async function authenticateUser(email: string, password: string): Promise<User | null> {
   const cleanEmail = email.toLowerCase().trim();
-  const adminEmail = (process.env.ADMIN_DEFAULT_EMAIL || 'admin@kochuvila.com').toLowerCase().trim();
-  const adminPassword = process.env.ADMIN_DEFAULT_PASSWORD || 'KochuvilaAdmin@2026';
+  const envAdminEmail = process.env.ADMIN_DEFAULT_EMAIL?.toLowerCase().trim();
+  const envAdminPassword = process.env.ADMIN_DEFAULT_PASSWORD;
 
-  if (cleanEmail === adminEmail && password === adminPassword) {
-    const adminUser = mem.users.find((u) => u.role === 'admin') || {
-      _id: 'usr-admin-01',
-      name: 'Kochuvila Administrator',
-      email: adminEmail,
-      role: 'admin' as const,
-      phone: '+91 94470 00000',
-    };
-    return adminUser;
-  }
-
+  // Check database user first (with bcrypt hash)
   try {
     const conn = await connectToDatabase();
     if (conn) {
@@ -1285,6 +1285,22 @@ export async function authenticateUser(email: string, password: string): Promise
     }
   } catch (err) {
     console.warn('DB error authenticating user:', (err as Error).message);
+  }
+
+  // Fallback to configured admin env credentials (or non-prod dev admin if env unset)
+  const effectiveAdminEmail = envAdminEmail || 'admin@kochuvila.com';
+  const effectiveAdminPass =
+    envAdminPassword || (process.env.NODE_ENV !== 'production' ? 'KochuvilaAdmin@2026' : undefined);
+
+  if (effectiveAdminPass && cleanEmail === effectiveAdminEmail && password === effectiveAdminPass) {
+    const adminUser = mem.users.find((u) => u.role === 'admin') || {
+      _id: 'usr-admin-01',
+      name: 'Kochuvila Administrator',
+      email: effectiveAdminEmail,
+      role: 'admin' as const,
+      phone: '+91 94470 00000',
+    };
+    return adminUser;
   }
 
   // Memory fallback

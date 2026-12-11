@@ -5,8 +5,10 @@ import {
   createOrUpdateReview,
   deleteReview,
 } from '../services/data-store';
+import { AuthenticatedRequest, createRateLimiter, optionalAuth, requireAdmin } from '../middleware/auth';
 
 const router = Router();
+const reviewLimiter = createRateLimiter({ windowMs: 15 * 60 * 1000, max: 15 });
 
 // GET all reviews or reviews for a specific product
 router.get('/', async (req: Request, res: Response) => {
@@ -34,22 +36,25 @@ router.get('/:id', async (req: Request, res: Response) => {
 });
 
 // POST create new review
-router.post('/', async (req: Request, res: Response) => {
+router.post('/', reviewLimiter, optionalAuth, async (req: AuthenticatedRequest, res: Response) => {
   try {
     const { productId, userName, rating, headline, comment } = req.body;
     if (!userName || !comment) {
       return res.status(400).json({ error: 'Reviewer name and review comment are required' });
     }
 
+    const numericRating = rating !== undefined ? Math.min(5, Math.max(1, Math.round(Number(rating)))) : 5;
+    const isAdminUser = req.user?.role === 'admin' || req.user?.role === 'manager';
+
     const created = await createOrUpdateReview({
       productId: productId || 'prod-app-01',
       productName: req.body.productName,
-      userName: userName.trim(),
-      userEmail: req.body.userEmail ? req.body.userEmail.trim() : undefined,
-      rating: rating !== undefined ? Number(rating) : 5,
-      headline: (headline || 'Customer Review').trim(),
-      comment: comment.trim(),
-      verifiedPurchase: req.body.verifiedPurchase !== false,
+      userName: String(userName).trim(),
+      userEmail: req.user?.email || (req.body.userEmail ? String(req.body.userEmail).trim() : undefined),
+      rating: Number.isNaN(numericRating) ? 5 : numericRating,
+      headline: String(headline || 'Customer Review').trim(),
+      comment: String(comment).trim(),
+      verifiedPurchase: isAdminUser ? req.body.verifiedPurchase !== false : Boolean(req.user),
     });
 
     res.status(201).json(created);
@@ -59,7 +64,7 @@ router.post('/', async (req: Request, res: Response) => {
 });
 
 // PUT update existing review
-router.put('/:id', async (req: Request, res: Response) => {
+router.put('/:id', requireAdmin, async (req: Request, res: Response) => {
   try {
     const updated = await createOrUpdateReview({
       ...req.body,
@@ -72,7 +77,7 @@ router.put('/:id', async (req: Request, res: Response) => {
 });
 
 // DELETE remove review
-router.delete('/:id', async (req: Request, res: Response) => {
+router.delete('/:id', requireAdmin, async (req: Request, res: Response) => {
   try {
     const success = await deleteReview(req.params.id);
     res.json({ success, message: 'Review deleted successfully' });

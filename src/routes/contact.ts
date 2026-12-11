@@ -7,14 +7,16 @@ import {
 } from '../services/email';
 
 import { ContactModel } from '../models/Contact';
+import { createRateLimiter, requireAdmin } from '../middleware/auth';
 
 const router = Router();
+const contactSubmitLimiter = createRateLimiter({ windowMs: 15 * 60 * 1000, max: 10 });
 
 /**
  * POST /api/contact
  * Submit inquiry from contact page and save to database
  */
-router.post('/', async (req: Request, res: Response) => {
+router.post('/', contactSubmitLimiter, async (req: Request, res: Response) => {
   try {
     const { name, phone, email, inquiryType, message } = req.body;
 
@@ -68,7 +70,7 @@ router.post('/', async (req: Request, res: Response) => {
  * GET /api/contact
  * List inquiries from database (for admin / showroom desk)
  */
-router.get('/', async (_req: Request, res: Response) => {
+router.get('/', requireAdmin, async (_req: Request, res: Response) => {
   try {
     const inquiries = await ContactModel.find().sort({ createdAt: -1 }).limit(100).lean();
     res.json({ success: true, inquiries });
@@ -81,7 +83,7 @@ router.get('/', async (_req: Request, res: Response) => {
  * GET /api/contact/verify-email
  * Check if SMTP credentials and Nodemailer are active
  */
-router.get('/verify-email', async (_req: Request, res: Response) => {
+router.get('/verify-email', requireAdmin, async (_req: Request, res: Response) => {
   try {
     const status = await verifyEmailTransporter();
     const config = getEmailConfig();
@@ -100,7 +102,7 @@ router.get('/verify-email', async (_req: Request, res: Response) => {
  * POST /api/contact/test-email
  * Send a verification/test email
  */
-router.post('/test-email', async (req: Request, res: Response) => {
+router.post('/test-email', requireAdmin, async (req: Request, res: Response) => {
   try {
     const config = getEmailConfig();
     const recipient = req.body.email || config.adminEmail;
@@ -114,7 +116,7 @@ router.post('/test-email', async (req: Request, res: Response) => {
 
     res.json({
       success: true,
-      message: `Test email sent to ${recipient} with code ${testOtp}`,
+      message: `Test email dispatched to ${recipient}`,
     });
   } catch (error) {
     const err = error as Error;

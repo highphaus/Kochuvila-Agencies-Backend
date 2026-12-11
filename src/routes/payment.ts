@@ -1,13 +1,17 @@
 import { Router, Request, Response } from 'express';
 import crypto from 'crypto';
 import dotenv from 'dotenv';
+import { createRateLimiter } from '../middleware/auth';
 // eslint-disable-next-line @typescript-eslint/no-var-requires
 const Razorpay = require('razorpay');
 
 const router = Router();
+const paymentLimiter = createRateLimiter({ windowMs: 15 * 60 * 1000, max: 30 });
 
 function getRazorpayCredentials() {
-  dotenv.config({ override: true });
+  if (!process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET) {
+    dotenv.config();
+  }
   const key_id = process.env.RAZORPAY_KEY_ID;
   const key_secret = process.env.RAZORPAY_KEY_SECRET;
 
@@ -18,6 +22,19 @@ function getRazorpayCredentials() {
   }
 
   return { key_id, key_secret };
+}
+
+export function verifyRazorpaySignature(orderId: string, paymentId: string, signature: string): boolean {
+  if (!orderId || !paymentId || !signature) return false;
+  const { key_secret } = getRazorpayCredentials();
+  const expectedSignature = crypto
+    .createHmac('sha256', key_secret)
+    .update(`${orderId}|${paymentId}`)
+    .digest('hex');
+  return (
+    expectedSignature.length === signature.length &&
+    crypto.timingSafeEqual(Buffer.from(expectedSignature), Buffer.from(signature))
+  );
 }
 
 function getRazorpayInstance() {
@@ -36,7 +53,7 @@ function getRazorpayInstance() {
  * Return: { order_id, amount, currency }
  * Minimum amount: 100 paise
  */
-router.post('/create-order', async (req: Request, res: Response) => {
+router.post('/create-order', paymentLimiter, async (req: Request, res: Response) => {
   try {
     const { amount, currency = 'INR', receipt, notes } = req.body;
 
@@ -103,7 +120,7 @@ router.post('/create-order', async (req: Request, res: Response) => {
  * Compare generated signature with razorpay_signature
  * Return success only if signatures match
  */
-router.post('/verify-payment', async (req: Request, res: Response) => {
+router.post('/verify-payment', paymentLimiter, async (req: Request, res: Response) => {
   try {
     const {
       razorpay_order_id,
