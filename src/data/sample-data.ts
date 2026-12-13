@@ -73,7 +73,8 @@ export const SAMPLE_CATEGORIES: Category[] = [
       { name: 'Mixer Grinders', slug: 'mixer-grinders' },
       { name: 'Microwave Ovens', slug: 'microwave-ovens' },
       { name: 'Water Heaters & Geysers', slug: 'water-heaters' },
-      { name: 'Chimneys & Stoves', slug: 'chimneys-stoves' }
+      { name: 'Chimneys & Stoves', slug: 'chimneys-stoves' },
+      { name: 'Cookware & Utensils', slug: 'kitchen-utensils' }
     ],
     isFeatured: true,
     displayOrder: 5,
@@ -99,7 +100,7 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Beds & Mattresses',
     slug: 'beds',
     type: 'furniture',
-    image: '/products/Whirlpool/Refrigerator/imgi_136_NEO-SP278-PRM-Wine-Velvet-2s_Front.jpg',
+    image: '/Category for smaller device/Beds or matttresses.webp',
     description: 'Solid wood and engineered beds with hydraulic storage, paired with orthopaedic foam and coir mattresses.',
     subcategories: [
       { name: 'King Size Beds', slug: 'king-beds' },
@@ -115,7 +116,7 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Dining Sets',
     slug: 'dining',
     type: 'furniture',
-    image: '/products/Whirlpool/Refrigerator/imgi_172_IFPRO-INV-CNV-375GD-CRYSTAL-MIRROR-2S--Y_OPS.jpg',
+    image: '/products/furniture/imgi_30_shopping.webp',
     description: 'Solid teak, sheesham and modern tempered glass dining tables with comfortable cushioned chairs.',
     subcategories: [
       { name: '6-Seater Dining Sets', slug: '6-seater-dining' },
@@ -130,7 +131,7 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Wardrobes & Storage',
     slug: 'wardrobes',
     type: 'furniture',
-    image: '/products/Samsung/Washing Machine/imgi_122_in-df7000cm-df24cg5100hrtl-thumb-549458363.png',
+    image: '/products/furniture/imgi_27_shopping.webp',
     description: 'Spacious 2-door, 3-door and 4-door wardrobes with full mirrors, drawers, and security locker.',
     subcategories: [
       { name: '3-Door Wardrobes', slug: '3-door-wardrobes' },
@@ -145,7 +146,7 @@ export const SAMPLE_CATEGORIES: Category[] = [
     name: 'Work & Living Accents',
     slug: 'office-accents',
     type: 'furniture',
-    image: '/products/Samsung/Television/imgi_100_in-uhd-u8000h-585318-ua43u8400hulxl-thumb-551742221.png',
+    image: '/products/furniture/imgi_19_shopping.webp',
     description: 'Ergonomic executive chairs, study desks, coffee tables, and contemporary TV entertainment units.',
     subcategories: [
       { name: 'TV Entertainment Units', slug: 'tv-units' },
@@ -170,6 +171,11 @@ export const SAMPLE_BRANDS: Brand[] = [
   { _id: 'b-voltas', name: 'Voltas', slug: 'voltas', categoryTypes: ['appliances'], isFeatured: true },
   { _id: 'b-philips', name: 'Philips', slug: 'philips', categoryTypes: ['appliances'], isFeatured: true },
   { _id: 'b-preethi', name: 'Preethi', slug: 'preethi', categoryTypes: ['appliances'], isFeatured: true },
+  { _id: 'b-prestige', name: 'Prestige', slug: 'prestige', categoryTypes: ['appliances'], isFeatured: true },
+  { _id: 'b-butterfly', name: 'Butterfly', slug: 'butterfly', categoryTypes: ['appliances'], isFeatured: true },
+  { _id: 'b-vinod', name: 'Vinod', slug: 'vinod', categoryTypes: ['appliances'], isFeatured: false },
+  { _id: 'b-hawkins', name: 'Hawkins', slug: 'hawkins', categoryTypes: ['appliances'], isFeatured: false },
+  { _id: 'b-pigeon', name: 'Pigeon', slug: 'pigeon', categoryTypes: ['appliances'], isFeatured: false },
   { _id: 'b-godrej', name: 'Godrej', slug: 'godrej', categoryTypes: ['appliances', 'furniture'], isFeatured: true },
   { _id: 'b-nilkamal', name: 'Nilkamal', slug: 'nilkamal', categoryTypes: ['furniture'], isFeatured: true },
   { _id: 'b-sleepwell', name: 'Sleepwell', slug: 'sleepwell', categoryTypes: ['furniture'], isFeatured: true },
@@ -1822,7 +1828,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     description: 'Whirlpool Protton 3-door refrigerator features 3 separate zones for 0% odor mixing. Features 6th Sense ActiveFresh technology that prevents up to 99% bacterial growth and keeps fruits and vegetables garden fresh for twice as long.',
     images: [
             "/products/Whirlpool/Refrigerator/imgi_142_IF-INV-CNV-455-Alpha-Steel_Front.jpg",
-            "/products/Whirlpool/Refrigerator/imgi_172_IFPRO-INV-CNV-375GD-CRYSTAL-MIRROR-2S--Y_OPS.jpg"
+      "/Category for smaller device/Furnitues.avif",
+      "/products/furniture/imgi_30_shopping.webp"
       ],
     mrp: 35500,
     price: 27900,
@@ -2565,7 +2572,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'ATO-FAN-1200-REN',
     description: 'Slashes your electricity bills by up to 65% consuming only 28 Watts on highest speed. Powered by efficient BLDC motor technology with smart remote control featuring Sleep and Timer modes.',
     images: [
-            "/products/Samsung/Television/imgi_151_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363963.png"
+      "/products/furniture/imgi_23_shopping.webp",
+      "/products/furniture/imgi_12_default.webp"
       ],
     mrp: 5190,
     price: 3690,
@@ -2612,7 +2620,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'HAV-FAN-1200-AMB',
     description: 'Modern decorative ceiling fan with metallic paint finish and ornamental trims. Wide aerodynamic blades ensure superior air circulation across the room even at lower voltages.',
     images: [
-            "/products/Samsung/Television/imgi_152_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363943.png"
+      "/products/furniture/imgi_19_shopping.webp",
+      "/products/furniture/imgi_20_shopping.webp"
       ],
     mrp: 3850,
     price: 2590,
@@ -2656,7 +2665,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FAB-CHIM-60-AUTO',
     description: 'Keep your kitchen fresh and free of oily soot. Advanced filterless technology with thermal auto-clean removes oily residue into a separate stainless steel oil collector with a single touch.',
     images: [
-            "/products/Samsung/Washing Machine/imgi_122_in-df7000cm-df24cg5100hrtl-thumb-549458363.png"
+      "/products/furniture/imgi_27_shopping.webp",
+      "/products/furniture/imgi_30_shopping.webp"
       ],
     mrp: 24990,
     price: 13990,
@@ -2737,6 +2747,4303 @@ export const SAMPLE_PRODUCTS: Product[] = [
     createdAt: '2026-09-22T10:00:00Z',
   },
 
+  {
+    "_id": "prod-kit-01",
+    "name": "5-Piece Heavy-Gauge Stainless Steel Cookware Set with Glass Lid",
+    "slug": "5-piece-heavy-gauge-stainless-steel-cookware-set-with-glass-lid",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-01",
+    "description": "Induction & Gas Ready 5-piece set including saucepan, two cooking handis, covered kadai, and frying pan with ergonomic stay-cool handles.",
+    "images": [
+      "/products/Kitchen/imgi_128_61pg2W-gkKL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 3990,
+    "price": 2790,
+    "discountPercentage": 30,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 28,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Steel & Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Steel & Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-01"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "steel-black"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:00:00Z"
+  },
+  {
+    "_id": "prod-kit-02",
+    "name": "Prestige 4-Piece Non-Stick & Glass Lid Kitchen Cookware Combo",
+    "slug": "prestige-4-piece-non-stick-glass-lid-kitchen-cookware-combo",
+    "brand": "Prestige",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-02",
+    "description": "Versatile 4-piece everyday cooking set featuring a deep kadai with toughened glass lid, tawa, frypan, and curry pot for oil-free Indian cooking.",
+    "images": [
+      "/products/Kitchen/imgi_132_813UmqBf0IL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 4595,
+    "price": 3190,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 35,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Prestige quality kitchenware curated by Kochuvila Agencies",
+      "Black & Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Prestige"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Black & Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-02"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "prestige",
+      "black-silver"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:01:00Z"
+  },
+  {
+    "_id": "prod-kit-03",
+    "name": "Vinod Tri-Ply Stainless Steel Deep Kadai with Riveted Handles (26 cm)",
+    "slug": "vinod-tri-ply-stainless-steel-deep-kadai-with-riveted-handles-26-cm",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-03",
+    "description": "Triple-layer encapsulated SAS bottom ensures uniform heat distribution without hot spots. Ideal for curries, deep frying, and slow roasting.",
+    "images": [
+      "/products/Kitchen/imgi_136_71jMh5OnaJL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2290,
+    "price": 1590,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 42,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-03"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:02:00Z"
+  },
+  {
+    "_id": "prod-kit-04",
+    "name": "2-Piece Heavy-Duty Stainless Steel Frying Kadai & Wok Set",
+    "slug": "2-piece-heavy-duty-stainless-steel-frying-kadai-wok-set",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-04",
+    "description": "Twin stainless steel shallow & deep kadais fitted with twin riveted loop handles for balanced grip and everyday stir-frying.",
+    "images": [
+      "/products/Kitchen/imgi_140_713b4ToBBDL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 1990,
+    "price": 1390,
+    "discountPercentage": 30,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 49,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-04"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:03:00Z"
+  },
+  {
+    "_id": "prod-kit-05",
+    "name": "3-Piece Stainless Steel Handi & Biryani Tope Set with Lids",
+    "slug": "3-piece-stainless-steel-handi-biryani-tope-set-with-lids",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-05",
+    "description": "Graduated rust-proof stainless steel handi set with fitted flat lids, induction-compatible thick base, and hygienic food-grade finish.",
+    "images": [
+      "/products/Kitchen/imgi_144_71SgBHY-A2L._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2890,
+    "price": 1990,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 56,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-05"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:04:00Z"
+  },
+  {
+    "_id": "prod-kit-06",
+    "name": "Prestige Tri-Ply Stainless Steel Flat Tasla Kadai with Glass Lid",
+    "slug": "prestige-tri-ply-stainless-steel-flat-tasla-kadai-with-glass-lid",
+    "brand": "Prestige",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-06",
+    "description": "Crafted with thick tri-ply construction and steam-vent toughened glass lid so biryanis and curries cook evenly without sticking.",
+    "images": [
+      "/products/Kitchen/imgi_148_81Cv-gAjXlL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2490,
+    "price": 1790,
+    "discountPercentage": 28,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 63,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Prestige quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Prestige"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-06"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "prestige",
+      "mirror-silver"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:05:00Z"
+  },
+  {
+    "_id": "prod-kit-07",
+    "name": "3-Piece Heavy-Base Stainless Steel Stewpot & Curry Handi Set",
+    "slug": "3-piece-heavy-base-stainless-steel-stewpot-curry-handi-set",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-07",
+    "description": "Satin-interior stainless steel handi trio built with cool-touch riveted handles and nesting storage convenience.",
+    "images": [
+      "/products/Kitchen/imgi_152_81VtRrtHeqL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 3190,
+    "price": 2190,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 70,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Brushed Steel finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Brushed Steel"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-07"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "brushed-steel"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:06:00Z"
+  },
+  {
+    "_id": "prod-kit-08",
+    "name": "3-Tier Stainless Steel Dish Drainer, Plate & Bottle Stand Rack",
+    "slug": "3-tier-stainless-steel-dish-drainer-plate-bottle-stand-rack",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-08",
+    "description": "Space-saving countertop 3-tier stainless steel organizer with dedicated slots for plates, bowls, cutting boards, spoons, and cups.",
+    "images": [
+      "/products/Kitchen/imgi_156_718oqfS2JaL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 3290,
+    "price": 2290,
+    "discountPercentage": 30,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 77,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Chrome Steel finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Chrome Steel"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-08"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "chrome-steel"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:07:00Z"
+  },
+  {
+    "_id": "prod-kit-09",
+    "name": "Hawkins Futura Non-Stick Deep-Fry Stir-Fry Kadai with Glass Lid (3.25 L)",
+    "slug": "hawkins-futura-non-stick-deep-fry-stir-fry-kadai-with-glass-lid-3-25-l",
+    "brand": "Hawkins",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-09",
+    "description": "Hard-anodised & PFOA-free German non-stick interior with stay-cool handles and clear glass lid for crispy frying with minimal oil.",
+    "images": [
+      "/products/Kitchen/imgi_160_61HfIAxMl-L._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2650,
+    "price": 1950,
+    "discountPercentage": 26,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 84,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Hawkins quality kitchenware curated by Kochuvila Agencies",
+      "Midnight Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Hawkins"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Midnight Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-09"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "hawkins",
+      "midnight-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:08:00Z"
+  },
+  {
+    "_id": "prod-kit-10",
+    "name": "Prestige Stainless Steel 6-Plate / 24-Idli Multi-Idli Maker & Steamer",
+    "slug": "prestige-stainless-steel-6-plate-24-idli-multi-idli-maker-steamer",
+    "brand": "Prestige",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-10",
+    "description": "Food-grade 304 stainless steel heavy-gauge idli pot with 6 stackable perforated trays (24 fluffy idlis per batch) and steam-whistle knob lid.",
+    "images": [
+      "/products/Kitchen/imgi_164_81WeFPb0uqL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2595,
+    "price": 1890,
+    "discountPercentage": 27,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 91,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Prestige quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Prestige"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-10"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "prestige",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:09:00Z"
+  },
+  {
+    "_id": "prod-kit-11",
+    "name": "Heavy-Gauge Tri-Ply Stainless Steel Biryani & Stockpot with Glass Lid (4.5 L)",
+    "slug": "heavy-gauge-tri-ply-stainless-steel-biryani-stockpot-with-glass-lid-4-5-l",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-11",
+    "description": "Extra-deep stainless steel family casserole pot with encapsulated induction base, cool-touch black handles, and vented glass cover.",
+    "images": [
+      "/products/Kitchen/imgi_168_81y6Q5R0rjL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2690,
+    "price": 1890,
+    "discountPercentage": 30,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 98,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-11"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:10:00Z"
+  },
+  {
+    "_id": "prod-kit-12",
+    "name": "5-Piece Mirror-Finish Stainless Steel Nesting Patila / Tope Set with Lids",
+    "slug": "5-piece-mirror-finish-stainless-steel-nesting-patila-tope-set-with-lids",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-12",
+    "description": "Complete 5-size induction-compatible stainless steel milk & curry patila vessels engineered to nest cleanly inside each other.",
+    "images": [
+      "/products/Kitchen/imgi_172_71K16m06AWL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2990,
+    "price": 2090,
+    "discountPercentage": 30,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 105,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-12"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:11:00Z"
+  },
+  {
+    "_id": "prod-kit-13",
+    "name": "Prestige Omega Granite Non-Stick Deep Kadai with Glass Lid (24 cm)",
+    "slug": "prestige-omega-granite-non-stick-deep-kadai-with-glass-lid-24-cm",
+    "brand": "Prestige",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-13",
+    "description": "5-layer granite non-stick coating allows metal-spoon durability while dual contoured handles give a secure oven-to-table grip.",
+    "images": [
+      "/products/Kitchen/imgi_176_61-M8a2ZeJL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2195,
+    "price": 1490,
+    "discountPercentage": 32,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 112,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Prestige quality kitchenware curated by Kochuvila Agencies",
+      "Granite Charcoal finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Prestige"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Granite Charcoal"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-13"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "prestige",
+      "granite-charcoal"
+    ],
+    "isFeatured": false,
+    "isDeal": true,
+    "dealTag": "KITCHEN BESTSELLER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:12:00Z"
+  },
+  {
+    "_id": "prod-kit-14",
+    "name": "Honeycomb Tri-Ply Stainless Steel Scratch-Resistant Kadai with Glass Lid",
+    "slug": "honeycomb-tri-ply-stainless-steel-scratch-resistant-kadai-with-glass-lid",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-14",
+    "description": "Laser-etched hexagonal honeycomb surface combines stainless steel durability with non-stick release for splatter-free tempering and frying.",
+    "images": [
+      "/products/Kitchen/imgi_180_71j3VIfI4dL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2990,
+    "price": 2150,
+    "discountPercentage": 28,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 119,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Honeycomb Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Honeycomb Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-14"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "honeycomb-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:13:00Z"
+  },
+  {
+    "_id": "prod-kit-15",
+    "name": "Super-Absorbent Quick-Dry Diatomite Kitchen Dish Drying Mat (Grey)",
+    "slug": "super-absorbent-quick-dry-diatomite-kitchen-dish-drying-mat-grey",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-15",
+    "description": "Non-slip rubber-backed kitchen counter mat absorbs water droplets instantly under coffee makers, glassware, and washed utensils.",
+    "images": [
+      "/products/Kitchen/imgi_184_71T5XnkonJL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 599,
+    "price": 349,
+    "discountPercentage": 42,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 31,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Slate Grey finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Slate Grey"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-15"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "slate-grey"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:14:00Z"
+  },
+  {
+    "_id": "prod-kit-16",
+    "name": "Heavy-Duty Stainless Steel Spring-Lock Roti & Papadam Tong (Chimta)",
+    "slug": "heavy-duty-stainless-steel-spring-lock-roti-papadam-tong-chimta",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-16",
+    "description": "Ergonomic stainless steel roti pakkad and kitchen tong featuring scalloped grip tips and heat-resistant spring tension.",
+    "images": [
+      "/products/Kitchen/imgi_188_41PIkZPFZRL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 299,
+    "price": 179,
+    "discountPercentage": 40,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 38,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-16"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": true,
+    "dealTag": "KITCHEN BESTSELLER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:15:00Z"
+  },
+  {
+    "_id": "prod-kit-17",
+    "name": "3-Piece Stainless Steel Heavy-Duty Mixing & Atta Kneading Parat Set",
+    "slug": "3-piece-stainless-steel-heavy-duty-mixing-atta-kneading-parat-set",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-17",
+    "description": "Deep rounded rim stainless steel bowls crafted for effortless dough kneading, salad tossing, batter whisking, and kitchen prep.",
+    "images": [
+      "/products/Kitchen/imgi_192_61HPSjzFhQL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 1490,
+    "price": 990,
+    "discountPercentage": 34,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 45,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-17"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:16:00Z"
+  },
+  {
+    "_id": "prod-kit-18",
+    "name": "6-Piece Stainless Steel Everyday Induction Cookware & Ladle Set",
+    "slug": "6-piece-stainless-steel-everyday-induction-cookware-ladle-set",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-18",
+    "description": "Comprehensive family kitchen kit containing induction kadai, frypan, saucepan, serving ladle, perforated turner, and tempered lids.",
+    "images": [
+      "/products/Kitchen/imgi_196_7163Kzsj+aL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 4490,
+    "price": 3190,
+    "discountPercentage": 29,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 52,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Silver & Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Silver & Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-18"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "silver-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:17:00Z"
+  },
+  {
+    "_id": "prod-kit-19",
+    "name": "Prestige Svachh Tri-Ply Stainless Steel Deep Casserole / Tope (3.1 L)",
+    "slug": "prestige-svachh-tri-ply-stainless-steel-deep-casserole-tope-3-1-l",
+    "brand": "Prestige",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-19",
+    "description": "Precision-engineered Prestige tri-ply casserole featuring even-heat aluminium core and riveted vertical handle brackets.",
+    "images": [
+      "/products/Kitchen/imgi_200_71TQv4J4zYL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2395,
+    "price": 1690,
+    "discountPercentage": 29,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 59,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Prestige quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Prestige"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-19"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "prestige",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:18:00Z"
+  },
+  {
+    "_id": "prod-kit-20",
+    "name": "3-Piece Food-Grade Silicone Spatula, Scraper & Basting Brush Set",
+    "slug": "3-piece-food-grade-silicone-spatula-scraper-basting-brush-set",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-20",
+    "description": "BPA-free high-heat silicone heads paired with solid oakwood handles protect non-stick pans from scratches while baking or sautéeing.",
+    "images": [
+      "/products/Kitchen/imgi_204_61sG7X5WKEL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 799,
+    "price": 499,
+    "discountPercentage": 38,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 66,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Slate Grey & Oak finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Slate Grey & Oak"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-20"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "slate-grey-oak"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:19:00Z"
+  },
+  {
+    "_id": "prod-kit-21",
+    "name": "Dual Honeycomb Non-Stick Frypan & Granite Roti Tawa Combo",
+    "slug": "dual-honeycomb-non-stick-frypan-granite-roti-tawa-combo",
+    "brand": "Prestige",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-21",
+    "description": "Two-in-one frypan and tawa duo built for crisp dosas, stir-fries, and shallow frying across gas and induction cooktops.",
+    "images": [
+      "/products/Kitchen/imgi_208_719hJsjR3ZL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2790,
+    "price": 1890,
+    "discountPercentage": 32,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 73,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Prestige quality kitchenware curated by Kochuvila Agencies",
+      "Matte Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Prestige"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Matte Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-21"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "prestige",
+      "matte-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:20:00Z"
+  },
+  {
+    "_id": "prod-kit-22",
+    "name": "Tri-Ply Stainless Steel Dutch Oven & Curry Handi with Lid (5 L)",
+    "slug": "tri-ply-stainless-steel-dutch-oven-curry-handi-with-lid-5-l",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-22",
+    "description": "Thick tri-ply stainless steel Dutch oven ideal for slow-simmered sambar, dum biryani, soups, and stews on gas or induction.",
+    "images": [
+      "/products/Kitchen/imgi_212_71hSSDajlgL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2890,
+    "price": 2050,
+    "discountPercentage": 29,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 80,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-22"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:21:00Z"
+  },
+  {
+    "_id": "prod-kit-23",
+    "name": "Black Granite Non-Stick Flat Omni Dosa Tawa (28 cm, Induction Base)",
+    "slug": "black-granite-non-stick-flat-omni-dosa-tawa-28-cm-induction-base",
+    "brand": "Prestige",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-23",
+    "description": "Extra-thick virgin aluminium body prevents warping while marble-speckled granite non-stick ensures golden crisp dosas with drops of oil.",
+    "images": [
+      "/products/Kitchen/imgi_216_714xsSplg2L._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 1695,
+    "price": 1149,
+    "discountPercentage": 32,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 87,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Prestige quality kitchenware curated by Kochuvila Agencies",
+      "Obsidian Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Prestige"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Obsidian Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-23"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "prestige",
+      "obsidian-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:22:00Z"
+  },
+  {
+    "_id": "prod-kit-24",
+    "name": "Tri-Ply Stainless Steel Induction Kadai with Crimson Handles & Glass Lid",
+    "slug": "tri-ply-stainless-steel-induction-kadai-with-crimson-handles-glass-lid",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-24",
+    "description": "High-luster tri-ply deep kadai fitted with stay-cool crimson silicone handles and clear glass lid with steam vent.",
+    "images": [
+      "/products/Kitchen/imgi_220_61xVJaW0wTL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2490,
+    "price": 1790,
+    "discountPercentage": 28,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 94,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Silver & Crimson finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Silver & Crimson"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-24"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "silver-crimson"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:23:00Z"
+  },
+  {
+    "_id": "prod-kit-25",
+    "name": "Hexagonal Honeycomb Tri-Ply Stainless Steel Frying Pan (24 cm)",
+    "slug": "hexagonal-honeycomb-tri-ply-stainless-steel-frying-pan-24-cm",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-25",
+    "description": "Scratch-resistant honeycomb matrix shields the non-stick layer so you can sear fish, eggs, and vegetables cleanly without oil buildup.",
+    "images": [
+      "/products/Kitchen/imgi_224_815pyviYjzL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2190,
+    "price": 1490,
+    "discountPercentage": 32,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 101,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Steel Honeycomb finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Steel Honeycomb"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-25"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "steel-honeycomb"
+    ],
+    "isFeatured": false,
+    "isDeal": true,
+    "dealTag": "KITCHEN BESTSELLER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:24:00Z"
+  },
+  {
+    "_id": "prod-kit-26",
+    "name": "3-Tier Stainless Steel Multi-Cooker Steamer, Dhokla & Momo Pot",
+    "slug": "3-tier-stainless-steel-multi-cooker-steamer-dhokla-momo-pot",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-26",
+    "description": "Stackable 3-tier stainless steel steamer vessel crafted for soft idlis, khaman dhokla, momos, and steamed vegetables.",
+    "images": [
+      "/products/Kitchen/imgi_228_61JU1r9AVuL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2490,
+    "price": 1750,
+    "discountPercentage": 30,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 108,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-26"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:25:00Z"
+  },
+  {
+    "_id": "prod-kit-27",
+    "name": "3-Piece Stainless Steel Induction Kadai, Flat Tawa & Saucepan Set",
+    "slug": "3-piece-stainless-steel-induction-kadai-flat-tawa-saucepan-set",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-27",
+    "description": "Essential bachelor & starter kitchen trio combining tea saucepan, roti tawa, and covered sauté pan with induction base.",
+    "images": [
+      "/products/Kitchen/imgi_232_71o5RX15nhL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 3190,
+    "price": 2190,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 115,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-27"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:26:00Z"
+  },
+  {
+    "_id": "prod-kit-28",
+    "name": "Pigeon 3-Piece Non-Stick Frypan, Omni Tawa & Deep Kadai Cookware Set",
+    "slug": "pigeon-3-piece-non-stick-frypan-omni-tawa-deep-kadai-cookware-set",
+    "brand": "Pigeon",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-28",
+    "description": "PFOA-free triple-layer non-stick cookware combo featuring ergonomic spiral handles and toughened glass kadai cover.",
+    "images": [
+      "/products/Kitchen/imgi_236_51zui-3ydbL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2995,
+    "price": 1990,
+    "discountPercentage": 34,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 122,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Pigeon quality kitchenware curated by Kochuvila Agencies",
+      "Midnight Blue finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Pigeon"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Midnight Blue"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-28"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "pigeon",
+      "midnight-blue"
+    ],
+    "isFeatured": false,
+    "isDeal": true,
+    "dealTag": "KITCHEN BESTSELLER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:27:00Z"
+  },
+  {
+    "_id": "prod-kit-29",
+    "name": "Classic 3-Piece Stainless Steel Covered Kadai, Frypan & Tope Combo",
+    "slug": "classic-3-piece-stainless-steel-covered-kadai-frypan-tope-combo",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-29",
+    "description": "Mirror-finished stainless steel combo kit with sandwich thermal bottoms for daily curries, tempering, and sautéing.",
+    "images": [
+      "/products/Kitchen/imgi_240_6169FjGiBjL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2790,
+    "price": 1890,
+    "discountPercentage": 32,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 34,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-29"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:28:00Z"
+  },
+  {
+    "_id": "prod-kit-30",
+    "name": "Heavy-Gauge 3-Tier Stainless Steel Steamer & Idli Vessel with Lid",
+    "slug": "heavy-gauge-3-tier-stainless-steel-steamer-idli-vessel-with-lid",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-30",
+    "description": "Wide-diameter 3-layer stainless steel steamer system built with encapsulated induction base and tempered glass inspection lid.",
+    "images": [
+      "/products/Kitchen/imgi_244_81ry+Z3KACL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2690,
+    "price": 1890,
+    "discountPercentage": 30,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 41,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-30"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:29:00Z"
+  },
+  {
+    "_id": "prod-kit-31",
+    "name": "Greblon Non-Stick Granite Dosa & Chapati Flat Tawa (30 cm)",
+    "slug": "greblon-non-stick-granite-dosa-chapati-flat-tawa-30-cm",
+    "brand": "Prestige",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-31",
+    "description": "Wide 30 cm PFOA-free granite surface accommodates family-sized paper dosas and rotis with effortless cool-touch Bakelite grip.",
+    "images": [
+      "/products/Kitchen/imgi_248_71uPEYvWAtL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 1595,
+    "price": 1090,
+    "discountPercentage": 32,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 48,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Prestige quality kitchenware curated by Kochuvila Agencies",
+      "Speckled Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Prestige"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Speckled Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-31"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "prestige",
+      "speckled-black"
+    ],
+    "isFeatured": false,
+    "isDeal": true,
+    "dealTag": "KITCHEN BESTSELLER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:30:00Z"
+  },
+  {
+    "_id": "prod-kit-32",
+    "name": "Rose-Marble Ceramic 2-Piece Non-Stick Deep Kadai & Frypan Set (Beige)",
+    "slug": "rose-marble-ceramic-2-piece-non-stick-deep-kadai-frypan-set-beige",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-32",
+    "description": "Stone-speckled ceramic interior coating combines minimalist aesthetic with healthy low-oil sautéing and non-stick cleanup.",
+    "images": [
+      "/products/Kitchen/imgi_252_71eavfbnA1L._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2890,
+    "price": 1990,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 55,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Cream Granite finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Cream Granite"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-32"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "cream-granite"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:31:00Z"
+  },
+  {
+    "_id": "prod-kit-33",
+    "name": "Heavy-Duty Stainless Steel Deep Sauté Pan with Crimson Handle",
+    "slug": "heavy-duty-stainless-steel-deep-saut-pan-with-crimson-handle",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-33",
+    "description": "Deep sloped-wall stainless steel frying & tadka pan built with flame guard bolster and cool-touch silicone grip.",
+    "images": [
+      "/products/Kitchen/imgi_256_611VsFLE0dL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 1590,
+    "price": 1090,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 62,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Silver & Crimson finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Silver & Crimson"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-33"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "silver-crimson"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:32:00Z"
+  },
+  {
+    "_id": "prod-kit-34",
+    "name": "Quilted Heat-Resistant Silicone-Grip Oven Mitt Gloves (Mint Pair)",
+    "slug": "quilted-heat-resistant-silicone-grip-oven-mitt-gloves-mint-pair",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-34",
+    "description": "Thick quilted cotton insulation with non-slip textured silicone wave ribs rated up to 240°C for safe microwave and oven handling.",
+    "images": [
+      "/products/Kitchen/imgi_260_71BUnXdBXSL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 699,
+    "price": 449,
+    "discountPercentage": 36,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 69,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Mint Green finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mint Green"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-34"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "mint-green"
+    ],
+    "isFeatured": false,
+    "isDeal": true,
+    "dealTag": "KITCHEN BESTSELLER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:33:00Z"
+  },
+  {
+    "_id": "prod-kit-35",
+    "name": "Granite Beige Ceramic 3-Piece Non-Stick Frypan, Saucepan & Kadai Set",
+    "slug": "granite-beige-ceramic-3-piece-non-stick-frypan-saucepan-kadai-set",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-35",
+    "description": "Coordinated 3-piece non-stick granite cookware collection featuring soft-touch Bakelite wood-look handles and glass lid.",
+    "images": [
+      "/products/Kitchen/imgi_264_5155aqiCAYL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 3990,
+    "price": 2690,
+    "discountPercentage": 33,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 76,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Warm Beige finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Warm Beige"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-35"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "warm-beige"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:34:00Z"
+  },
+  {
+    "_id": "prod-kit-36",
+    "name": "Black Granite Non-Stick 2-Piece Dosa Tawa & Covered Kadai Combo",
+    "slug": "black-granite-non-stick-2-piece-dosa-tawa-covered-kadai-combo",
+    "brand": "Pigeon",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-36",
+    "description": "Value duo packing a 28 cm granite dosa tawa and 24 cm deep kadai with glass lid, induction and gas compatible.",
+    "images": [
+      "/products/Kitchen/imgi_268_61WLcHiMuDL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2490,
+    "price": 1690,
+    "discountPercentage": 32,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 83,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Pigeon quality kitchenware curated by Kochuvila Agencies",
+      "Matte Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Pigeon"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Matte Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-36"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "pigeon",
+      "matte-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:35:00Z"
+  },
+  {
+    "_id": "prod-kit-37",
+    "name": "2-Tier Matte Black Countertop Dish Drying Rack with Utensil Caddy",
+    "slug": "2-tier-matte-black-countertop-dish-drying-rack-with-utensil-caddy",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-37",
+    "description": "Rust-proof carbon-steel 2-tier dish drainer holds plates, mugs, cutlery, and chopping boards above an angled self-draining tray.",
+    "images": [
+      "/products/Kitchen/imgi_272_71sjtrxSTXL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2890,
+    "price": 1990,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 90,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Matte Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Matte Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-37"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "matte-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:36:00Z"
+  },
+  {
+    "_id": "prod-kit-38",
+    "name": "Butterfly Cordial Virgin Aluminium Pressure Cooker (5 Litre, Outer Lid)",
+    "slug": "butterfly-cordial-virgin-aluminium-pressure-cooker-5-litre-outer-lid",
+    "brand": "Butterfly",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-38",
+    "description": "ISI-certified heavy virgin aluminium body with precision weight valve, metallic safety plug, and cool-touch stay-safe gasket release.",
+    "images": [
+      "/products/Kitchen/imgi_276_61aGysbN2fL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2195,
+    "price": 1549,
+    "discountPercentage": 29,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 97,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Butterfly quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Butterfly"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-38"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "butterfly",
+      "mirror-silver"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:37:00Z"
+  },
+  {
+    "_id": "prod-kit-39",
+    "name": "Powder-Coated Black Metal Kitchen Fruit, Vegetable & Sink Basket",
+    "slug": "powder-coated-black-metal-kitchen-fruit-vegetable-sink-basket",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-39",
+    "description": "Breathable open-wire steel basket ideal for storing onions, potatoes, garlic, or drying washed produce cleanly on countertops.",
+    "images": [
+      "/products/Kitchen/imgi_280_71CcK7vgQtL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 899,
+    "price": 599,
+    "discountPercentage": 33,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 104,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Matte Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Matte Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-39"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "matte-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:38:00Z"
+  },
+  {
+    "_id": "prod-kit-40",
+    "name": "360° Swivel Kitchen Faucet Tap Extender & Dual-Mode Water Aerator",
+    "slug": "360-swivel-kitchen-faucet-tap-extender-dual-mode-water-aerator",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-40",
+    "description": "Flexible stainless hose sprayer converts single kitchen taps into dual-stream bubble or wide rinse jets with water-saving aeration.",
+    "images": [
+      "/products/Kitchen/imgi_356_61l-gOAIsoL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg",
+      "/products/Kitchen/imgi_284_81Eg0m0kjqL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 599,
+    "price": 349,
+    "discountPercentage": 42,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 111,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Chrome Steel finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Chrome Steel"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-40"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "chrome-steel"
+    ],
+    "isFeatured": false,
+    "isDeal": true,
+    "dealTag": "KITCHEN BESTSELLER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:39:00Z"
+  },
+  {
+    "_id": "prod-kit-41",
+    "name": "4-Tier Expandable White Countertop Spice, Plate & Utensil Rack",
+    "slug": "4-tier-expandable-white-countertop-spice-plate-utensil-rack",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-41",
+    "description": "Modular 4-level upright counter organizer featuring hanging knife holder, chopping board slot, utensil hooks, and deep storage shelves.",
+    "images": [
+      "/products/Kitchen/imgi_288_71tHZetD6AL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 3490,
+    "price": 2490,
+    "discountPercentage": 29,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 118,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Pearl White finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Pearl White"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-41"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "pearl-white"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:40:00Z"
+  },
+  {
+    "_id": "prod-kit-42",
+    "name": "Mirror-Finish Stainless Steel Chef Kadai with Steam-Vent Lid (26 cm)",
+    "slug": "mirror-finish-stainless-steel-chef-kadai-with-steam-vent-lid-26-cm",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-42",
+    "description": "Wide-mouth stainless steel chef wok paired with dome cover lid and contoured double-riveted cool handles.",
+    "images": [
+      "/products/Kitchen/imgi_292_61FuI9ioRFL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2290,
+    "price": 1590,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 30,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-42"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:41:00Z"
+  },
+  {
+    "_id": "prod-kit-43",
+    "name": "Tri-Ply Stainless Steel Tea & Milk Saucepan with Crimson Handle (1.5 L)",
+    "slug": "tri-ply-stainless-steel-tea-milk-saucepan-with-crimson-handle-1-5-l",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-43",
+    "description": "Balanced pouring lip prevents spills when straining masala chai, coffee decoction, milk, or baby food.",
+    "images": [
+      "/products/Kitchen/imgi_296_710CWgMjeXL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 1290,
+    "price": 890,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 37,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Silver & Crimson finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Silver & Crimson"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-43"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "silver-crimson"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:42:00Z"
+  },
+  {
+    "_id": "prod-kit-44",
+    "name": "Solimo Revolving 12-Jar Multi-Tier Kitchen Masala & Spice Box",
+    "slug": "solimo-revolving-12-jar-multi-tier-kitchen-masala-spice-box",
+    "brand": "Solimo",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-44",
+    "description": "360-degree rotating stackable spice & dry-fruit jar tower seals aroma tightly with individual clear containers and twist-lock frame.",
+    "images": [
+      "/products/Kitchen/imgi_300_71D5DvQ3ePS._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 1299,
+    "price": 799,
+    "discountPercentage": 38,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 44,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Solimo quality kitchenware curated by Kochuvila Agencies",
+      "Olive & Clear finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Solimo"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Olive & Clear"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-44"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "solimo",
+      "olive-clear"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:43:00Z"
+  },
+  {
+    "_id": "prod-kit-45",
+    "name": "Presto! Washable Reusable Non-Woven Kitchen Towel Roll (Pack of 2)",
+    "slug": "presto-washable-reusable-non-woven-kitchen-towel-roll-pack-of-2",
+    "brand": "Presto!",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-45",
+    "description": "Ultra-absorbent tear-resistant bamboo/non-woven kitchen wipes (80 perforated sheets per roll) washable and reusable for spills and dishes.",
+    "images": [
+      "/products/Kitchen/imgi_304_71wkziBQHvL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg",
+      "/products/Kitchen/imgi_308_71cuiI4uE8L._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg",
+      "/products/Kitchen/imgi_380_71eyZN5sF9L._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 499,
+    "price": 329,
+    "discountPercentage": 34,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 51,
+    "warranty": "Quality Assured Genuine Consumable",
+    "features": [
+      "Genuine Presto! quality kitchenware curated by Kochuvila Agencies",
+      "Multicolor Pack finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Presto!"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Multicolor Pack"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-45"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "presto",
+      "multicolor-pack"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:44:00Z"
+  },
+  {
+    "_id": "prod-kit-46",
+    "name": "Microfiber Cushion Dish & Countertop Absorbent Drying Mat (Rose Pink)",
+    "slug": "microfiber-cushion-dish-countertop-absorbent-drying-mat-rose-pink",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-46",
+    "description": "Plush patterned microfiber countertop pad shields granite slabs from scratches while soaking excess water beneath drying plates.",
+    "images": [
+      "/products/Kitchen/imgi_312_71RPpOOhdrL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 499,
+    "price": 299,
+    "discountPercentage": 40,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 58,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Rose Pink finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Rose Pink"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-46"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "rose-pink"
+    ],
+    "isFeatured": false,
+    "isDeal": true,
+    "dealTag": "KITCHEN BESTSELLER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:45:00Z"
+  },
+  {
+    "_id": "prod-kit-47",
+    "name": "Single-Tier Matte Black Steel Dish & Cutlery Countertop Drainer Rack",
+    "slug": "single-tier-matte-black-steel-dish-cutlery-countertop-drainer-rack",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-47",
+    "description": "Compact countertop dish drying tray featuring integrated cutlery cup, plate dividers, and swivel water drain spout.",
+    "images": [
+      "/products/Kitchen/imgi_316_71khNNlRcNL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 1990,
+    "price": 1349,
+    "discountPercentage": 32,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 65,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Matte Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Matte Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-47"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "matte-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:46:00Z"
+  },
+  {
+    "_id": "prod-kit-48",
+    "name": "Tri-Ply Heavy-Base Stainless Steel Deep Stockpot with Glass Lid (3.5 L)",
+    "slug": "tri-ply-heavy-base-stainless-steel-deep-stockpot-with-glass-lid-3-5-l",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-48",
+    "description": "High-wall stainless steel casserole with thick encapsulated induction plate and sturdy cool-touch Bakelite ear handles.",
+    "images": [
+      "/products/Kitchen/imgi_320_61sdLiIzBfL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2490,
+    "price": 1749,
+    "discountPercentage": 30,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 72,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-48"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:47:00Z"
+  },
+  {
+    "_id": "prod-kit-49",
+    "name": "3-Piece Stainless Steel Deep Mixing, Batter & Serving Bowl Set",
+    "slug": "3-piece-stainless-steel-deep-mixing-batter-serving-bowl-set",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-49",
+    "description": "Nesting set of 3 heavy-gauge food-grade stainless bowls designed for baking prep, curd setting, and table serving.",
+    "images": [
+      "/products/Kitchen/imgi_324_415ABr86RxL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 1290,
+    "price": 849,
+    "discountPercentage": 34,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 79,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-49"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": true,
+    "dealTag": "KITCHEN BESTSELLER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:48:00Z"
+  },
+  {
+    "_id": "prod-kit-50",
+    "name": "Tri-Ply Stainless Steel Sauté Pan with Glass Lid & Bakelite Handle (24 cm)",
+    "slug": "tri-ply-stainless-steel-saut-pan-with-glass-lid-bakelite-handle-24-cm",
+    "brand": "Prestige",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-50",
+    "description": "Long ergonomic cool-touch handle plus opposite helper grip make tossing veggies, curries, and stir-fries effortless.",
+    "images": [
+      "/products/Kitchen/imgi_328_61oPy7i4lrL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2190,
+    "price": 1490,
+    "discountPercentage": 32,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 86,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Prestige quality kitchenware curated by Kochuvila Agencies",
+      "Silver & Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Prestige"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Silver & Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-50"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "prestige",
+      "silver-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:49:00Z"
+  },
+  {
+    "_id": "prod-kit-51",
+    "name": "2-Piece Stainless Steel Wide-Rim Cooking Tasla & Prep Basin Set",
+    "slug": "2-piece-stainless-steel-wide-rim-cooking-tasla-prep-basin-set",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-51",
+    "description": "Mirror-polished heavy-gauge stainless basins resistant to fruit acids, rust, and denting for everyday prep and marination.",
+    "images": [
+      "/products/Kitchen/imgi_332_61MS0JVBEyL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 1390,
+    "price": 899,
+    "discountPercentage": 35,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 93,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-51"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:50:00Z"
+  },
+  {
+    "_id": "prod-kit-52",
+    "name": "2-Piece Stainless Steel Frypan & Deep Kadai Combo with Red Handles",
+    "slug": "2-piece-stainless-steel-frypan-deep-kadai-combo-with-red-handles",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-52",
+    "description": "Coordinated stainless steel induction kadai & frypan twin pack sporting soft-grip heat-insulated crimson handles.",
+    "images": [
+      "/products/Kitchen/imgi_336_616hNzwg4OL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2390,
+    "price": 1649,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 100,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Silver & Crimson finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Silver & Crimson"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-52"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "silver-crimson"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:51:00Z"
+  },
+  {
+    "_id": "prod-kit-53",
+    "name": "2-Tier Matte Black Expandable Microwave Oven & Kitchen Appliance Stand",
+    "slug": "2-tier-matte-black-expandable-microwave-oven-kitchen-appliance-stand",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-53",
+    "description": "Heavy carbon-steel countertop shelf raises microwaves safely while adding upper storage hooks and shelf space for spice jars and toasters.",
+    "images": [
+      "/products/Kitchen/imgi_340_71TWHO89waL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2690,
+    "price": 1890,
+    "discountPercentage": 30,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Matte Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Matte Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-53"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "matte-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:52:00Z"
+  },
+  {
+    "_id": "prod-kit-54",
+    "name": "Black Granite Non-Stick Deep Appam & Biryani Kadai with Glass Lid (26 cm)",
+    "slug": "black-granite-non-stick-deep-appam-biryani-kadai-with-glass-lid-26-cm",
+    "brand": "Prestige",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-54",
+    "description": "Thick forged base with dual Bakelite side handles and high-visibility vented lid built for Kerala style curries and appam.",
+    "images": [
+      "/products/Kitchen/imgi_344_714zueDOYAL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2095,
+    "price": 1390,
+    "discountPercentage": 34,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 114,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Prestige quality kitchenware curated by Kochuvila Agencies",
+      "Matte Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Prestige"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Matte Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-54"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "prestige",
+      "matte-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:53:00Z"
+  },
+  {
+    "_id": "prod-kit-55",
+    "name": "3-Tier Rolling Metal Kitchen Onion, Potato & Pantry Storage Trolley",
+    "slug": "3-tier-rolling-metal-kitchen-onion-potato-pantry-storage-trolley",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-55",
+    "description": "Ventilated wire mesh rolling cart with lockable swivel caster wheels slides effortlessly under counters or pantry corners.",
+    "images": [
+      "/products/Kitchen/imgi_348_81v73N9NKIL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2990,
+    "price": 2190,
+    "discountPercentage": 27,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 121,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Matte Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Matte Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-55"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "matte-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:54:00Z"
+  },
+  {
+    "_id": "prod-kit-56",
+    "name": "Foldable Steel Wire Vegetable & Pantry Storage Basket (Pearl White)",
+    "slug": "foldable-steel-wire-vegetable-pantry-storage-basket-pearl-white",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-56",
+    "description": "Powder-coated heavy wire organizer basket with integrated carry handles ideal for refrigerator shelves, pantry racks, or sinks.",
+    "images": [
+      "/products/Kitchen/imgi_352_71ITLYcqKoL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 799,
+    "price": 499,
+    "discountPercentage": 38,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 33,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Pearl White finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Pearl White"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-56"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "pearl-white"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:55:00Z"
+  },
+  {
+    "_id": "prod-kit-57",
+    "name": "6-Piece Family Black Granite Non-Stick Cookware & Utensil Complete Set",
+    "slug": "6-piece-family-black-granite-non-stick-cookware-utensil-complete-set",
+    "brand": "Pigeon",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-57",
+    "description": "Includes covered kadai, frypan, flat tawa, mini tadka pan, and twin slotted nylon turners for complete everyday cooking.",
+    "images": [
+      "/products/Kitchen/imgi_360_71bpekv4+IL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 4990,
+    "price": 3490,
+    "discountPercentage": 30,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 40,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Pigeon quality kitchenware curated by Kochuvila Agencies",
+      "Obsidian Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Pigeon"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Obsidian Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-57"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "pigeon",
+      "obsidian-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:56:00Z"
+  },
+  {
+    "_id": "prod-kit-58",
+    "name": "Vinod 8-Piece Luxury Stainless Steel Sandwich-Bottom Cookware & Ladle Set",
+    "slug": "vinod-8-piece-luxury-stainless-steel-sandwich-bottom-cookware-ladle-set",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-58",
+    "description": "Flagship wedding & home-upgrade cookware collection with covered casseroles, kadai, frypan, saucepot, and stainless serving ladles.",
+    "images": [
+      "/products/Kitchen/imgi_364_71ivimf3ngL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 6990,
+    "price": 4890,
+    "discountPercentage": 30,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 47,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-58"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:57:00Z"
+  },
+  {
+    "_id": "prod-kit-59",
+    "name": "Presto! Concentrated Lime Fresh Dishwash Gel Pouch Refill (2 Litre)",
+    "slug": "presto-concentrated-lime-fresh-dishwash-gel-pouch-refill-2-litre",
+    "brand": "Presto!",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-59",
+    "description": "Concentrated grease-cutting lime gel leaves glassware and cookware squeaky clean without abrasive residue or harshness on hands.",
+    "images": [
+      "/products/Kitchen/imgi_368_71hKr7k+58L._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 420,
+    "price": 289,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 54,
+    "warranty": "Quality Assured Genuine Consumable",
+    "features": [
+      "Genuine Presto! quality kitchenware curated by Kochuvila Agencies",
+      "Yellow / Lime finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Presto!"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Yellow / Lime"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-59"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "presto",
+      "yellow-lime"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:58:00Z"
+  },
+  {
+    "_id": "prod-kit-60",
+    "name": "4-Tier Space-Saving Countertop Spice, Oil Bottle & Chopper Stand (Black)",
+    "slug": "4-tier-space-saving-countertop-spice-oil-bottle-chopper-stand-black",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-60",
+    "description": "Tall slim-footprint steel rack fits cleanly beside stoves to organize tall oil dispensers, masala tins, cutting boards, and utensils.",
+    "images": [
+      "/products/Kitchen/imgi_372_71jXOusiNqL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2490,
+    "price": 1690,
+    "discountPercentage": 32,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 61,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Matte Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Matte Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-60"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "matte-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:59:00Z"
+  },
+  {
+    "_id": "prod-kit-61",
+    "name": "Pre-Seasoned Heavy Cast Iron Flat Roti & Dosa Tawa (28 cm)",
+    "slug": "pre-seasoned-heavy-cast-iron-flat-roti-dosa-tawa-28-cm",
+    "brand": "Hawkins",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-61",
+    "description": "100% pure toxic-free cast iron tawa retains intense uniform heat for crisp traditional dosas and phulkas while boosting dietary iron.",
+    "images": [
+      "/products/Kitchen/imgi_376_71bHYFW1TmL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 1890,
+    "price": 1290,
+    "discountPercentage": 32,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 68,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Hawkins quality kitchenware curated by Kochuvila Agencies",
+      "Matte Iron finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Hawkins"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Matte Iron"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-61"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "hawkins",
+      "matte-iron"
+    ],
+    "isFeatured": false,
+    "isDeal": true,
+    "dealTag": "KITCHEN BESTSELLER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:00:00Z"
+  },
+  {
+    "_id": "prod-kit-62",
+    "name": "Pre-Seasoned 3-Piece Heavy Cast Iron Cookware Combo Set",
+    "slug": "pre-seasoned-3-piece-heavy-cast-iron-cookware-combo-set",
+    "brand": "Hawkins",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-62",
+    "description": "Heritage cast iron trio pairing a 28 cm flat dosa tawa, deep kadai, and skillet with silicone handle sleeve & wooden spatula.",
+    "images": [
+      "/products/Kitchen/imgi_384_81SSzTKenGL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 4490,
+    "price": 3190,
+    "discountPercentage": 29,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 75,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Hawkins quality kitchenware curated by Kochuvila Agencies",
+      "Matte Iron finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Hawkins"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Matte Iron"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-62"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "hawkins",
+      "matte-iron"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:01:00Z"
+  },
+  {
+    "_id": "prod-kit-63",
+    "name": "5-Piece Graduated Stainless Steel Belly Patila Storage Vessel Set",
+    "slug": "5-piece-graduated-stainless-steel-belly-patila-storage-vessel-set",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-63",
+    "description": "Traditional belly-profile stainless steel storage & boiling topes complete with tight-fitting steel lids from 500 ml to 2.5 L.",
+    "images": [
+      "/products/Kitchen/imgi_388_71qJi9D+wvL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2290,
+    "price": 1590,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 82,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-63"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:02:00Z"
+  },
+  {
+    "_id": "prod-kit-64",
+    "name": "Prestige Svachh Tri-Ply Stainless Steel Deep Kadai with Trivet Mat (24 cm)",
+    "slug": "prestige-svachh-tri-ply-stainless-steel-deep-kadai-with-trivet-mat-24-cm",
+    "brand": "Prestige",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-64",
+    "description": "Heavy triple-layer SAS kadai packaged with a toughened glass steam-release lid and heat-resistant silicone counter trivet.",
+    "images": [
+      "/products/Kitchen/imgi_392_81FJV0vPDBL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 2495,
+    "price": 1790,
+    "discountPercentage": 28,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 89,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Prestige quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Prestige"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-64"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "prestige",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:03:00Z"
+  },
+  {
+    "_id": "prod-kit-65",
+    "name": "Traditional Heavy-Gauge Cast Iron Crispy Golden Dosa Tawa (30 cm)",
+    "slug": "traditional-heavy-gauge-cast-iron-crispy-golden-dosa-tawa-30-cm",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-65",
+    "description": "Extra-thick cast iron cooking griddle with ergonomic wooden grip delivers authentic Kerala restaurant-style crispy roast dosas.",
+    "images": [
+      "/products/Kitchen/imgi_396_81BHcfqSapL._AC_UL960_FMwebp_QL65_AIweblab1378949,T1_.jpg"
+    ],
+    "mrp": 1690,
+    "price": 1149,
+    "discountPercentage": 32,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 96,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Seasoned Iron finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Seasoned Iron"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-65"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "seasoned-iron"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:04:00Z"
+  },
+  {
+    "_id": "prod-kit-66",
+    "name": "Twin Stainless Steel Ergonomic Vegetable, Potato & Mango Y-Peeler Set",
+    "slug": "twin-stainless-steel-ergonomic-vegetable-potato-mango-y-peeler-set",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-66",
+    "description": "Ultra-sharp swiveling Japanese stainless blades peel potatoes, carrots, gourds, and raw mangoes smoothly with minimal wastage.",
+    "images": [
+      "/products/Kitchen/imgi_447_71bOYK7FIuL._AC_SX416_CB1169409_QL70_.jpg"
+    ],
+    "mrp": 399,
+    "price": 229,
+    "discountPercentage": 43,
+    "stock": 25,
+    "rating": 4.6,
+    "reviewCount": 103,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Crimson & Black finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Crimson & Black"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-66"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "crimson-black"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:05:00Z"
+  },
+  {
+    "_id": "prod-kit-67",
+    "name": "SmartChoice 304 Stainless Steel Chopping Board with Dual-Lip Counter Edge",
+    "slug": "smartchoice-304-stainless-steel-chopping-board-with-dual-lip-counter-edge",
+    "brand": "SmartChoice",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-67",
+    "description": "Hygienic heavy-duty food-grade 304 stainless steel cutting board (16.3 x 11.4 in) with anti-slip corners and counter edge lip that locks securely during chopping.",
+    "images": [
+      "/products/Kitchen/imgi_449_81+A30FQSGL._AC_SX416_CB1169409_QL70_.jpg",
+      "/products/Kitchen/imgi_448_71XxvhaCwYL._AC_SX416_CB1169409_QL70_.jpg"
+    ],
+    "mrp": 1399,
+    "price": 899,
+    "discountPercentage": 36,
+    "stock": 25,
+    "rating": 4.7,
+    "reviewCount": 110,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine SmartChoice quality kitchenware curated by Kochuvila Agencies",
+      "Brushed Steel finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "SmartChoice"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Brushed Steel"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-67"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "smartchoice",
+      "brushed-steel"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "dealTag": "KITCHEN BESTSELLER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:06:00Z"
+  },
+  {
+    "_id": "prod-kit-68",
+    "name": "Tri-Ply Stainless Steel Stockpot & Casserole Vessel with Lid (4 Litre)",
+    "slug": "tri-ply-stainless-steel-stockpot-casserole-vessel-with-lid-4-litre",
+    "brand": "Vinod",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-68",
+    "description": "Straight-wall 4-litre stainless steel stockpot built for soups, pasta, sambar, and biryanis on gas, halogen, and induction stoves.",
+    "images": [
+      "/products/Kitchen/imgi_450_91QW84xlAqL._AC_SX644_CB1169409_QL70_.jpg",
+      "/products/Kitchen/imgi_451_815APTWEk5L._AC_SX644_CB1169409_QL70_.jpg"
+    ],
+    "mrp": 2590,
+    "price": 1790,
+    "discountPercentage": 31,
+    "stock": 25,
+    "rating": 4.8,
+    "reviewCount": 117,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Vinod quality kitchenware curated by Kochuvila Agencies",
+      "Mirror Silver finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Vinod"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Mirror Silver"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-68"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "vinod",
+      "mirror-silver"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:07:00Z"
+  },
+  {
+    "_id": "prod-kit-69",
+    "name": "5-Piece Heat-Resistant Silicone & Wood Handle Non-Stick Utensil Set",
+    "slug": "5-piece-heat-resistant-silicone-wood-handle-non-stick-utensil-set",
+    "brand": "Kochuvila Home",
+    "category": "appliances",
+    "subcategory": "kitchen-appliances",
+    "sku": "KCH-KIT-69",
+    "description": "Complete 5-piece set (ladle, slotted turner, solid spoon, slotted spoon, pasta/whisking tool) featuring non-scratch silicone heads safe for granite & Teflon pans.",
+    "images": [
+      "/products/Kitchen/imgi_55_41xdmivjTrL._AC_SR250,250_QL65_.jpg",
+      "/products/Kitchen/imgi_56_41nZXcBZspL._AC_SR250,250_QL65_.jpg",
+      "/products/Kitchen/imgi_57_517m6-0D0LL._AC_SR250,250_QL65_.jpg"
+    ],
+    "mrp": 1199,
+    "price": 749,
+    "discountPercentage": 38,
+    "stock": 25,
+    "rating": 4.5,
+    "reviewCount": 29,
+    "warranty": "2 Years Manufacturer / Store Warranty",
+    "features": [
+      "Genuine Kochuvila Home quality kitchenware curated by Kochuvila Agencies",
+      "Charcoal & Wood finish crafted for durable everyday Indian kitchen performance",
+      "Food-grade, easy-to-clean construction designed for daily use",
+      "Prompt doorstep delivery from Pangode & Kallara showrooms across Kerala"
+    ],
+    "specifications": [
+      {
+        "groupName": "Product Details",
+        "items": [
+          {
+            "key": "Brand",
+            "value": "Kochuvila Home"
+          },
+          {
+            "key": "Category",
+            "value": "Kitchen Utensils & Cookware"
+          },
+          {
+            "key": "Color / Finish",
+            "value": "Charcoal & Wood"
+          },
+          {
+            "key": "Item Code",
+            "value": "KCH-KIT-69"
+          }
+        ]
+      }
+    ],
+    "deliveryInfo": "Dispatched within 24 hours across Trivandrum and Kerala.",
+    "tags": [
+      "kitchen",
+      "kitchen-utensils",
+      "cookware",
+      "kochuvila-home",
+      "charcoal-wood"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-11T16:08:00Z"
+  },
+
   // --- FURNITURE (16 items) ---
   {
     _id: 'prod-furn-01',
@@ -2748,7 +7055,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-SOF-TEAK-311',
     description: 'Handcrafted from seasoned Grade-A plantation teak wood with rich natural grain finish. Includes one 3-seater sofa and two comfortable armchairs with high density 40D foam cushioning wrapped in premium textured beige upholstery.',
     images: [
-            "/products/Whirlpool/Refrigerator/imgi_136_NEO-SP278-PRM-Wine-Velvet-2s_Front.jpg"
+      "/products/furniture/imgi_24_shopping.webp",
+      "/products/furniture/imgi_34_shopping.webp"
       ],
     mrp: 78000,
     price: 54990,
@@ -2804,7 +7112,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-SOF-LSHP-CHR',
     description: 'Designed for spacious luxury living. Features a deep chaise lounge, multi-position headrests, pocket spring seating foundation, and durable pet-friendly charcoal fabric that resists spills.',
     images: [
-            "/products/Whirlpool/Refrigerator/imgi_139_NEO-SP278-PRM-Sapphire-Velvet-2s_Front.jpg"
+      "/products/furniture/imgi_47_shopping.webp",
+      "/products/furniture/imgi_44_shopping.webp"
       ],
     mrp: 64990,
     price: 44990,
@@ -2850,7 +7159,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-SOF-CHEST-BLU',
     description: 'Timeless British tufted button styling meets opulent royal sapphire velvet. Deep diamond buttoning, scrolled armrests, and turned solid wood legs elevate any luxury drawing room.',
     images: [
-            "/products/Whirlpool/Refrigerator/imgi_146_NEO-SP278-PRM-SAPPHIRE-SILK-2S-_Front.jpg"
+      "/products/furniture/imgi_100_shopping.webp",
+      "/products/furniture/imgi_45_shopping.webp"
       ],
     mrp: 49990,
     price: 34990,
@@ -2895,7 +7205,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-BED-KING-SHSH',
     description: 'Crafted from authentic Indian Rosewood (Sheesham) with captivating natural wood grain figures. Features a tall architectural slatted headboard and dual deep under-bed storage boxes with smooth sliding lids.',
     images: [
-            "/products/Whirlpool/Refrigerator/imgi_147_NEO-SP278-PRM-WINE-SILK-2S-_Front.jpg"
+      "/Category for smaller device/Beds or matttresses.webp",
+      "/banners/Laptop/MATTRESSES.jpg"
       ],
     mrp: 58000,
     price: 39990,
@@ -2942,7 +7253,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-BED-QUN-HYD',
     description: 'Effortless hydraulic gas lift struts allow single-handed opening of the entire under-bed storage compartment without moving the mattress. Padded headboard with warm cream fabric.',
     images: [
-            "/products/Whirlpool/Refrigerator/imgi_194_NEO-SP278-PRM-WINE-ROSE-2S--Y_OPS.jpg"
+      "/Category for smaller device/Beds or matttresses.webp",
+      "/banners/Laptop/MATTRESSES.jpg"
       ],
     mrp: 46990,
     price: 31990,
@@ -2986,7 +7298,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'SLP-MAT-KING-8IN',
     description: 'Recommended by orthopedic spine specialists. Engineered with Impressions Memory Foam that contours to your body pressure points and Resitec high resilience core that prevents sagging while aligning the spine naturally.',
     images: [
-            "/products/Whirlpool/Refrigerator/imgi_135_IFPRO-INV-CNV-278-GRAVITY-BLACK-2S-_OPS.jpg"
+      "/banners/Laptop/MATTRESSES.jpg",
+      "/Category for smaller device/Beds or matttresses.webp"
       ],
     mrp: 32490,
     price: 23990,
@@ -3031,7 +7344,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'KUR-MAT-QUN-6IN',
     description: 'The natural breathability of high density rubberized natural coir combined with soft pressure-relieving memory foam. Ideal for humid tropical climates with optimal airflow.',
     images: [
-            "/products/Whirlpool/Refrigerator/imgi_131_IFPRO-INV-CNV-355-GRAVITY-BLACK-2S-_Front.jpg"
+      "/banners/Laptop/MATTRESSES.jpg",
+      "/Category for smaller device/Beds or matttresses.webp"
       ],
     mrp: 24990,
     price: 17990,
@@ -3120,7 +7434,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-DIN-GLAS-4S',
     description: 'Sleek and airy modern design for compact apartments. Features 10mm thermally toughened shatterproof frosted glass top, rust-resistant powder coated metal legs, and 4 matching ergonomic mid-century chairs.',
     images: [
-            "/products/Whirlpool/Refrigerator/imgi_153_IFPRO-INV-CNV-375GD-CRYSTAL-BLACK-2S--Y_OPS.jpg"
+      "/products/furniture/imgi_31_shopping.webp",
+      "/products/furniture/imgi_33_shopping.webp"
       ],
     mrp: 32990,
     price: 21990,
@@ -3212,7 +7527,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-WRD-3DR-WHT',
     description: 'Bright modern Scandinavian styling with frosty white panels and warm oak accents. Optimized interior layout includes hanging rail, 4 spacious shelves, and external drawers for daily essentials.',
     images: [
-            "/products/Samsung/Washing Machine/imgi_130_in-dryer-df60r8600cgsc-df60r8600cg-tl-thumb-355267146.png"
+      "/products/furniture/imgi_27_shopping.webp",
+      "/products/furniture/imgi_96_shopping.webp"
       ],
     mrp: 34990,
     price: 23990,
@@ -3256,7 +7572,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-TVU-SHSH-65',
     description: 'Sleek wall-mounted media console handcrafted from pure Sheesham wood. Features 2 drop-down acoustic fabric doors for set-top boxes, 2 deep drawers for gaming remotes, and smart cable pass-through conduits.',
     images: [
-            "/products/Samsung/Television/imgi_100_in-uhd-u8000h-585318-ua43u8400hulxl-thumb-551742221.png"
+      "/banners/Laptop/FURNITURE FINAL.jpg",
+      "/products/furniture/imgi_30_shopping.webp"
       ],
     mrp: 27990,
     price: 18990,
@@ -3391,7 +7708,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-TBL-NEST-GLD',
     description: 'A glamorous two-piece nesting coffee table duo. Large round table nests over the smaller table for versatile living room layouts. Features scratch-resistant Carrara marble patterned tops and electrostatic coated gold metal rims.',
     images: [
-            "/products/Whirlpool/Refrigerator/imgi_157_IFPRO-INV-CNV-375GD-Blue-Opal-2S--Y_OPS.jpg"
+      "/products/furniture/imgi_26_shopping.webp"
       ],
     mrp: 19990,
     price: 13490,
@@ -3436,7 +7753,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-OUT-ACAC-3P',
     description: 'Weather-resistant solid acacia wood outdoor set consisting of a round folding table and 2 folding slatted chairs. Perfect for Kerala verandas, sit-outs and breezy balconies.',
     images: [
-            "/products/Whirlpool/Refrigerator/imgi_126_NEO-SP278-PRM-IMPERIAL-STEEL-2S--TL-01.jpg"
+      "/products/furniture/imgi_111_shopping.webp",
+      "/products/furniture/imgi_33_shopping.webp"
       ],
     mrp: 14990,
     price: 9990,
@@ -6893,6 +11211,2199 @@ export const SAMPLE_PRODUCTS: Product[] = [
     "inStock": true,
     "createdAt": "2026-11-28T12:00:00.000Z",
     "updatedAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "_id": "prod-furn-17",
+    "name": "Nordic Oatmeal Linen 3-Seater Sofa with Deep Cushions",
+    "slug": "nordic-oatmeal-linen-3-seater-sofa",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-SOF-OAT-3S",
+    "description": "Generously proportioned 3-seater fabric sofa wrapped in breathable oatmeal-toned Belgian linen weave with supportive lumbar bolsters and a kiln-dried hardwood inner frame.",
+    "images": [
+      "/products/furniture/imgi_29_shopping.webp"
+    ],
+    "mrp": 48990,
+    "price": 34990,
+    "discountPercentage": 29,
+    "stock": 9,
+    "rating": 4.8,
+    "reviewCount": 44,
+    "capacity": "3-Seater Living Sofa",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Kiln-dried solid hardwood internal chassis",
+      "High-resilience 40D foam seat cushions",
+      "Removable zippered cushion covers",
+      "Includes matching lumbar bolster pillow"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Kiln-Dried Hardwood & Oatmeal Textured Linen"
+          },
+          {
+            "key": "Dimensions",
+            "value": "215 x 92 x 82 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "215 x 92 x 82 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "sofa",
+      "3-seater",
+      "linen",
+      "living-room"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T00:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-18",
+    "name": "Classic Solid Mahogany 3-Seater Heritage Wooden Sofa",
+    "slug": "classic-solid-mahogany-3-seater-heritage-wooden-sofa",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-SOF-MAH-3S",
+    "description": "Traditional Kerala drawing room 3-seater crafted in rich mahogany-stained solid hardwood with clean boxy armrests and firm cream cushioned seating.",
+    "images": [
+      "/products/furniture/imgi_34_shopping.webp"
+    ],
+    "mrp": 42990,
+    "price": 31490,
+    "discountPercentage": 27,
+    "stock": 7,
+    "rating": 4.7,
+    "reviewCount": 52,
+    "capacity": "3-Seater Solid Wood Sofa",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Termite-treated seasoned hardwood frame",
+      "Glossy mahogany lacquer finish",
+      "Replaceable high-density cream cushions",
+      "Anti-scratch nylon floor glides"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Seasoned Hardwood & Cream Fabric"
+          },
+          {
+            "key": "Dimensions",
+            "value": "198 x 82 x 80 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "198 x 82 x 80 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "wooden-sofa",
+      "3-seater",
+      "heritage",
+      "mahogany"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T01:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-19",
+    "name": "CurveCraft Boucle Wrap-Back 3-Seater Sofa with Teak Trim Base",
+    "slug": "curvecraft-boucle-wrap-back-3-seater-sofa",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-SOF-BCL-3S",
+    "description": "Architectural rounded wrap-back silhouette trimmed along the sculpted wooden plinth base and upholstered in tactile cream boucle.",
+    "images": [
+      "/products/furniture/imgi_35_shopping.webp"
+    ],
+    "mrp": 56990,
+    "price": 42990,
+    "discountPercentage": 25,
+    "stock": 6,
+    "rating": 4.9,
+    "reviewCount": 29,
+    "capacity": "3-Seater Designer Sofa",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Wrap-around ergonomic backrest curve",
+      "Exposed solid timber lower apron & tapered legs",
+      "Pocket-spring + multi-layer foam comfort",
+      "Stain-resistant ivory boucle weave"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Solid Teak Trim & Ivory Boucle Fabric"
+          },
+          {
+            "key": "Dimensions",
+            "value": "220 x 90 x 78 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "220 x 90 x 78 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "boucle",
+      "designer-sofa",
+      "3-seater"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T01:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-20",
+    "name": "TimberEdge Curved Wood-Trim 3-Seater Sofa (Saddle Brown & Cream)",
+    "slug": "timberedge-wood-trim-3-seater-sofa-saddle-brown",
+    "brand": "Nilkamal",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-SOF-TE-BRN",
+    "description": "Contemporary two-tone 3-seater sofa combining a warm saddle-brown leatherette outer shell, carved solid timber base cradle, and soft cream seat cushions.",
+    "images": [
+      "/products/furniture/imgi_42_shopping.webp"
+    ],
+    "mrp": 52990,
+    "price": 38990,
+    "discountPercentage": 26,
+    "stock": 8,
+    "rating": 4.8,
+    "reviewCount": 36,
+    "capacity": "3-Seater Sofa",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Continuous carved walnut-finish wood cradle base",
+      "Soft wipe-clean upholstery",
+      "Wide rounded armrests for lounge comfort"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Engineered Hardwood & Two-Tone Upholstery"
+          },
+          {
+            "key": "Dimensions",
+            "value": "210 x 88 x 79 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "210 x 88 x 79 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "sofa",
+      "two-tone",
+      "brown",
+      "cream"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T02:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-21",
+    "name": "TimberEdge Curved Wood-Trim 3-Seater Sofa (Sage Mint Green)",
+    "slug": "timberedge-wood-trim-3-seater-sofa-sage-green",
+    "brand": "Nilkamal",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-SOF-TE-SGE",
+    "description": "Fresh sage-mint and ivory edition of the TimberEdge wood-cradled 3-seater sofa designed for airy coastal Kerala living rooms.",
+    "images": [
+      "/products/furniture/imgi_48_shopping.webp"
+    ],
+    "mrp": 52990,
+    "price": 38990,
+    "discountPercentage": 26,
+    "stock": 6,
+    "rating": 4.8,
+    "reviewCount": 24,
+    "capacity": "3-Seater Sofa",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Sage mint outer shell with cream seat cushions",
+      "Curved walnut-toned solid wood underframe",
+      "Easy-clean upholstery"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Hardwood Frame & Velvet-Touch Fabric"
+          },
+          {
+            "key": "Dimensions",
+            "value": "210 x 88 x 79 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "210 x 88 x 79 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "sofa",
+      "sage-green",
+      "wood-trim"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T02:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-22",
+    "name": "Metro Track-Arm 3-Seater Plush Fabric Sofa (Stone Grey)",
+    "slug": "metro-track-arm-3-seater-fabric-sofa-grey",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-SOF-MET-GRY",
+    "description": "Clean-lined urban track-arm 3-seater with thick boxed cushions and plush bolster throws in versatile stone grey.",
+    "images": [
+      "/products/furniture/imgi_44_shopping.webp"
+    ],
+    "mrp": 41990,
+    "price": 29990,
+    "discountPercentage": 29,
+    "stock": 11,
+    "rating": 4.6,
+    "reviewCount": 61,
+    "capacity": "3-Seater Family Sofa",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Deep sink-in triple back cushions",
+      "Sturdy rubberwood legs",
+      "Includes 2 matching throw pillows"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Hardwood Core & Heavy-Weave Grey Fabric"
+          },
+          {
+            "key": "Dimensions",
+            "value": "204 x 86 x 84 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "204 x 86 x 84 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "sofa",
+      "grey",
+      "family-sofa"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T03:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-23",
+    "name": "Vertical-Channel Velvet 3-Seater Statement Sofa (Burnt Terracotta)",
+    "slug": "vertical-channel-velvet-3-seater-sofa-terracotta",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-SOF-TER-3S",
+    "description": "Glamorous low-profile tuxedo sofa upholstered in rich burnt terracotta velvet with fluted vertical channeling and brushed brass legs.",
+    "images": [
+      "/products/furniture/imgi_45_shopping.webp"
+    ],
+    "mrp": 54990,
+    "price": 41990,
+    "discountPercentage": 24,
+    "stock": 5,
+    "rating": 4.9,
+    "reviewCount": 19,
+    "capacity": "3-Seater Velvet Sofa",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Fine vertical fluted backrest detailing",
+      "High-grade performance terracotta velvet",
+      "Brushed gold metallic tapered legs"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Hardwood Frame & Performance Velvet"
+          },
+          {
+            "key": "Dimensions",
+            "value": "218 x 89 x 74 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "218 x 89 x 74 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "velvet-sofa",
+      "terracotta",
+      "gold-legs"
+    ],
+    "isFeatured": false,
+    "isDeal": true,
+    "dealTag": "DESIGNER PICK",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T03:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-24",
+    "name": "Minimalist Plinth-Base 3-Seater Linen Sofa (Sand Beige)",
+    "slug": "minimalist-plinth-base-3-seater-linen-sofa",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-SOF-PLN-BGE",
+    "description": "Crisp minimalist 3-seater featuring slim tailored armrests, firm bench-style cushions, and an exposed solid teak plinth apron.",
+    "images": [
+      "/products/furniture/imgi_50_shopping.webp"
+    ],
+    "mrp": 45990,
+    "price": 33490,
+    "discountPercentage": 27,
+    "stock": 8,
+    "rating": 4.7,
+    "reviewCount": 31,
+    "capacity": "3-Seater Linen Sofa",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Low-profile solid teak plinth base",
+      "Crumb-free removable 3-cushion layout",
+      "Breathable sand beige linen"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Teak Finish Hardwood & Sand Linen"
+          },
+          {
+            "key": "Dimensions",
+            "value": "208 x 85 x 78 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "208 x 85 x 78 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "minimalist-sofa",
+      "beige",
+      "linen"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T04:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-25",
+    "name": "Plush Pillow-Arm 3-Seater Micro-Velvet Sofa (Cognac Tan)",
+    "slug": "plush-pillow-arm-3-seater-micro-velvet-sofa-tan",
+    "brand": "Nilkamal",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-SOF-PIL-TAN",
+    "description": "Ultra-cozy low-slouch 3-seater with rounded pillow armrests and plush cognac-tan upholstery crafted for movie nights.",
+    "images": [
+      "/products/furniture/imgi_51_shopping.webp"
+    ],
+    "mrp": 47990,
+    "price": 35990,
+    "discountPercentage": 25,
+    "stock": 7,
+    "rating": 4.8,
+    "reviewCount": 27,
+    "capacity": "3-Seater Lounge Sofa",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Rounded pillow-style padded arms",
+      "Super-soft micro-suede velvet finish",
+      "Deep pocket coil comfort"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Hardwood Frame & Micro-Velvet"
+          },
+          {
+            "key": "Dimensions",
+            "value": "212 x 94 x 76 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "212 x 94 x 76 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "sofa",
+      "cognac-tan",
+      "pillow-arm"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T04:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-26",
+    "name": "CloudRest Single-Seater Manual Fabric Recliner Chair (Oatmeal)",
+    "slug": "cloudrest-single-seater-manual-recliner-oatmeal",
+    "brand": "Sleepwell",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-REC-OAT-1S",
+    "description": "Ergonomic 1-seater manual recliner with dual-density plush headrest, side pull latch, and extending footrest for zero-gravity relaxation.",
+    "images": [
+      "/products/furniture/imgi_38_shopping.webp"
+    ],
+    "mrp": 29990,
+    "price": 21490,
+    "discountPercentage": 28,
+    "stock": 10,
+    "rating": 4.8,
+    "reviewCount": 63,
+    "capacity": "1-Seater Recliner (Up to 135°)",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "3-position smooth manual recline mechanism",
+      "Full-extend padded legrest",
+      "Breathable soft-woven oatmeal fabric"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Alloy Recline Chassis & Woven Fabric"
+          },
+          {
+            "key": "Dimensions",
+            "value": "94 x 96 x 102 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "94 x 96 x 102 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "recliner",
+      "1-seater",
+      "lounge-chair"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "dealTag": "TOP RECLINER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T05:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-27",
+    "name": "Executive Swivel Rocker Leatherette Recliner (Warm Taupe)",
+    "slug": "executive-swivel-rocker-leatherette-recliner-taupe",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-REC-TPE-1S",
+    "description": "Full-featured single-seater power-style rocker recliner with push-button side control, lumbar cradle pillow, and spill-resistant leatherette upholstery.",
+    "images": [
+      "/products/furniture/imgi_43_shopping.webp"
+    ],
+    "mrp": 36990,
+    "price": 26990,
+    "discountPercentage": 27,
+    "stock": 6,
+    "rating": 4.8,
+    "reviewCount": 41,
+    "capacity": "1-Seater Power/Push Recliner",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Side control recline & USB port convenience",
+      "Wide wing headrest & stitched lumbar support",
+      "Easy-wipe caramel taupe leatherette"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Heavy-Duty Steel Mechanism & Faux Leather"
+          },
+          {
+            "key": "Dimensions",
+            "value": "98 x 98 x 104 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "98 x 98 x 104 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "recliner",
+      "rocker-recliner",
+      "leatherette"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T05:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-28",
+    "name": "Rattan-Plinth Upholstered Daybed Diwan Chaise with Bolster (Olive Moss)",
+    "slug": "rattan-plinth-upholstered-daybed-chaise-olive-moss",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-DAY-OLV-01",
+    "description": "Sculptural modern diwan daybed resting on curved cane-rattan pedestal bases, finished in calming olive moss upholstery with a cylindrical bolster pillow.",
+    "images": [
+      "/products/furniture/imgi_17_shopping.webp",
+      "/products/furniture/imgi_18_shopping.webp"
+    ],
+    "mrp": 34990,
+    "price": 25990,
+    "discountPercentage": 26,
+    "stock": 5,
+    "rating": 4.9,
+    "reviewCount": 22,
+    "capacity": "Multi-Purpose Daybed / Diwan",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Natural woven cane pedestal base pillars",
+      "Matching cylindrical roll bolster included",
+      "Ideal for bay windows, living halls & bedrooms"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Teak, Woven Cane & Velvet-Linen"
+          },
+          {
+            "key": "Dimensions",
+            "value": "185 x 78 x 62 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "185 x 78 x 62 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "daybed",
+      "diwan",
+      "chaise",
+      "rattan"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T06:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-29",
+    "name": "Ribbed Wingback Cream Velvet Accent Chair with Gold Metal Legs",
+    "slug": "ribbed-wingback-cream-velvet-accent-chair",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-WNG-CRM",
+    "description": "Chic vertical-channeled accent armchair upholstered in soft ivory velvet with brushed brass legs — perfect for living corners or bedrooms.",
+    "images": [
+      "/products/furniture/imgi_5_default.webp",
+      "/products/furniture/imgi_7_shopping.webp"
+    ],
+    "mrp": 16990,
+    "price": 11490,
+    "discountPercentage": 32,
+    "stock": 14,
+    "rating": 4.8,
+    "reviewCount": 48,
+    "capacity": "1-Seater Accent Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Vertical channeled high backrest",
+      "Slender gold-plated steel legs",
+      "Padded sloping armrests"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Steel Legs & Ivory Velvet"
+          },
+          {
+            "key": "Dimensions",
+            "value": "68 x 66 x 84 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "68 x 66 x 84 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "accent-chair",
+      "cream",
+      "velvet"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T06:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-30",
+    "name": "Nordic Solid Oak Framed Boucle Lounge Armchair (Natural Beige)",
+    "slug": "nordic-solid-oak-boucle-lounge-armchair-beige",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-OAK-BGE",
+    "description": "Low-slung Scandinavian reading armchair pairing an exposed white oak timber frame with chunky, cushioned armrests and tactile boucle fabric.",
+    "images": [
+      "/products/furniture/imgi_8_default.webp",
+      "/products/furniture/imgi_9_shopping.webp"
+    ],
+    "mrp": 22990,
+    "price": 16490,
+    "discountPercentage": 28,
+    "stock": 9,
+    "rating": 4.8,
+    "reviewCount": 33,
+    "capacity": "1-Seater Reading Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Exposed solid oak dowels and armrests",
+      "Thick removable seat & back cushions",
+      "Wrap-over padded arm bolsters"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Solid Oak & Natural Boucle"
+          },
+          {
+            "key": "Dimensions",
+            "value": "78 x 80 x 76 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "78 x 80 x 76 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "armchair",
+      "oak",
+      "reading-chair"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T07:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-31",
+    "name": "Puffed Channel-Back Two-Tone Lounge Armchair (Espresso & Taupe)",
+    "slug": "puffed-channel-back-lounge-armchair-taupe",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-PUF-TPE",
+    "description": "Plush tufted segment accent chair featuring draped taupe roll arms over a deep espresso leatherette base and solid dark wood frame.",
+    "images": [
+      "/products/furniture/imgi_10_default.webp",
+      "/products/furniture/imgi_11_shopping.webp"
+    ],
+    "mrp": 21990,
+    "price": 15990,
+    "discountPercentage": 27,
+    "stock": 8,
+    "rating": 4.7,
+    "reviewCount": 25,
+    "capacity": "1-Seater Lounge Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "4-segment cloud-padded channel backrest",
+      "Fold-over cylindrical armrest pads",
+      "Espresso stained hardwood frame"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Hardwood Frame & Microsuede + Faux Leather"
+          },
+          {
+            "key": "Dimensions",
+            "value": "76 x 78 x 78 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "76 x 78 x 78 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "lounge-chair",
+      "armchair",
+      "taupe"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T07:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-32",
+    "name": "Bentwood Curved Scoop Shell Lounge Chair (Sandstone Beige)",
+    "slug": "bentwood-curved-scoop-shell-lounge-chair",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-SCP-SND",
+    "description": "Sculptural moulded-ply silhouette upholstered in supple sandstone leatherette, supported by an angled pale ash A-frame base.",
+    "images": [
+      "/products/furniture/imgi_14_default.webp",
+      "/products/furniture/imgi_564_shopping.webp"
+    ],
+    "mrp": 19990,
+    "price": 14490,
+    "discountPercentage": 28,
+    "stock": 10,
+    "rating": 4.7,
+    "reviewCount": 21,
+    "capacity": "1-Seater Scoop Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "3D ergonomic bucket cradle shell",
+      "Solid ash wishbone leg joinery",
+      "Smooth perimeter piped stitching"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Solid Ash Wood & Faux Leather"
+          },
+          {
+            "key": "Dimensions",
+            "value": "70 x 74 x 79 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "70 x 74 x 79 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "scoop-chair",
+      "lounge-chair",
+      "beige"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T08:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-33",
+    "name": "Walnut Cage-Frame Square Club Armchair (Linen Sand)",
+    "slug": "walnut-cage-frame-square-club-armchair",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-WAL-CLB",
+    "description": "Architectural boxy club chair showcasing crisp square dark-walnut timber joinery framing deep linen-upholstered seat and back cushions.",
+    "images": [
+      "/products/furniture/imgi_15_default.webp",
+      "/products/furniture/imgi_16_shopping.webp"
+    ],
+    "mrp": 23990,
+    "price": 17490,
+    "discountPercentage": 27,
+    "stock": 9,
+    "rating": 4.8,
+    "reviewCount": 30,
+    "capacity": "1-Seater Club Armchair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Architectural exposed walnut exterior cage",
+      "Full-depth 38D cushioned seating",
+      "Matched vertical backrest & arm panels"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Solid Walnut Finish Wood & Linen"
+          },
+          {
+            "key": "Dimensions",
+            "value": "74 x 76 x 76 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "74 x 76 x 76 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "club-chair",
+      "walnut",
+      "armchair"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T08:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-34",
+    "name": "Sculpted Walnut Arched-Arm Boucle Barrel Chair (Off-White)",
+    "slug": "sculpted-walnut-arched-arm-boucle-barrel-chair",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-ARC-WHT",
+    "description": "Statement curved solid walnut open-arm chair hugging a plush off-white boucle seat and half-moon floating backrest.",
+    "images": [
+      "/products/furniture/imgi_21_shopping.webp"
+    ],
+    "mrp": 24990,
+    "price": 18490,
+    "discountPercentage": 26,
+    "stock": 7,
+    "rating": 4.9,
+    "reviewCount": 38,
+    "capacity": "1-Seater Designer Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Hand-sanded curved walnut armrests",
+      "Floating barrel cushion backrest",
+      "Heavyweight textured boucle weave"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Solid Walnut & Off-White Boucle"
+          },
+          {
+            "key": "Dimensions",
+            "value": "73 x 75 x 77 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "73 x 75 x 77 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "designer-chair",
+      "walnut",
+      "boucle"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T09:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-35",
+    "name": "Boucle Drum Lounge Chair with Curved Saddle Leather Backrest",
+    "slug": "boucle-drum-lounge-chair-leather-backrest",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-DRM-BCL",
+    "description": "Unique cylindrical boucle ottoman seat topped with a wraparound espresso saddle-leather belt backrest — a bold modern accent piece.",
+    "images": [
+      "/products/furniture/imgi_25_shopping.webp"
+    ],
+    "mrp": 22990,
+    "price": 16990,
+    "discountPercentage": 26,
+    "stock": 5,
+    "rating": 4.7,
+    "reviewCount": 18,
+    "capacity": "1-Seater Boutique Accent Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "360-degree rounded boucle seat cylinder",
+      "Contrast chocolate leather crescent backrest",
+      "Compact footprint for apartments"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Hardwood Drum Core, Boucle & Leatherette"
+          },
+          {
+            "key": "Dimensions",
+            "value": "66 x 66 x 74 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "66 x 66 x 74 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "accent-chair",
+      "drum-chair",
+      "boucle"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T09:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-36",
+    "name": "Teakwood Classic Open-Arm Cushion Lounge Chair (Cream Linen)",
+    "slug": "teakwood-open-arm-cushion-lounge-chair-cream",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-TEK-CRM",
+    "description": "Breezy warm teak-framed lounge chair with deeply angled relaxation geometry and soft removable cream upholstery.",
+    "images": [
+      "/products/furniture/imgi_28_shopping.webp"
+    ],
+    "mrp": 21990,
+    "price": 15490,
+    "discountPercentage": 30,
+    "stock": 11,
+    "rating": 4.8,
+    "reviewCount": 45,
+    "capacity": "1-Seater Porch & Living Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Reclined lounge backrest angle",
+      "Satin-polished solid teakwood frame",
+      "Washable zipped cushion covers"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Seasoned Teakwood & Cream Linen"
+          },
+          {
+            "key": "Dimensions",
+            "value": "72 x 80 x 82 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "72 x 80 x 82 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "teak-chair",
+      "lounge-chair",
+      "living-room"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T10:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-37",
+    "name": "Tufted Mid-Century Wood Frame Accent Armchair (Warm Oatmeal)",
+    "slug": "tufted-mid-century-wood-armchair-oatmeal",
+    "brand": "Nilkamal",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-MC-OAT",
+    "description": "Tall button-tufted backrest meets slender natural hardwood arms for upright reading comfort in bedrooms or study corners.",
+    "images": [
+      "/products/furniture/imgi_32_shopping.webp"
+    ],
+    "mrp": 18990,
+    "price": 13490,
+    "discountPercentage": 29,
+    "stock": 12,
+    "rating": 4.7,
+    "reviewCount": 34,
+    "capacity": "1-Seater Reading Armchair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Deep biscuit-tufted tall backrest",
+      "Slender ergonomic wooden armrests",
+      "Sturdy splayed timber legs"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Solid Rubberwood & Linen Blend"
+          },
+          {
+            "key": "Dimensions",
+            "value": "69 x 74 x 86 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "69 x 74 x 86 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "tufted-chair",
+      "mid-century",
+      "reading-chair"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T10:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-38",
+    "name": "Compact Ivory Boucle Tub Accent Chair with Matte Black Legs",
+    "slug": "compact-ivory-boucle-tub-accent-chair",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-TUB-IVR",
+    "description": "Curved U-shaped tub armchair wrapped in cozy white sherpa boucle perched on minimalist black powder-coated metal legs.",
+    "images": [
+      "/products/furniture/imgi_36_shopping.webp"
+    ],
+    "mrp": 17990,
+    "price": 12490,
+    "discountPercentage": 31,
+    "stock": 10,
+    "rating": 4.7,
+    "reviewCount": 28,
+    "capacity": "1-Seater Tub Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Wraparound curved tub backrest",
+      "Cloud-soft sherpa boucle upholstery",
+      "Minimalist steel legs"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Powder-Coated Steel & Sherpa Boucle"
+          },
+          {
+            "key": "Dimensions",
+            "value": "68 x 65 x 73 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "68 x 65 x 73 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "tub-chair",
+      "boucle",
+      "bedroom-chair"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T11:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-39",
+    "name": "Handwoven Cane-Back Solid Walnut Lounge Armchair (Linen Cushion)",
+    "slug": "handwoven-cane-back-walnut-lounge-armchair",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-CAN-WAL",
+    "description": "Heritage Tropical Kerala craftsmanship combining breathable natural octagonal rattan cane webbing with curved walnut arms and cream seat cushion.",
+    "images": [
+      "/products/furniture/imgi_37_shopping.webp",
+      "/products/furniture/imgi_49_shopping.webp"
+    ],
+    "mrp": 20990,
+    "price": 14990,
+    "discountPercentage": 29,
+    "stock": 12,
+    "rating": 4.9,
+    "reviewCount": 56,
+    "capacity": "1-Seater Cane Lounge Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Airy handwoven rattan cane backrest",
+      "Rich walnut-finish solid hardwood frame",
+      "Removable high-density linen seat cushion"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Walnut Hardwood, Rattan Cane & Linen"
+          },
+          {
+            "key": "Dimensions",
+            "value": "66 x 72 x 81 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "66 x 72 x 81 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "cane-chair",
+      "rattan",
+      "kerala",
+      "walnut"
+    ],
+    "isFeatured": true,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T11:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-40",
+    "name": "Brass-Tipped Walnut Woven Cane Dining & Accent Armchair",
+    "slug": "brass-tipped-walnut-cane-accent-armchair",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-CAN-BRS",
+    "description": "Refined rattan cane-back accent armchair with sculpted open arms and brushed brass ferrules tipping its tapered walnut legs.",
+    "images": [
+      "/products/furniture/imgi_124_shopping.webp"
+    ],
+    "mrp": 18990,
+    "price": 13790,
+    "discountPercentage": 27,
+    "stock": 10,
+    "rating": 4.8,
+    "reviewCount": 31,
+    "capacity": "1-Seater Cane Armchair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Brushed brass metallic leg caps",
+      "Double-woven natural rattan backrest",
+      "Upholstered ivory seat pad"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Solid Walnut, Cane & Brass Ferrules"
+          },
+          {
+            "key": "Dimensions",
+            "value": "62 x 64 x 83 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "62 x 64 x 83 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "cane-chair",
+      "brass",
+      "walnut"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T12:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-41",
+    "name": "Diamond-Quilted Emerald Teal Velvet Accent & Dining Chair",
+    "slug": "diamond-quilted-emerald-teal-velvet-chair",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-QUL-TEL",
+    "description": "Luxe diamond-stitched scoop accent chair in jewel-toned teal velvet mounted on slim matte black tapered steel legs.",
+    "images": [
+      "/products/furniture/imgi_39_shopping.webp"
+    ],
+    "mrp": 13990,
+    "price": 9490,
+    "discountPercentage": 32,
+    "stock": 15,
+    "rating": 4.7,
+    "reviewCount": 42,
+    "capacity": "1-Seater Accent / Dining Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Outer diamond-quilted velvet tailoring",
+      "Slim black matte steel legs",
+      "Supportive wrap-around sides"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Velvet Upholstery & Steel Base"
+          },
+          {
+            "key": "Dimensions",
+            "value": "58 x 60 x 81 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "58 x 60 x 81 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "teal",
+      "velvet-chair",
+      "accent-chair"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T12:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-42",
+    "name": "Tailored Slipcover Club Accent Chair with Espresso Legs (Ivory White)",
+    "slug": "tailored-slipcover-club-chair-ivory-white",
+    "brand": "Nilkamal",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-SLP-IVR",
+    "description": "Timeless deep-seated club armchair tailored in crisp ivory cotton-linen with solid dark espresso block feet.",
+    "images": [
+      "/products/furniture/imgi_41_shopping.webp"
+    ],
+    "mrp": 20990,
+    "price": 14990,
+    "discountPercentage": 29,
+    "stock": 8,
+    "rating": 4.7,
+    "reviewCount": 23,
+    "capacity": "1-Seater Club Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Full-back lumbar cushion & deep seat box",
+      "Piped edge tailoring",
+      "Solid hardwood corner-blocked frame"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Cotton-Linen Blend & Espresso Hardwood"
+          },
+          {
+            "key": "Dimensions",
+            "value": "78 x 82 x 86 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "78 x 82 x 86 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "club-chair",
+      "ivory",
+      "slipcover"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T13:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-43",
+    "name": "Mid-Century Solid Wood Lounge Chair with Back Cushion (Slate Grey)",
+    "slug": "mid-century-wood-lounge-chair-slate-grey",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-MC-SLT",
+    "description": "Retro angled timber-framed armchair paired with thick slate blue-grey fabric cushions and paddle-shaped armrests.",
+    "images": [
+      "/products/furniture/imgi_46_shopping.webp"
+    ],
+    "mrp": 19990,
+    "price": 14290,
+    "discountPercentage": 29,
+    "stock": 9,
+    "rating": 4.8,
+    "reviewCount": 27,
+    "capacity": "1-Seater Lounge Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Paddle-style solid wood armrests",
+      "High-density slate blue-grey cushions",
+      "Crisp mid-century splayed leg frame"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Teak Finish Wood & Textured Weave"
+          },
+          {
+            "key": "Dimensions",
+            "value": "70 x 78 x 78 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "70 x 78 x 78 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "mid-century",
+      "slate-grey",
+      "lounge-chair"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T13:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-44",
+    "name": "Mid-Century Solid Wood Lounge Chair with Back Cushion (Warm Charcoal)",
+    "slug": "mid-century-wood-lounge-chair-warm-charcoal",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-MC-CHR",
+    "description": "Warm honey-teak timber finish edition of our signature angled lounge armchair featuring versatile charcoal grey linen cushions.",
+    "images": [
+      "/products/furniture/imgi_107_shopping.webp"
+    ],
+    "mrp": 19990,
+    "price": 14290,
+    "discountPercentage": 29,
+    "stock": 11,
+    "rating": 4.8,
+    "reviewCount": 39,
+    "capacity": "1-Seater Lounge Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Honey teak finish hardwood",
+      "Cool-breathable charcoal cushions",
+      "Ergonomic reading pitch"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Teak Finish Wood & Charcoal Linen"
+          },
+          {
+            "key": "Dimensions",
+            "value": "70 x 78 x 78 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "70 x 78 x 78 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "mid-century",
+      "charcoal",
+      "lounge-chair"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T14:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-45",
+    "name": "Scandinavian Ash & Cord Spindle Armchair with Boucle Cushions",
+    "slug": "scandinavian-ash-cord-spindle-armchair-boucle",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-SPD-ASH",
+    "description": "Light Nordic reading chair with vertical cord-strung sides in pale ash finish and cloud-soft ivory boucle cushions.",
+    "images": [
+      "/products/furniture/imgi_59_default.webp"
+    ],
+    "mrp": 22490,
+    "price": 16290,
+    "discountPercentage": 28,
+    "stock": 6,
+    "rating": 4.8,
+    "reviewCount": 20,
+    "capacity": "1-Seater Nordic Armchair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Hand-strung vertical cord side panels",
+      "Pale bleached ash timber joinery",
+      "Removable plush boucle cushions"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Bleached Ash Wood, Rope Cord & Boucle"
+          },
+          {
+            "key": "Dimensions",
+            "value": "74 x 75 x 78 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "74 x 75 x 78 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "nordic",
+      "spindle-chair",
+      "boucle"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T14:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-46",
+    "name": "Heritage Bentwood-Shell Dark Espresso Leather Lounge Chair",
+    "slug": "heritage-bentwood-shell-espresso-leather-chair",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-EXP-LTH",
+    "description": "Executive study & drawing room tub armchair wrapped in an outer walnut veneer shell framing deep-seated espresso leatherette.",
+    "images": [
+      "/products/furniture/imgi_66_default.webp"
+    ],
+    "mrp": 26990,
+    "price": 19490,
+    "discountPercentage": 28,
+    "stock": 6,
+    "rating": 4.9,
+    "reviewCount": 35,
+    "capacity": "1-Seater Executive Tub Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Curved moulded walnut outer backrest",
+      "Deep espresso distressed leatherette",
+      "Concealed wooden pedestal apron"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Walnut Bentwood & Distressed Faux Leather"
+          },
+          {
+            "key": "Dimensions",
+            "value": "77 x 76 x 77 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "77 x 76 x 77 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "espresso",
+      "leather-chair",
+      "study-chair"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T15:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-47",
+    "name": "Sheesham Wood Linear Slatted Armchair (Forest Moss Linen)",
+    "slug": "sheesham-wood-slatted-armchair-forest-moss",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-SHM-MOS",
+    "description": "Authentic grained Indian Sheesham wood frame with clean chamfered edges, outfitted in nature-inspired forest moss green upholstery.",
+    "images": [
+      "/products/furniture/imgi_73_default.webp"
+    ],
+    "mrp": 21490,
+    "price": 15790,
+    "discountPercentage": 27,
+    "stock": 9,
+    "rating": 4.8,
+    "reviewCount": 29,
+    "capacity": "1-Seater Sheesham Lounge Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "100% Solid Rosewood / Sheesham timber grains",
+      "Natural forest moss fabric upholstery",
+      "Heavy-duty mortise & tenon joints"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Solid Sheesham Wood & Moss Linen"
+          },
+          {
+            "key": "Dimensions",
+            "value": "72 x 77 x 76 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "72 x 77 x 76 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "sheesham",
+      "green",
+      "lounge-chair"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T15:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-48",
+    "name": "Scalloped Fluted Barrel Chair with Gold-Tipped Legs (Oatmeal)",
+    "slug": "scalloped-fluted-barrel-chair-oatmeal",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-SCL-OAT",
+    "description": "Refined vertical-fluted barrel lounge chair in soft oatmeal fabric finished with dark walnut tapered legs and brushed gold tips.",
+    "images": [
+      "/products/furniture/imgi_77_default.webp"
+    ],
+    "mrp": 17490,
+    "price": 12290,
+    "discountPercentage": 30,
+    "stock": 11,
+    "rating": 4.7,
+    "reviewCount": 24,
+    "capacity": "1-Seater Vanity / Living Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Architectural fluted channel backrest",
+      "Walnut legs with brass foot tips",
+      "Deep supportive barrel hug"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Hardwood Frame, Velvet-Linen & Brass Caps"
+          },
+          {
+            "key": "Dimensions",
+            "value": "70 x 69 x 79 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "70 x 69 x 79 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "barrel-chair",
+      "fluted",
+      "oatmeal"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T16:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-49",
+    "name": "Ribbed-Shell Swivel Lounge Chair with Wood Plinth (Cocoa Brown)",
+    "slug": "ribbed-shell-swivel-lounge-chair-cocoa-brown",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-SWV-COC",
+    "description": "360-degree swivel lounge chair in textured cocoa-brown boucle with sculptural stitched outer back ribs and a circular oak plinth base.",
+    "images": [
+      "/products/furniture/imgi_84_default.webp"
+    ],
+    "mrp": 23990,
+    "price": 17490,
+    "discountPercentage": 27,
+    "stock": 7,
+    "rating": 4.8,
+    "reviewCount": 19,
+    "capacity": "1-Seater 360° Swivel Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Smooth 360-degree concealed steel swivel ring",
+      "Sculpted quilted outer barrel back",
+      "Round oak veneer floor ring"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Boucle Upholstery, Oak Base & Steel Swivel"
+          },
+          {
+            "key": "Dimensions",
+            "value": "74 x 75 x 75 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "74 x 75 x 75 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "swivel-chair",
+      "cocoa-brown",
+      "barrel"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T16:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-50",
+    "name": "Bohemian Fringe-Skirt Swivel Armchair with Mahogany Curves",
+    "slug": "bohemian-fringe-skirt-swivel-chair-mahogany",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-BOH-SWV",
+    "description": "Eclectic boutique accent chair blending flowing mahogany wooden curves, linen upholstery, and an artisanal tassel-fringe base.",
+    "images": [
+      "/products/furniture/imgi_88_default.webp"
+    ],
+    "mrp": 24990,
+    "price": 18290,
+    "discountPercentage": 27,
+    "stock": 5,
+    "rating": 4.8,
+    "reviewCount": 16,
+    "capacity": "1-Seater Boutique Swivel Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Carved mahogany curved arm wrap",
+      "Natural flax linen seat with fringe hem",
+      "360° smooth swivel motion"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Mahogany Wood & Natural Flax Linen"
+          },
+          {
+            "key": "Dimensions",
+            "value": "75 x 74 x 80 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "75 x 74 x 80 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "swivel-chair",
+      "boho",
+      "mahogany"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T17:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-51",
+    "name": "Modern Metal-Frame Sloped Armchair with Teak Armrests (Blush Rose)",
+    "slug": "metal-frame-sloped-armchair-blush-rose",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "sofas",
+    "sku": "FURN-CHR-MTL-BLS",
+    "description": "Industrial minimalist armchair pairing a sleek matte-black steel box frame and warm wood arm pads with soft blush-pink velvet.",
+    "images": [
+      "/products/furniture/imgi_120_shopping.webp"
+    ],
+    "mrp": 16490,
+    "price": 11890,
+    "discountPercentage": 28,
+    "stock": 9,
+    "rating": 4.7,
+    "reviewCount": 22,
+    "capacity": "1-Seater Study / Dressing Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Matte black welded steel side silhouette",
+      "Contoured walnut wood arm rests",
+      "Plush blush-rose textured velvet"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Powder-Coated Steel, Walnut & Velvet"
+          },
+          {
+            "key": "Dimensions",
+            "value": "68 x 74 x 75 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "68 x 74 x 75 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "blush-pink",
+      "accent-chair",
+      "metal-frame"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T17:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-52",
+    "name": "Mid-Century Solid Walnut Dining & Study Chair (Slate Grey)",
+    "slug": "mid-century-solid-walnut-dining-chair-slate-grey",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "dining",
+    "sku": "FURN-DIN-CHR-WAL",
+    "description": "Ergonomically curved walnut dining & desk chair featuring angular sculpted legs and cushioned slate-grey fabric backrest & seat.",
+    "images": [
+      "/products/furniture/imgi_12_default.webp",
+      "/products/furniture/imgi_13_shopping.webp"
+    ],
+    "mrp": 10990,
+    "price": 7490,
+    "discountPercentage": 32,
+    "stock": 18,
+    "rating": 4.8,
+    "reviewCount": 47,
+    "capacity": "Single Dining / Desk Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Contoured walnut timber frame",
+      "Upholstered curved backrest for spine support",
+      "Works seamlessly at dining tables or study desks"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Solid Walnut Finish Hardwood & Linen"
+          },
+          {
+            "key": "Dimensions",
+            "value": "54 x 53 x 78 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "54 x 53 x 78 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "dining-chair",
+      "walnut",
+      "study-chair"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T18:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-53",
+    "name": "Natural Ash & Rattan Woven Cane Dining Armchair (Cream Seat)",
+    "slug": "natural-ash-rattan-cane-dining-armchair",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "dining",
+    "sku": "FURN-DIN-CAN-ASH",
+    "description": "Warm coastal dining chair shaped in smooth blonde ash with a breathable handwoven cane backrest wrapped seamlessly around into armrests.",
+    "images": [
+      "/products/furniture/imgi_33_shopping.webp"
+    ],
+    "mrp": 12990,
+    "price": 8990,
+    "discountPercentage": 31,
+    "stock": 16,
+    "rating": 4.9,
+    "reviewCount": 51,
+    "capacity": "Dining Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Continuous steamed ash wood armrest rail",
+      "Breathable open-weave natural cane",
+      "Spill-resistant cream upholstered seat pad"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Solid Ash Wood & Woven Cane"
+          },
+          {
+            "key": "Dimensions",
+            "value": "56 x 54 x 77 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "56 x 54 x 77 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "dining-chair",
+      "cane",
+      "ash-wood"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T18:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-54",
+    "name": "Mustard Velvet Upholstered Dining & Dressing Chair (Gold Legs)",
+    "slug": "mustard-velvet-dining-dressing-chair-gold-legs",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "dining",
+    "sku": "FURN-DIN-VEL-MST",
+    "description": "Vibrant mustard yellow velvet shell chair resting on slender golden metal legs — adds bright personality to dining sets or vanity corners.",
+    "images": [
+      "/products/furniture/imgi_40_shopping.webp"
+    ],
+    "mrp": 10490,
+    "price": 6990,
+    "discountPercentage": 33,
+    "stock": 20,
+    "rating": 4.7,
+    "reviewCount": 38,
+    "capacity": "Dining / Vanity Chair",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "Luminous mustard yellow stain-resistant velvet",
+      "Slim brushed gold tapered legs",
+      "Supportive curved shell back"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Velvet & Gold-Plated Steel"
+          },
+          {
+            "key": "Dimensions",
+            "value": "52 x 54 x 80 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "52 x 54 x 80 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "dining-chair",
+      "mustard-yellow",
+      "velvet"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T19:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-55",
+    "name": "Solid Oak & Woven Rattan 2-Door 3-Drawer Sideboard Crockery Cabinet",
+    "slug": "solid-oak-woven-rattan-sideboard-crockery-cabinet",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "wardrobes",
+    "sku": "FURN-WRD-SDB-RAT",
+    "description": "Spacious buffet credenza and crockery console combining natural oak cabinetry, airy woven cane doors, and 3 deep cutlery & linen drawers.",
+    "images": [
+      "/products/furniture/imgi_30_shopping.webp"
+    ],
+    "mrp": 36990,
+    "price": 26990,
+    "discountPercentage": 27,
+    "stock": 6,
+    "rating": 4.9,
+    "reviewCount": 33,
+    "capacity": "2-Door + 3-Drawer Buffet Console",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "2 breathable cane cabinet doors with adjustable shelf",
+      "3 full-extension side drawers",
+      "Solid oak angled legs for easy floor sweeping"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Oak Veneer Hardwood & Woven Cane"
+          },
+          {
+            "key": "Dimensions",
+            "value": "145 x 42 x 82 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "145 x 42 x 82 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "sideboard",
+      "crockery-unit",
+      "rattan",
+      "storage"
+    ],
+    "isFeatured": true,
+    "isDeal": true,
+    "dealTag": "CROCKERY BESTSELLER",
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T19:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-56",
+    "name": "Two-Tone Tall Storage Cabinet & Display Bookshelf (Oak & Frost White)",
+    "slug": "two-tone-tall-storage-cabinet-display-bookshelf",
+    "brand": "Urban Living",
+    "category": "furniture",
+    "subcategory": "wardrobes",
+    "sku": "FURN-WRD-TLL-WHT",
+    "description": "Versatile multi-compartment vertical cabinet combining open oak display shelving on top with enclosed matte-white lower cupboard doors.",
+    "images": [
+      "/products/furniture/imgi_27_shopping.webp"
+    ],
+    "mrp": 24990,
+    "price": 17490,
+    "discountPercentage": 30,
+    "stock": 8,
+    "rating": 4.7,
+    "reviewCount": 26,
+    "capacity": "Tall Utility Cabinet & Shelf",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "6+ organized interior compartments",
+      "Dual matte white lower cabinet doors",
+      "Moisture-resistant elevated metal legs"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Engineered Oak & Matte Laminate"
+          },
+          {
+            "key": "Dimensions",
+            "value": "90 x 38 x 145 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "90 x 38 x 145 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "storage-cabinet",
+      "bookshelf",
+      "wardrobe"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T20:15:00.000Z"
+  },
+  {
+    "_id": "prod-furn-57",
+    "name": "Solid Oak 2-Drawer Bedroom Nightstand with Brass Ferrules",
+    "slug": "solid-oak-2-drawer-bedroom-nightstand-brass-legs",
+    "brand": "Royal Oak",
+    "category": "furniture",
+    "subcategory": "beds",
+    "sku": "FURN-BED-NGT-OAK",
+    "description": "Clean-lined bedside nightstand table handcrafted with dual spacious soft-glide drawers, fluted pulls, and brass-capped tapered oak legs.",
+    "images": [
+      "/products/furniture/imgi_96_shopping.webp"
+    ],
+    "mrp": 13990,
+    "price": 9490,
+    "discountPercentage": 32,
+    "stock": 15,
+    "rating": 4.8,
+    "reviewCount": 41,
+    "capacity": "2-Drawer Bedside Table",
+    "warranty": "3 Years Kochuvila Carpentry Warranty",
+    "features": [
+      "2 deep bedside drawers on metal channels",
+      "Gold-tipped tapered oak legs",
+      "Smooth tabletop for lamps & alarm clock"
+    ],
+    "specifications": [
+      {
+        "groupName": "Craftsmanship & Material",
+        "items": [
+          {
+            "key": "Material & Upholstery",
+            "value": "Solid Oak Wood & Brass Hardware"
+          },
+          {
+            "key": "Dimensions",
+            "value": "52 x 42 x 56 cm"
+          }
+        ]
+      }
+    ],
+    "dimensions": "52 x 42 x 56 cm",
+    "deliveryInfo": "Delivered & installed across Kerala within 2-4 business days.",
+    "tags": [
+      "nightstand",
+      "bedside-table",
+      "bedroom"
+    ],
+    "isFeatured": false,
+    "isDeal": false,
+    "isPublished": true,
+    "inStock": true,
+    "createdAt": "2026-12-12T20:15:00.000Z"
   }
 ];
 
