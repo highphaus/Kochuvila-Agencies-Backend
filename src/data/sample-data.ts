@@ -687,8 +687,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
   "sku": "GOD-REF-244-NS",
   "description": "Trusted Indian refrigeration built to safeguard health. Godrej 244L Double Door features patented Nano Shield Technology that eliminates 95%+ of viruses and bacteria from food surfaces. Cool Balance Technology provides uniform multi-level cooling.",
   "images": [
-      "/products/Whirlpool/Refrigerator/imgi_124_H-340L-3S-INV-DECO-INTUI-STEEL-front.jpg",
-      "/products/Whirlpool/Refrigerator/imgi_119_Alpha-Steel-Front.jpg",
+      "/products/Godrej/Refrigerator/imgi_199_VALOR_ARIA_WINE_dec5d9aadc.webp",
+      "/products/Godrej/Refrigerator/imgi_200_WINE_VALOR_ISO_SHOT_ORD_16429_c7598144f8.webp",
     ],
   "mrp": 30990,
   "price": 23490,
@@ -1521,8 +1521,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
   "sku": "IFB-AC-15-GOLD",
   "description": "Designed for extreme high-heat environments up to 55°C. IFB FastCool Gold Series features automotive-grade Titan Gold coating on both evaporator and condenser fins, preventing rust and moisture corrosion in humid coastal Kerala. 7-Stage air purification ensures pristine air.",
   "images": [
-      "/products/Samsung/Television/imgi_88_in-mini-led-m70h-583858-ua50m70haulxl-thumb-551956580.png",
-      "/products/Samsung/Television/imgi_113_in-uhd-u8000h-583562-583562-ua50u8500hulxl-thumb-551951902.png",
+      "/Category for smaller device/8903287212253-ci245pl43sgn3.avif",
     ],
   "mrp": 61990,
   "price": 41990,
@@ -7388,7 +7387,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-DIN-TEAK-6S',
     description: 'Gather your family around authentic craftsmanship. Made from solid plantation teak with thick solid wood legs and beveled tabletop edges. Includes 6 ergonomically curved dining chairs with spill-resistant fabric seats.',
     images: [
-            "/products/Whirlpool/Refrigerator/imgi_172_IFPRO-INV-CNV-375GD-CRYSTAL-MIRROR-2S--Y_OPS.jpg"
+            "/Category for smaller device/Furnitues.avif"
       ],
     mrp: 69990,
     price: 48990,
@@ -7479,7 +7478,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-WRD-4DR-WAL',
     description: 'Enormous storage capacity designed for master bedrooms. Includes full-length dressing mirror, hanging rods for sarees and suits, multiple deep shelving stacks, lockable security locker drawer, and smooth soft-close hinges.',
     images: [
-            "/products/Samsung/Washing Machine/imgi_122_in-df7000cm-df24cg5100hrtl-thumb-549458363.png"
+            "/products/furniture/imgi_27_shopping.webp"
       ],
     mrp: 44990,
     price: 29990,
@@ -7610,15 +7609,15 @@ export const SAMPLE_PRODUCTS: Product[] = [
   },
   {
     _id: 'prod-furn-13',
-    name: 'Godrej Interio Ergonomic High-Back Executive Mesh Office Chair',
+    name: 'Godrej Interio Ergonomic Study & Office Chair (Slate Grey)',
     slug: 'godrej-interio-ergonomic-high-back-executive-office-chair',
     brand: 'Godrej',
     category: 'furniture',
     subcategory: 'office-accents',
     sku: 'FURN-CHR-EXEC-MSH',
-    description: 'Designed for 10+ hours of continuous working comfort. Features 2D adjustable lumbar support pad, breathable Korean mesh back, multi-angle synchro-tilt mechanism with lock, and 3D adjustable armrests.',
+    description: 'Designed for long hours of working and study comfort. Features a contoured upholstered backrest, solid wood frame, cushioned seat, and ergonomic armrests.',
     images: [
-            "/products/Samsung/Television/imgi_151_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363963.png"
+            "/products/furniture/imgi_13_shopping.webp"
       ],
     mrp: 18990,
     price: 12990,
@@ -7664,7 +7663,8 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'FURN-DSK-TEAK-3DR',
     description: 'A timeless study table built from pure plantation teak. Features a broad 120cm writing desktop, 3 spacious lockable side drawers on smooth metal ball-bearing tracks, and an integrated power socket cutout.',
     images: [
-            "/products/Samsung/Television/imgi_152_in-the-movingstyle-lsm7f-ua27lsm7faxxxl-thumb-553363943.png"
+            "/products/furniture/imgi_19_shopping.webp",
+            "/products/furniture/imgi_20_shopping.webp"
       ],
     mrp: 31990,
     price: 21990,
