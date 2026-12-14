@@ -99,47 +99,7 @@ if (!global.memoryStore) {
         createdAt: new Date().toISOString(),
       },
     ],
-    reviews: [
-      {
-        _id: 'rev-01',
-        productId: 'prod-app-01',
-        productName: 'LG 655L Frost-Free Inverter Side-by-Side Refrigerator',
-        userName: 'Mathew Thomas',
-        userEmail: 'mathew.t@example.com',
-        rating: 5,
-        headline: 'Outstanding quality and very smooth delivery in Kerala',
-        comment:
-          'Purchased from Kochuvila Agencies. The delivery team was punctual, unboxed the unit with utmost care, and gave a complete demonstration. Genuine product with manufacturer warranty.',
-        verifiedPurchase: true,
-        createdAt: new Date(Date.now() - 86400000 * 30).toISOString(),
-      },
-      {
-        _id: 'rev-02',
-        productId: 'prod-app-02',
-        productName: 'Sony Bravia 55-inch 4K Google TV',
-        userName: 'Priya Rajagopal',
-        userEmail: 'priya.r@example.com',
-        rating: 5,
-        headline: 'Worth every rupee, exceeded our expectations',
-        comment:
-          'Visited their local showroom to check it out before ordering online. The finish, build quality, and performance are first-rate. Very happy with the purchase.',
-        verifiedPurchase: true,
-        createdAt: new Date(Date.now() - 86400000 * 38).toISOString(),
-      },
-      {
-        _id: 'rev-03',
-        productId: 'prod-fur-01',
-        productName: 'Kerala Heritage Teakwood 6-Seater Dining Set',
-        userName: 'Arun Varma',
-        userEmail: 'arun.v@example.com',
-        rating: 4,
-        headline: 'Great product, prompt delivery and support',
-        comment:
-          'Got it delivered within 2 days to Kochi. Excellent packaging and 0% EMI process through credit card was completely hassle-free.',
-        verifiedPurchase: true,
-        createdAt: new Date(Date.now() - 86400000 * 54).toISOString(),
-      },
-    ],
+    reviews: [],
     settings: {
       deliveryCharge: 0,
       freeDeliveryThreshold: 0,
