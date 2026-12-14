@@ -2482,7 +2482,7 @@ export const SAMPLE_PRODUCTS: Product[] = [
     sku: 'AOS-WH-15L-5S',
     description: 'Advanced Blue Diamond glass-lined inner tank provides 2x corrosion resistance even in harsh hard water. Long-lasting glass-coated Incoloy heating element prevents scale formation.',
     images: [
-            "/products/Whirlpool/Refrigerator/imgi_133_IF-INV-CNV-515-ALPHA-STEEL-2S-_Front.jpg"
+            "/Category for smaller device/water heater.webp"
       ],
     mrp: 12500,
     price: 8990,
